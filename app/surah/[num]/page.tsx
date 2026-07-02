@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getSurah, getSurahs, getVerses, juzForSurah } from "@/lib/content";
+import { getSurah, getSurahs, getVerses, getReciters, juzForSurah } from "@/lib/content";
 import { VerseList } from "@/components/surah/VerseList";
+import { AudioPlayer } from "@/components/surah/AudioPlayer";
 
 export function generateStaticParams() {
   return getSurahs().map((s) => ({ num: String(s.num) }));
@@ -18,6 +19,7 @@ export default async function SurahDetailPage({
 
   const juz = juzForSurah(surah.num);
   const verses = getVerses(surah.num);
+  const reciters = getReciters();
   const prev = surah.num > 1 ? surah.num - 1 : null;
   const next = surah.num < 114 ? surah.num + 1 : null;
 
@@ -46,9 +48,7 @@ export default async function SurahDetailPage({
           </span>
         </div>
         <div className="surah-detail__translit">{surah.name_translit}</div>
-        <div className="surah-detail__stats">
-          {surah.ayah_count} āyāt (آيات) · begins on page {surah.page_start}
-        </div>
+        <AudioPlayer reciters={reciters} surahNum={surah.num} />
         <nav className="surah-detail__nav">
           {prev ? (
             <Link href={`/surah/${prev}`}>← Sūrah {prev}</Link>

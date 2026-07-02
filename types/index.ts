@@ -30,3 +30,14 @@ export interface Verse {
   transliteration: string;
   translation: string;
 }
+
+export interface Reciter {
+  id: number;
+  slug: string;
+  name: string;
+  style: string | null; // murattal | mujawwad | null
+  school: string;
+  era: string;
+  order: number;
+  audio_base: string;
+}

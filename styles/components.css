@@ -298,6 +298,54 @@
   font-size: var(--tlw-sys-text-caption);
   color: var(--tlw-sys-color-ink-faint);
 }
+
+/* --- Audio player (minimalist) ---------------------------------------------- */
+.player {
+  display: flex;
+  align-items: center;
+  gap: var(--tlw-sys-gap);
+  max-width: 26rem;
+  margin: var(--tlw-sys-gap-loose) auto 0;
+}
+.player__toggle {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--tlw-ref-radius-round);
+  border: 1px solid var(--tlw-sys-color-border);
+  color: var(--tlw-sys-color-rubric);
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.player__toggle:hover {
+  background: var(--tlw-sys-color-rubric-wash);
+  border-color: var(--tlw-sys-color-rubric);
+}
+.player__bar {
+  flex: 1;
+  height: 2px;
+  background: var(--tlw-sys-color-border);
+  border-radius: var(--tlw-ref-radius-round);
+  overflow: hidden;
+}
+.player__fill {
+  height: 100%;
+  background: var(--tlw-sys-color-gold);
+  transition: width 0.2s linear;
+}
+.player__reciter {
+  flex: 0 0 auto;
+  font-family: var(--tlw-sys-font-ui);
+  font-size: var(--tlw-sys-text-caption);
+  color: var(--tlw-sys-color-ink-muted);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  max-width: 9rem;
+  text-overflow: ellipsis;
+}
 .surah-detail__nav a {
   color: var(--tlw-sys-color-ink-muted);
   transition: color 0.15s ease;

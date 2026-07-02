@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { load } from "js-yaml";
-import type { Surah, Division, Verse } from "@/types";
+import type { Surah, Division, Verse, Reciter } from "@/types";
 
 const DATA = join(process.cwd(), "data");
 
@@ -47,4 +47,16 @@ export function getVerses(surahNum: number): Verse[] {
     _verses.set(surahNum, parsed.verses);
   }
   return _verses.get(surahNum)!;
+}
+
+let _reciters: Reciter[] | null = null;
+
+export function getReciters(): Reciter[] {
+  if (!_reciters) _reciters = readYaml<Reciter[]>("reciters.yaml", "reciters");
+  return _reciters;
+}
+
+/** Chapter MP3 URL for a reciter + surah: {audio_base}/{surah}.mp3 */
+export function chapterAudioUrl(reciter: Reciter, surahNum: number): string {
+  return `${reciter.audio_base}/${surahNum}.mp3`;
 }
