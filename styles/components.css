@@ -16,8 +16,11 @@
 
 .app-scroll {
   overflow-y: auto;
-  scrollbar-gutter: stable;
   padding: var(--tlw-sys-pad-view);
+  scrollbar-width: none; /* Firefox */
+}
+.app-scroll::-webkit-scrollbar {
+  display: none; /* WebKit */
 }
 
 /* --- Top bar ---------------------------------------------------------------- */
