@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getSurah, getSurahs, getVerses, getReciters, juzForSurah } from "@/lib/content";
 import { VerseList } from "@/components/surah/VerseList";
 import { AudioPlayer } from "@/components/surah/AudioPlayer";
+import { SurahHeader } from "@/components/surah/SurahHeader";
 
 export function generateStaticParams() {
   return getSurahs().map((s) => ({ num: String(s.num) }));
@@ -29,7 +30,7 @@ export default async function SurahDetailPage({
 
   return (
     <article>
-      <header className="surah-detail__header">
+      <SurahHeader>
         <div className="surah-detail__eyebrow">
           Sūrah {surah.num}
           {juz && <> · Juzʾ {juz}</>}
@@ -57,7 +58,7 @@ export default async function SurahDetailPage({
           )}
           {next && <Link href={`/surah/${next}`}>Sūrah {next} →</Link>}
         </nav>
-      </header>
+      </SurahHeader>
 
       <VerseList verses={verses} showBismillah={showBismillah} />
     </article>

@@ -245,10 +245,45 @@
 
 /* --- Surah detail ----------------------------------------------------------- */
 .surah-detail__header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
   text-align: center;
   padding-block: var(--tlw-sys-gap-loose);
   border-bottom: 1px solid var(--tlw-sys-color-border);
   margin-bottom: var(--tlw-sys-gap-loose);
+  background: var(--tlw-sys-color-surface);
+  transition: padding-block 0.2s ease;
+}
+
+/* Condensed (scrolled): shrink the name, fold away secondary chrome, keep the
+   play controls. Secondary bits collapse to zero height rather than unmount,
+   so the AudioPlayer stays alive and audio never cuts. */
+.surah-detail__header[data-condensed="true"] {
+  padding-block: var(--tlw-sys-gap-tight);
+}
+.surah-detail__header[data-condensed="true"] .surah-detail__eyebrow,
+.surah-detail__header[data-condensed="true"] .surah-detail__translit,
+.surah-detail__header[data-condensed="true"] .surah-detail__nav,
+.surah-detail__header[data-condensed="true"] .player__reciters,
+.surah-detail__header[data-condensed="true"] .player__now {
+  overflow: hidden;
+  height: 0;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+.surah-detail__header[data-condensed="true"] .surah-detail__name {
+  margin-top: 0;
+}
+.surah-detail__header[data-condensed="true"] .surah-detail__name-ar {
+  font-size: var(--tlw-ref-text-lg);
+}
+.surah-detail__header[data-condensed="true"] .surah-detail__name-en {
+  font-size: var(--tlw-ref-text-base);
+}
+.surah-detail__header[data-condensed="true"] .player {
+  margin-top: var(--tlw-sys-gap-tight);
 }
 .surah-detail__eyebrow {
   font-size: var(--tlw-sys-text-caption);
