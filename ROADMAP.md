@@ -66,3 +66,20 @@ what's queued. Checked = shipped.
   fixed lectionary — the date selector (phase 3) will make that explicit.
 - `tilawa` is its own git repo (1-repo-per-project), separate from the workspace
   root repo.
+
+## Open question — UI primitives (YAGNI, revisit only when needed)
+
+We use **zero** component libraries so far — plain elements have carried every
+surface (scrim modal, native `<select>`, native `<input type=range>`). The
+PROJECT.md contract inherited dkw's "Radix UI" section, but we haven't needed
+it. Decide *per component, when the need is real* — maybe, maybe not:
+
+- **About / Search modals** → prefer the native **`<dialog>` element**
+  (`showModal()` gives focus-trap, focus-return, Escape, `::backdrop` free —
+  fixes the current hand-rolled overlay's focus-trap gap, zero deps).
+- **Tajwīd / glossary definition popovers** (phase 2/3) → the only place
+  positioning gets fiddly. Reach for the native **Popover API + CSS anchor
+  positioning** (dependency-free, but check browser support then), or
+  **Floating UI** (tiny, just the placement math) as the targeted fallback.
+- **Radix / React Aria / Ark / Headless UI** → only if we ever want a *family*
+  of complex widgets. A reading/audio study app probably never does.
