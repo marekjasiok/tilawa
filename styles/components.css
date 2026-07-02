@@ -365,15 +365,60 @@
 }
 .player__bar {
   flex: 1;
-  height: 2px;
-  background: var(--tlw-sys-color-border);
-  border-radius: var(--tlw-ref-radius-round);
-  overflow: hidden;
+  appearance: none;
+  -webkit-appearance: none;
+  height: 12px; /* generous hit area; visual track is the gradient below */
+  background: transparent;
+  cursor: pointer;
+  margin: 0;
 }
-.player__fill {
-  height: 100%;
+/* Track: gold fill up to --pct, border color after. */
+.player__bar::-webkit-slider-runnable-track {
+  height: 2px;
+  border-radius: var(--tlw-ref-radius-round);
+  background: linear-gradient(
+    to right,
+    var(--tlw-sys-color-gold) var(--pct, 0%),
+    var(--tlw-sys-color-border) var(--pct, 0%)
+  );
+}
+.player__bar::-moz-range-track {
+  height: 2px;
+  border-radius: var(--tlw-ref-radius-round);
+  background: var(--tlw-sys-color-border);
+}
+.player__bar::-moz-range-progress {
+  height: 2px;
+  border-radius: var(--tlw-ref-radius-round);
   background: var(--tlw-sys-color-gold);
-  transition: width 0.2s linear;
+}
+/* Thumb: small gold dot, appears on hover/drag. */
+.player__bar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 10px;
+  height: 10px;
+  margin-top: -4px;
+  border-radius: var(--tlw-ref-radius-round);
+  background: var(--tlw-sys-color-gold);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+.player__bar:hover::-webkit-slider-thumb,
+.player__bar:active::-webkit-slider-thumb {
+  opacity: 1;
+}
+.player__bar::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  border: none;
+  border-radius: var(--tlw-ref-radius-round);
+  background: var(--tlw-sys-color-gold);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+.player__bar:hover::-moz-range-thumb,
+.player__bar:active::-moz-range-thumb {
+  opacity: 1;
 }
 .player__picker {
   position: relative;
@@ -403,6 +448,9 @@
   font-family: var(--tlw-sys-font-ui);
   font-size: var(--tlw-sys-text-caption);
   color: var(--tlw-sys-color-ink-faint);
+}
+.player__time {
+  font-variant-numeric: tabular-nums;
 }
 .surah-detail__nav a {
   color: var(--tlw-sys-color-ink-muted);

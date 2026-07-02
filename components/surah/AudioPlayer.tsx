@@ -15,6 +15,13 @@ const STYLE_LABEL: Record<string, string> = {
 };
 const STYLE_ORDER = ["murattal", "mujawwad", "muallim"];
 
+function fmtTime(seconds: number): string {
+  if (!isFinite(seconds)) return "0:00";
+  const m = Math.floor(seconds / 60);
+  const s = Math.floor(seconds % 60);
+  return `${m}:${String(s).padStart(2, "0")}`;
+}
+
 export function AudioPlayer({
   reciters,
   surahNum,
@@ -26,6 +33,7 @@ export function AudioPlayer({
   const [reciterId, setReciterId] = useState<number>(reciters[0]?.id);
   const [playing, setPlaying] = useState(false);
   const [progress, setProgress] = useState(0);
+  const [duration, setDuration] = useState(0);
 
   // Reciters grouped by style, in canonical order.
   const byStyle = useMemo(() => {
@@ -53,6 +61,7 @@ export function AudioPlayer({
   useEffect(() => {
     setPlaying(false);
     setProgress(0);
+    setDuration(0);
   }, [src]);
 
   function toggle() {
@@ -60,6 +69,13 @@ export function AudioPlayer({
     if (!a) return;
     if (playing) a.pause();
     else a.play();
+  }
+
+  function seek(fraction: number) {
+    const a = audioRef.current;
+    if (!a || !a.duration) return;
+    a.currentTime = fraction * a.duration;
+    setProgress(fraction);
   }
 
   function pickReciter(id: number) {
@@ -82,13 +98,16 @@ export function AudioPlayer({
           )}
         </button>
 
-        <div
+        <input
+          type="range"
           className="player__bar"
-          role="progressbar"
-          aria-valuenow={Math.round(progress * 100)}
-        >
-          <div className="player__fill" style={{ width: `${progress * 100}%` }} />
-        </div>
+          min={0}
+          max={1000}
+          value={Math.round(progress * 1000)}
+          onChange={(e) => seek(Number(e.target.value) / 1000)}
+          aria-label="Seek within recitation"
+          style={{ ["--pct" as string]: `${progress * 100}%` }}
+        />
 
         <div className="player__picker">
           <span className="player__picker-label" aria-hidden>
@@ -114,7 +133,15 @@ export function AudioPlayer({
         </div>
       </div>
 
-      <div className="player__now">{reciter.name}</div>
+      <div className="player__now">
+        {reciter.name}
+        {duration > 0 && (
+          <span className="player__time">
+            {" · "}
+            {fmtTime(progress * duration)} / {fmtTime(duration)}
+          </span>
+        )}
+      </div>
 
       <audio
         ref={audioRef}
@@ -123,6 +150,7 @@ export function AudioPlayer({
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
         onEnded={() => setPlaying(false)}
+        onLoadedMetadata={(e) => setDuration(e.currentTarget.duration || 0)}
         onTimeUpdate={(e) => {
           const a = e.currentTarget;
           if (a.duration) setProgress(a.currentTime / a.duration);
