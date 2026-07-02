@@ -98,3 +98,50 @@ export function resolveToday(date: Date = new Date()): TodayContext {
 
   return { gregorian: date, hijri, isFriday, isRamadan, isLastTen, customs };
 }
+
+export interface ScheduleDay {
+  iso: string;
+  offset: number; // days from today (negative = past)
+  isToday: boolean;
+  weekday: string; // e.g. "Fri"
+  gregLabel: string; // e.g. "4 Jul"
+  hijriDay: number;
+  hijriMonth: string;
+  juz: number;
+  isFriday: boolean;
+  isRamadan: boolean;
+}
+
+/**
+ * Summarize a window of days around a center date — the khatm cycle rolling
+ * forward and back. Each day carries its juzʾ portion plus Friday / Ramaḍān
+ * flags, for a schedule list of past and upcoming readings.
+ */
+export function resolveWindow(
+  center: Date = new Date(),
+  before = 3,
+  after = 14
+): ScheduleDay[] {
+  const days: ScheduleDay[] = [];
+  const midnight = new Date(center);
+  midnight.setHours(0, 0, 0, 0);
+
+  for (let offset = -before; offset <= after; offset++) {
+    const d = new Date(midnight);
+    d.setDate(d.getDate() + offset);
+    const hijri = gregorianToHijri(d);
+    days.push({
+      iso: d.toISOString().slice(0, 10),
+      offset,
+      isToday: offset === 0,
+      weekday: d.toLocaleDateString("en-GB", { weekday: "short" }),
+      gregLabel: d.toLocaleDateString("en-GB", { day: "numeric", month: "short" }),
+      hijriDay: hijri.day,
+      hijriMonth: hijri.monthName,
+      juz: Math.min(hijri.day, 30),
+      isFriday: d.getDay() === 5,
+      isRamadan: hijri.month === 9,
+    });
+  }
+  return days;
+}

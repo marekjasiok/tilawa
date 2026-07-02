@@ -1,9 +1,10 @@
 import Link from "next/link";
 import type { Route } from "next";
-import { resolveToday } from "@/lib/calendar/customs";
+import { resolveToday, resolveWindow } from "@/lib/calendar/customs";
 
 export default function TodayPage() {
   const today = resolveToday();
+  const schedule = resolveWindow();
 
   return (
     <section>
@@ -46,6 +47,30 @@ export default function TodayPage() {
           </article>
         );
       })}
+
+      <h2 className="schedule__heading">The khatm ahead</h2>
+      <ol className="schedule">
+        {schedule.map((d) => (
+          <li key={d.iso}>
+            <Link
+              className="schedule__day"
+              data-today={d.isToday}
+              data-past={d.offset < 0}
+              href={`/mushaf/juz/${d.juz}` as Route}
+            >
+              <span className="schedule__date">
+                <span className="schedule__weekday">{d.weekday}</span>
+                <span className="schedule__greg">{d.gregLabel}</span>
+              </span>
+              <span className="schedule__juz">Juzʾ {d.juz}</span>
+              <span className="schedule__tags">
+                {d.isRamadan && <span className="schedule__tag" data-kind="ramadan">Ramaḍān</span>}
+                {d.isFriday && <span className="schedule__tag" data-kind="friday">al-Kahf</span>}
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ol>
     </section>
   );
 }

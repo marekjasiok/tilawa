@@ -144,6 +144,78 @@
   background: var(--tlw-sys-color-surface);
 }
 
+/* --- Schedule (upcoming + past readings) ------------------------------------ */
+.schedule__heading {
+  font-family: var(--tlw-sys-font-display);
+  font-size: var(--tlw-sys-text-title);
+  color: var(--tlw-sys-color-ink);
+  margin: var(--tlw-sys-gap-loose) 0 var(--tlw-sys-gap);
+}
+.schedule {
+  display: flex;
+  flex-direction: column;
+  gap: 1px; /* hairline separation via background */
+  background: var(--tlw-sys-color-border);
+  border: 1px solid var(--tlw-sys-color-border);
+  border-radius: var(--tlw-ref-radius-md);
+  overflow: hidden;
+}
+.schedule__day {
+  display: grid;
+  grid-template-columns: 4.5rem 1fr auto;
+  align-items: center;
+  gap: var(--tlw-sys-gap);
+  padding: var(--tlw-sys-gap-tight) var(--tlw-sys-gap);
+  background: var(--tlw-sys-color-surface-raised);
+  transition: background 0.15s ease;
+}
+.schedule__day:hover {
+  background: var(--tlw-sys-color-surface);
+}
+.schedule__day[data-past="true"] {
+  opacity: 0.55;
+}
+.schedule__day[data-today="true"] {
+  background: var(--tlw-sys-color-gold-wash);
+  box-shadow: inset 3px 0 0 var(--tlw-sys-color-gold);
+}
+.schedule__date {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--tlw-sys-font-ui);
+  line-height: 1.2;
+}
+.schedule__weekday {
+  font-size: var(--tlw-sys-text-caption);
+  color: var(--tlw-sys-color-ink-muted);
+}
+.schedule__greg {
+  font-size: var(--tlw-ref-text-xs);
+  color: var(--tlw-sys-color-ink-faint);
+}
+.schedule__juz {
+  font-family: var(--tlw-sys-font-display);
+  color: var(--tlw-sys-color-ink);
+}
+.schedule__tags {
+  display: flex;
+  gap: var(--tlw-ref-space-2xs);
+}
+.schedule__tag {
+  font-family: var(--tlw-sys-font-ui);
+  font-size: var(--tlw-ref-text-xs);
+  padding: 0.1rem 0.4rem;
+  border-radius: var(--tlw-ref-radius-sm);
+}
+.schedule__tag[data-kind="friday"] {
+  background: var(--tlw-sys-color-gold-wash);
+  color: var(--tlw-ref-gold-600);
+}
+.schedule__tag[data-kind="ramadan"] {
+  background: var(--tlw-sys-color-lapis-wash);
+  color: var(--tlw-sys-color-lapis);
+}
+
 /* --- Placeholder note (unbuilt views) --------------------------------------- */
 .placeholder {
   color: var(--tlw-sys-color-ink-muted);
