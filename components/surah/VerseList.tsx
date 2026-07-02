@@ -1,6 +1,9 @@
 import type { Verse } from "@/types";
 
-const BISMILLAH = "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ";
+// U+FDFD — the single-glyph bismillah ligature, drawn by Amiri as an ornament.
+const BISMILLAH_GLYPH = "\uFDFD";
+const BISMILLAH_LABEL =
+  "Bismillāh ar-Raḥmān ar-Raḥīm — In the name of God, the Most Merciful, the Most Compassionate";
 
 export function VerseList({
   verses,
@@ -12,8 +15,8 @@ export function VerseList({
   return (
     <div className="verses">
       {showBismillah && (
-        <p className="bismillah ar" lang="ar">
-          {BISMILLAH}
+        <p className="bismillah ar" lang="ar" role="img" aria-label={BISMILLAH_LABEL}>
+          {BISMILLAH_GLYPH}
         </p>
       )}
       {verses.map((v) => (

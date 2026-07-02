@@ -280,12 +280,12 @@
 
 /* --- Verses ----------------------------------------------------------------- */
 .bismillah {
-  font-family: var(--tlw-sys-font-quran);
-  font-size: var(--tlw-ref-text-xl);
+  font-family: var(--tlw-sys-font-arabic);
+  font-size: 3rem;
   text-align: center;
   color: var(--tlw-sys-color-rubric-strong);
   padding-block: var(--tlw-sys-gap-loose);
-  line-height: var(--tlw-sys-leading-arabic);
+  line-height: 1.6;
 }
 .verse {
   padding-block: var(--tlw-sys-gap-loose);
