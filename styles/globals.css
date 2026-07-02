@@ -1,0 +1,50 @@
+/* Token pyramid — no framework: ref (raw facts) → sys (roles) → components. */
+@import "./tokens.ref.css";
+@import "./tokens.sys.css";
+@import "./components.css";
+
+/* ============================================================================
+   RESET — framework-agnostic, minimal normalize.
+   ========================================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  min-height: 100dvh;
+  font-family: var(--tlw-sys-font-body);
+  font-size: var(--tlw-sys-text-body);
+  line-height: var(--tlw-sys-leading-body);
+  color: var(--tlw-sys-color-ink);
+  background: var(--tlw-ref-paper-200);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 { font-size: inherit; font-weight: inherit; }
+b, strong { font-weight: bolder; }
+
+img, svg, video, canvas, audio, iframe, embed, object { display: block; }
+img, video { max-width: 100%; height: auto; }
+
+ul, ol { list-style: none; padding: 0; }
+
+a { color: inherit; text-decoration: inherit; }
+
+input, button, textarea, select { font: inherit; color: inherit; }
+
+button, [type="button"], [type="reset"], [type="submit"] {
+  background-color: transparent;
+  background-image: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+button:disabled { cursor: default; }
+
+/* Arabic text opts into the Qur'anic face + generous leading. */
+[lang="ar"], .ar {
+  font-family: var(--tlw-sys-font-arabic);
+  line-height: var(--tlw-sys-leading-arabic);
+  direction: rtl;
+}

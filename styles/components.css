@@ -1,0 +1,132 @@
+/* ============================================================================
+   COMPONENTS — consume system tokens only.
+   Phase-1 shell: app frame, top bar, bottom nav, view scaffolding.
+   ========================================================================== */
+
+/* --- App frame: fixed top/bottom, scrolling middle -------------------------- */
+.app-frame {
+  display: grid;
+  grid-template-rows: var(--tlw-sys-topbar-h) 1fr var(--tlw-sys-bottomnav-h);
+  height: 100dvh;
+  max-width: var(--tlw-sys-content-max);
+  margin-inline: auto;
+  background: var(--tlw-sys-color-surface);
+  border-inline: 1px solid var(--tlw-sys-color-border);
+}
+
+.app-scroll {
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  padding: var(--tlw-sys-pad-view);
+}
+
+/* --- Top bar ---------------------------------------------------------------- */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: var(--tlw-sys-pad-view);
+  border-bottom: 1px solid var(--tlw-sys-color-border);
+  background: var(--tlw-sys-color-surface-raised);
+}
+.topbar__brand {
+  font-family: var(--tlw-sys-font-quran);
+  font-size: 3rem;
+  line-height: 1.5;
+  color: var(--tlw-sys-color-rubric-strong);
+}
+.topbar__actions {
+  display: flex;
+  gap: var(--tlw-sys-gap);
+  align-items: center;
+  color: var(--tlw-sys-color-ink-soft);
+}
+
+/* --- Bottom nav ------------------------------------------------------------- */
+.bottomnav {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--tlw-sys-color-border);
+  background: var(--tlw-sys-color-surface-raised);
+}
+.bottomnav__tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--tlw-ref-space-2xs);
+  font-size: var(--tlw-sys-text-caption);
+  color: var(--tlw-sys-color-ink-muted);
+  transition: color 0.15s ease;
+}
+.bottomnav__tab[data-active="true"] {
+  color: var(--tlw-sys-color-rubric);
+}
+.bottomnav__tab:hover {
+  color: var(--tlw-sys-color-ink);
+}
+
+/* --- View scaffolding ------------------------------------------------------- */
+.view__header {
+  margin-bottom: var(--tlw-sys-gap-loose);
+}
+.view__title {
+  font-family: var(--tlw-sys-font-display);
+  font-size: var(--tlw-sys-text-display);
+  line-height: var(--tlw-ref-leading-tight);
+  color: var(--tlw-sys-color-ink);
+}
+.view__subtitle {
+  color: var(--tlw-sys-color-ink-muted);
+  margin-top: var(--tlw-sys-gap-tight);
+}
+
+/* --- Date chip -------------------------------------------------------------- */
+.datechip {
+  display: inline-flex;
+  gap: var(--tlw-sys-gap-tight);
+  align-items: baseline;
+  font-size: var(--tlw-sys-text-caption);
+  color: var(--tlw-sys-color-ink-muted);
+}
+.datechip__hijri {
+  color: var(--tlw-sys-color-rubric);
+  font-weight: 600;
+}
+
+/* --- Custom card (today's recitation customs) ------------------------------- */
+.custom-card {
+  border: 1px solid var(--tlw-sys-color-border);
+  border-radius: var(--tlw-ref-radius-md);
+  padding: var(--tlw-sys-gap-loose);
+  margin-bottom: var(--tlw-sys-gap);
+  background: var(--tlw-sys-color-surface-raised);
+}
+.custom-card__label {
+  font-size: var(--tlw-sys-text-caption);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--tlw-sys-color-gold);
+  margin-bottom: var(--tlw-sys-gap-tight);
+}
+.custom-card__title {
+  font-family: var(--tlw-sys-font-display);
+  font-size: var(--tlw-sys-text-title);
+  color: var(--tlw-sys-color-ink);
+}
+.custom-card__title-ar {
+  font-family: var(--tlw-sys-font-arabic);
+  line-height: var(--tlw-sys-leading-arabic);
+  margin-inline-start: var(--tlw-sys-gap-tight);
+  color: var(--tlw-sys-color-ink-soft);
+}
+.custom-card__desc {
+  margin-top: var(--tlw-sys-gap-tight);
+  color: var(--tlw-sys-color-ink-soft);
+}
+
+/* --- Placeholder note (unbuilt views) --------------------------------------- */
+.placeholder {
+  color: var(--tlw-sys-color-ink-muted);
+  font-style: italic;
+}

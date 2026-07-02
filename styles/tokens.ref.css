@@ -1,0 +1,64 @@
+/* ============================================================================
+   TOKENS — REFERENCE LAYER (raw facts, no roles)
+   The illuminated-muṣḥaf palette: aged rag paper, warm ink, rubric red,
+   muted gold and lapis for ornament. Reference tokens are never consumed by
+   components directly — the system layer (tokens.sys.css) maps them to roles.
+   ========================================================================== */
+:root {
+  /* --- Paper & ink ------------------------------------------------------- */
+  --tlw-ref-paper-50: #faf6ec;   /* lightest page */
+  --tlw-ref-paper-100: #f4ecd8;  /* aged rag paper ground */
+  --tlw-ref-paper-200: #e8dcc0;  /* deeper margin tone */
+  --tlw-ref-paper-300: #d8c8a4;  /* border / rule lines */
+
+  --tlw-ref-ink-900: #1a1410;    /* near-black warm — body */
+  --tlw-ref-ink-700: #3d332a;    /* softened ink */
+  --tlw-ref-ink-500: #6b5d4d;    /* muted — captions */
+  --tlw-ref-ink-300: #9c8c76;    /* faint — disabled */
+
+  /* --- Rubric (cinnabar / vermilion) ------------------------------------- */
+  --tlw-ref-rubric-600: #9e2b25; /* deep red — section markers */
+  --tlw-ref-rubric-500: #b83a2e; /* rubric emphasis */
+  --tlw-ref-rubric-100: #f0d9d2; /* rubric wash */
+
+  /* --- Gold (ornament, roundels) ----------------------------------------- */
+  --tlw-ref-gold-600: #9a7b2b;   /* deep illuminated gold */
+  --tlw-ref-gold-500: #b8912f;   /* muted illuminated gold */
+  --tlw-ref-gold-300: #d9bd77;   /* highlight */
+  --tlw-ref-gold-100: #efe2be;   /* gold wash */
+
+  /* --- Lapis (secondary ornament) ---------------------------------------- */
+  --tlw-ref-lapis-600: #2a3f6b;  /* deep blue */
+  --tlw-ref-lapis-400: #4a5f8c;  /* lapis accent */
+  --tlw-ref-lapis-100: #d6ddec;  /* lapis wash */
+
+  /* --- Spacing scale ----------------------------------------------------- */
+  --tlw-ref-space-2xs: 0.25rem;
+  --tlw-ref-space-xs: 0.5rem;
+  --tlw-ref-space-sm: 0.75rem;
+  --tlw-ref-space-base: 1rem;
+  --tlw-ref-space-md: 1.5rem;
+  --tlw-ref-space-lg: 2rem;
+  --tlw-ref-space-xl: 3rem;
+  --tlw-ref-space-2xl: 4rem;
+
+  /* --- Type scale -------------------------------------------------------- */
+  --tlw-ref-text-xs: 0.75rem;
+  --tlw-ref-text-sm: 0.875rem;
+  --tlw-ref-text-base: 1rem;
+  --tlw-ref-text-lg: 1.25rem;
+  --tlw-ref-text-xl: 1.5rem;
+  --tlw-ref-text-2xl: 2rem;
+  --tlw-ref-text-3xl: 2.75rem;
+
+  /* --- Line heights ------------------------------------------------------ */
+  --tlw-ref-leading-tight: 1.15;
+  --tlw-ref-leading-normal: 1.5;
+  --tlw-ref-leading-relaxed: 1.75;
+  --tlw-ref-leading-arabic: 2.1;   /* generous for diacritics */
+
+  /* --- Radii & lines ----------------------------------------------------- */
+  --tlw-ref-radius-sm: 3px;
+  --tlw-ref-radius-md: 6px;
+  --tlw-ref-radius-round: 999px;
+}

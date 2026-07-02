@@ -1,0 +1,53 @@
+/* ============================================================================
+   TOKENS — SYSTEM LAYER (roles, references ref layer)
+   Components consume ONLY these. Swap a ref value and every role follows.
+   ========================================================================== */
+:root {
+  /* --- Color roles ------------------------------------------------------- */
+  --tlw-sys-color-surface: var(--tlw-ref-paper-100);
+  --tlw-sys-color-surface-raised: var(--tlw-ref-paper-50);
+  --tlw-sys-color-surface-sunken: var(--tlw-ref-paper-200);
+  --tlw-sys-color-border: var(--tlw-ref-paper-300);
+
+  --tlw-sys-color-ink: var(--tlw-ref-ink-900);
+  --tlw-sys-color-ink-soft: var(--tlw-ref-ink-700);
+  --tlw-sys-color-ink-muted: var(--tlw-ref-ink-500);
+  --tlw-sys-color-ink-faint: var(--tlw-ref-ink-300);
+
+  --tlw-sys-color-rubric: var(--tlw-ref-rubric-500);
+  --tlw-sys-color-rubric-strong: var(--tlw-ref-rubric-600);
+  --tlw-sys-color-rubric-wash: var(--tlw-ref-rubric-100);
+
+  --tlw-sys-color-gold: var(--tlw-ref-gold-500);
+  --tlw-sys-color-gold-bright: var(--tlw-ref-gold-300);
+  --tlw-sys-color-gold-wash: var(--tlw-ref-gold-100);
+
+  --tlw-sys-color-lapis: var(--tlw-ref-lapis-400);
+  --tlw-sys-color-lapis-wash: var(--tlw-ref-lapis-100);
+
+  /* --- Fonts (wired to next/font CSS variables) -------------------------- */
+  --tlw-sys-font-body: var(--font-body), Georgia, serif;
+  --tlw-sys-font-display: var(--font-display), Georgia, serif;
+  --tlw-sys-font-arabic: var(--font-arabic), "Amiri Quran", serif;
+  --tlw-sys-font-quran: var(--font-quran), var(--font-arabic), "Amiri Quran", serif;
+
+  /* --- Type roles -------------------------------------------------------- */
+  --tlw-sys-text-caption: var(--tlw-ref-text-sm);
+  --tlw-sys-text-body: var(--tlw-ref-text-base);
+  --tlw-sys-text-title: var(--tlw-ref-text-xl);
+  --tlw-sys-text-display: var(--tlw-ref-text-3xl);
+
+  --tlw-sys-leading-body: var(--tlw-ref-leading-normal);
+  --tlw-sys-leading-arabic: var(--tlw-ref-leading-arabic);
+
+  /* --- Spacing roles ----------------------------------------------------- */
+  --tlw-sys-gap-tight: var(--tlw-ref-space-xs);
+  --tlw-sys-gap: var(--tlw-ref-space-base);
+  --tlw-sys-gap-loose: var(--tlw-ref-space-md);
+  --tlw-sys-pad-view: var(--tlw-ref-space-md);
+
+  /* --- Shell metrics ----------------------------------------------------- */
+  --tlw-sys-topbar-h: 6rem;
+  --tlw-sys-bottomnav-h: 4rem;
+  --tlw-sys-content-max: 48rem;
+}
