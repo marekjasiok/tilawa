@@ -1,21 +1,24 @@
 import type { Metadata } from "next";
-import { EB_Garamond, Amiri, Amiri_Quran } from "next/font/google";
+import { Newsreader, Roboto, Amiri, Amiri_Quran } from "next/font/google";
 import "@/styles/globals.css";
 import { TopBar } from "@/components/layout/TopBar";
 import { BottomNav } from "@/components/layout/BottomNav";
 
-const garamond = EB_Garamond({
+// Content voice: Newsreader (literary serif, optical sizing) — prose,
+// translations, and display headings.
+const newsreader = Newsreader({
   subsets: ["latin"],
-  variable: "--font-body",
+  style: ["normal", "italic"],
+  weight: ["400", "500", "600"],
+  variable: "--font-prose",
   display: "swap",
 });
 
-// EB Garamond doubles as the display face; a dedicated display font can be
-// swapped in here later without touching components (they read --font-display).
-const garamondDisplay = EB_Garamond({
+// UI voice: Roboto (as dkw) — nav, labels, badges, stats, links, small copy.
+const roboto = Roboto({
   subsets: ["latin"],
-  weight: ["500", "600"],
-  variable: "--font-display",
+  weight: ["400", "500", "700"],
+  variable: "--font-ui",
   display: "swap",
 });
 
@@ -52,7 +55,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${garamond.variable} ${garamondDisplay.variable} ${amiri.variable} ${amiriQuran.variable}`}
+      className={`${newsreader.variable} ${roboto.variable} ${amiri.variable} ${amiriQuran.variable}`}
     >
       <body>
         <div className="app-frame">

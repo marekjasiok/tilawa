@@ -26,8 +26,11 @@
   --tlw-sys-color-lapis-wash: var(--tlw-ref-lapis-100);
 
   /* --- Fonts (wired to next/font CSS variables) -------------------------- */
-  --tlw-sys-font-body: var(--font-body), Georgia, serif;
-  --tlw-sys-font-display: var(--font-display), Georgia, serif;
+  /* UI/chrome voice (default): Roboto. Content voice: Newsreader. */
+  --tlw-sys-font-body: var(--font-ui), system-ui, sans-serif;
+  --tlw-sys-font-ui: var(--font-ui), system-ui, sans-serif;
+  --tlw-sys-font-display: var(--font-prose), Georgia, serif;
+  --tlw-sys-font-prose: var(--font-prose), Georgia, serif;
   --tlw-sys-font-arabic: var(--font-arabic), "Amiri Quran", serif;
   --tlw-sys-font-quran: var(--font-quran), var(--font-arabic), "Amiri Quran", serif;
 

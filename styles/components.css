@@ -77,6 +77,7 @@
   color: var(--tlw-sys-color-ink);
 }
 .view__subtitle {
+  font-family: var(--tlw-sys-font-prose);
   color: var(--tlw-sys-color-ink-muted);
   margin-top: var(--tlw-sys-gap-tight);
 }
@@ -121,6 +122,7 @@
   color: var(--tlw-sys-color-ink-soft);
 }
 .custom-card__desc {
+  font-family: var(--tlw-sys-font-prose);
   margin-top: var(--tlw-sys-gap-tight);
   color: var(--tlw-sys-color-ink-soft);
 }
@@ -315,6 +317,7 @@
 .verse__num::before { content: "\FD3F"; color: var(--tlw-sys-color-gold-bright); } /* ﴿ */
 .verse__num::after  { content: "\FD3E"; color: var(--tlw-sys-color-gold-bright); } /* ﴾ */
 .verse__en {
+  font-family: var(--tlw-sys-font-prose);
   margin-top: var(--tlw-sys-gap);
   color: var(--tlw-sys-color-ink-soft);
   line-height: var(--tlw-ref-leading-relaxed);
