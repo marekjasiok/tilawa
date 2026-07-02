@@ -1,29 +1,37 @@
 # Sūrah 102 — At-Takathur (التكاثر). 8 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 102
 verses:
   - ayah: 1
     text_uthmani: ' أَلْهَىٰكُمُ ٱلتَّكَاثُرُ'
+    transliteration: Alhakumu attakathur
     translation: Striving for more distracts you
   - ayah: 2
     text_uthmani: حَتَّىٰ زُرْتُمُ ٱلْمَقَابِرَ
+    transliteration: Hatta zurtumu almaqabir
     translation: until you go into your graves.
   - ayah: 3
     text_uthmani: كَلَّا سَوْفَ تَعْلَمُونَ
+    transliteration: Kalla sawfa taAAlamoon
     translation: No indeed! You will come to know.
   - ayah: 4
     text_uthmani: ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ
+    transliteration: Thumma kalla sawfa taAAlamoon
     translation: No indeed! In the end you will come to know.
   - ayah: 5
     text_uthmani: كَلَّا لَوْ تَعْلَمُونَ عِلْمَ ٱلْيَقِينِ
+    transliteration: Kalla law taAAlamoona AAilma alyaqeen
     translation: No indeed! If only you knew for certain.
   - ayah: 6
     text_uthmani: لَتَرَوُنَّ ٱلْجَحِيمَ
+    transliteration: Latarawunna aljaheem
     translation: You will most definitely see Hellfire,
   - ayah: 7
     text_uthmani: ثُمَّ لَتَرَوُنَّهَا عَيْنَ ٱلْيَقِينِ
+    transliteration: Thumma latarawunnaha AAayna alyaqeen
     translation: you will see it with the eye of certainty.
   - ayah: 8
     text_uthmani: ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ
+    transliteration: Thumma latus-alunna yawma-ithin AAaniannaAAeem
     translation: On that Day, you will be asked about your pleasures.

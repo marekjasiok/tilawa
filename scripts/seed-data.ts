@@ -21,6 +21,9 @@ const DATA = join(dirname(fileURLToPath(import.meta.url)), "..", "data");
 // Default translation: Abdel Haleem (Oxford World's Classics) — literary,
 // readable, clean (no inline footnote markup). See /resources/translations.
 const TRANSLATION = { id: 85, name: "M.A.S. Abdel Haleem" };
+// Latin transliteration — a pronunciation aid for readers not fluent in the
+// Arabic script. Quran.com resource 57.
+const TRANSLITERATION = { id: 57, name: "Transliteration" };
 
 const stripHtml = (s: string) =>
   s.replace(/<sup[^>]*>.*?<\/sup>/g, "").replace(/<[^>]+>/g, "").trim();
@@ -95,13 +98,17 @@ async function fetchChapterVerses(chapterId: number) {
   let page = 1;
   for (;;) {
     const data = await getJSON(
-      `/verses/by_chapter/${chapterId}?fields=text_uthmani&translations=${TRANSLATION.id}&per_page=50&page=${page}&language=en`
+      `/verses/by_chapter/${chapterId}?fields=text_uthmani&translations=${TRANSLATION.id},${TRANSLITERATION.id}&per_page=50&page=${page}&language=en`
     );
     for (const v of data.verses) {
+      const byId = new Map<number, string>(
+        (v.translations ?? []).map((t: any) => [t.resource_id, t.text])
+      );
       verses.push({
         ayah: v.verse_number,
         text_uthmani: v.text_uthmani,
-        translation: stripHtml(v.translations?.[0]?.text ?? ""),
+        transliteration: stripHtml(byId.get(TRANSLITERATION.id) ?? ""),
+        translation: stripHtml(byId.get(TRANSLATION.id) ?? ""),
       });
     }
     if (!data.pagination?.next_page) break;
@@ -123,7 +130,7 @@ async function seedVerses(surahs: any[]) {
     }
     total += verses.length;
     const header = `# Sūrah ${s.num} — ${s.name_translit} (${s.name_ar}). ${verses.length} āyāt.
-# Uthmānī text + English (${TRANSLATION.name}). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (${TRANSLATION.name}). Quran.com API v4. Generated — do not hand-edit.
 `;
     writeFileSync(
       join(dir, `${s.num}.yaml`),

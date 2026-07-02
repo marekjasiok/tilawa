@@ -1,56 +1,73 @@
 # Sūrah 86 — At-Tariq (الطارق). 17 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 86
 verses:
   - ayah: 1
     text_uthmani: ' وَٱلسَّمَآءِ وَٱلطَّارِقِ'
+    transliteration: Wassama-i wattariq
     translation: By the sky and the night-comer––
   - ayah: 2
     text_uthmani: وَمَآ أَدْرَىٰكَ مَا ٱلطَّارِقُ
+    transliteration: Wama adraka ma attariq
     translation: What will explain to you what the night-comer is?
   - ayah: 3
     text_uthmani: ٱلنَّجْمُ ٱلثَّاقِبُ
+    transliteration: Annajmu aththaqib
     translation: The piercing star––
   - ayah: 4
     text_uthmani: إِن كُلُّ نَفْسٍ لَّمَّا عَلَيْهَا حَافِظٌ
+    transliteration: In kullu nafsin lamma AAalayha hafith
     translation: there is a watcher over every soul.
   - ayah: 5
     text_uthmani: فَلْيَنظُرِ ٱلْإِنسَـٰنُ مِمَّ خُلِقَ
+    transliteration: Falyanthuri al-insanumimma khuliq
     translation: Man should reflect on what he was created from.
   - ayah: 6
     text_uthmani: خُلِقَ مِن مَّآءٍ دَافِقٍ
+    transliteration: Khuliqa min ma-in dafiq
     translation: He is created from spurting fluid,
   - ayah: 7
     text_uthmani: يَخْرُجُ مِنۢ بَيْنِ ٱلصُّلْبِ وَٱلتَّرَآئِبِ
+    transliteration: Yakhruju min bayni assulbi wattara-ib
     translation: 'then he emerges from between the backbone and breastbone:'
   - ayah: 8
     text_uthmani: إِنَّهُۥ عَلَىٰ رَجْعِهِۦ لَقَادِرٌ
+    transliteration: Innahu AAala rajAAihi laqadir
     translation: God is certainly able to bring him back to life.
   - ayah: 9
     text_uthmani: يَوْمَ تُبْلَى ٱلسَّرَآئِرُ
+    transliteration: Yawma tubla assara-ir
     translation: On the Day when secrets are laid bare
   - ayah: 10
     text_uthmani: فَمَا لَهُۥ مِن قُوَّةٍ وَلَا نَاصِرٍ
+    transliteration: Fama lahu min quwwatin wala nasir
     translation: he will have no power and no one to help him.
   - ayah: 11
     text_uthmani: وَٱلسَّمَآءِ ذَاتِ ٱلرَّجْعِ
+    transliteration: Wassama-i thati arrajAA
     translation: By the sky and its recurring rain,
   - ayah: 12
     text_uthmani: وَٱلْأَرْضِ ذَاتِ ٱلصَّدْعِ
+    transliteration: Wal-ardi thati assadAA
     translation: by the earth that cracks open!
   - ayah: 13
     text_uthmani: إِنَّهُۥ لَقَوْلٌ فَصْلٌ
+    transliteration: Innahu laqawlun fasl
     translation: This is truly a decisive statement;
   - ayah: 14
     text_uthmani: وَمَا هُوَ بِٱلْهَزْلِ
+    transliteration: Wama huwa bilhazl
     translation: it is not something to be taken lightly.
   - ayah: 15
     text_uthmani: إِنَّهُمْ يَكِيدُونَ كَيْدًا
+    transliteration: Innahum yakeedoona kayda
     translation: They plot and scheme,
   - ayah: 16
     text_uthmani: وَأَكِيدُ كَيْدًا
+    transliteration: Waakeedu kayda
     translation: 'but so do I:'
   - ayah: 17
     text_uthmani: فَمَهِّلِ ٱلْكَـٰفِرِينَ أَمْهِلْهُمْ رُوَيْدًۢا
+    transliteration: Famahhili alkafireena amhilhum ruwayda
     translation: '[Prophet], let the disbelievers be, let them be for a while.'

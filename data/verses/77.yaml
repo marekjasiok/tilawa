@@ -1,155 +1,205 @@
 # Sūrah 77 — Al-Mursalat (المرسلات). 50 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 77
 verses:
   - ayah: 1
     text_uthmani: ' وَٱلْمُرْسَلَـٰتِ عُرْفًا'
+    transliteration: Walmursalati AAurfa
     translation: By the [winds] sent forth in swift succession,
   - ayah: 2
     text_uthmani: فَٱلْعَـٰصِفَـٰتِ عَصْفًا
+    transliteration: FalAAasifati AAasfa
     translation: violently storming,
   - ayah: 3
     text_uthmani: وَٱلنَّـٰشِرَٰتِ نَشْرًا
+    transliteration: Wannashirati nashra
     translation: scattering far and wide,
   - ayah: 4
     text_uthmani: فَٱلْفَـٰرِقَـٰتِ فَرْقًا
+    transliteration: Falfariqati farqa
     translation: separating forcefully,
   - ayah: 5
     text_uthmani: فَٱلْمُلْقِيَـٰتِ ذِكْرًا
+    transliteration: Falmulqiyati thikra
     translation: delivering a reminder,
   - ayah: 6
     text_uthmani: عُذْرًا أَوْ نُذْرًا
+    transliteration: AAuthran aw nuthra
     translation: 'as a proof or a warning:'
   - ayah: 7
     text_uthmani: إِنَّمَا تُوعَدُونَ لَوَٰقِعٌ
+    transliteration: Innama tooAAadoona lawaqiAA
     translation: what you are promised will come to pass.
   - ayah: 8
     text_uthmani: فَإِذَا ٱلنُّجُومُ طُمِسَتْ
+    transliteration: Fa-itha annujoomu tumisat
     translation: When the stars are dimmed
   - ayah: 9
     text_uthmani: وَإِذَا ٱلسَّمَآءُ فُرِجَتْ
+    transliteration: Wa-itha assamao furijat
     translation: and the sky is torn apart,
   - ayah: 10
     text_uthmani: وَإِذَا ٱلْجِبَالُ نُسِفَتْ
+    transliteration: Wa-itha aljibalu nusifat
     translation: when the mountains are turned to dust
   - ayah: 11
     text_uthmani: وَإِذَا ٱلرُّسُلُ أُقِّتَتْ
+    transliteration: Wa-itha arrusulu oqqitat
     translation: and the messengers given their appointed time––
   - ayah: 12
     text_uthmani: لِأَىِّ يَوْمٍ أُجِّلَتْ
+    transliteration: Li-ayyi yawmin ojjilat
     translation: for what Day has all this been set?
   - ayah: 13
     text_uthmani: لِيَوْمِ ٱلْفَصْلِ
+    transliteration: Liyawmi alfasl
     translation: The Day of Decision.
   - ayah: 14
     text_uthmani: وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلْفَصْلِ
+    transliteration: Wama adraka ma yawmualfasl
     translation: What will explain to you what the Day of Decision is?
   - ayah: 15
     text_uthmani: وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ
+    transliteration: Waylun yawma-ithin lilmukaththibeen
     translation: Woe, on that Day, to those who denied the truth!
   - ayah: 16
     text_uthmani: أَلَمْ نُهْلِكِ ٱلْأَوَّلِينَ
+    transliteration: Alam nuhliki al-awwaleen
     translation: Did We not destroy the first [of them]?
   - ayah: 17
     text_uthmani: ثُمَّ نُتْبِعُهُمُ ٱلْـَٔاخِرِينَ
+    transliteration: Thumma nutbiAAuhumu al-akhireen
     translation: 'We shall make the last follow them:'
   - ayah: 18
     text_uthmani: كَذَٰلِكَ نَفْعَلُ بِٱلْمُجْرِمِينَ
+    transliteration: Kathalika nafAAalu bilmujrimeen
     translation: this is how We deal with the guilty.
   - ayah: 19
     text_uthmani: وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ
+    transliteration: Waylun yawma-ithin lilmukaththibeen
     translation: Woe, on that Day, to those who denied the truth!
   - ayah: 20
     text_uthmani: أَلَمْ نَخْلُقكُّم مِّن مَّآءٍ مَّهِينٍ
+    transliteration: Alam nakhluqkum min ma-in maheen
     translation: Did We not make you from an underrated fluid
   - ayah: 21
     text_uthmani: فَجَعَلْنَـٰهُ فِى قَرَارٍ مَّكِينٍ
+    transliteration: FajaAAalnahu fee qararinmakeen
     translation: which We housed in a safe lodging
   - ayah: 22
     text_uthmani: إِلَىٰ قَدَرٍ مَّعْلُومٍ
+    transliteration: Ila qadarin maAAloom
     translation: for a determined period?
   - ayah: 23
     text_uthmani: فَقَدَرْنَا فَنِعْمَ ٱلْقَـٰدِرُونَ
+    transliteration: Faqadarna faniAAma alqadiroon
     translation: 'We determine [it]: how excellently We determine!'
   - ayah: 24
     text_uthmani: وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ
+    transliteration: Waylun yawma-ithin lilmukaththibeen
     translation: Woe, on that Day, to those who denied the truth!
   - ayah: 25
     text_uthmani: أَلَمْ نَجْعَلِ ٱلْأَرْضَ كِفَاتًا
+    transliteration: Alam najAAali al-arda kifata
     translation: Did We not make the earth a home
   - ayah: 26
     text_uthmani: أَحْيَآءً وَأَمْوَٰتًا
+    transliteration: Ahyaan waamwata
     translation: for the living and the dead?
   - ayah: 27
     text_uthmani: وَجَعَلْنَا فِيهَا رَوَٰسِىَ شَـٰمِخَـٰتٍ وَأَسْقَيْنَـٰكُم مَّآءً فُرَاتًا
+    transliteration: WajaAAalna feeha rawasiyashamikhatin waasqaynakum maan furata
     translation: Did We not place firm, lofty mountains on it and provide you with sweet water?
   - ayah: 28
     text_uthmani: وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ
+    transliteration: Waylun yawma-ithin lilmukaththibeen
     translation: Woe, on that Day, to those who denied the truth!
   - ayah: 29
     text_uthmani: ٱنطَلِقُوٓا۟ إِلَىٰ مَا كُنتُم بِهِۦ تُكَذِّبُونَ
+    transliteration: Intaliqoo ila ma kuntumbihi tukaththiboon
     translation: They will be told, ‘Go to that which you used to deny!
   - ayah: 30
     text_uthmani: ٱنطَلِقُوٓا۟ إِلَىٰ ظِلٍّ ذِى ثَلَـٰثِ شُعَبٍ
+    transliteration: Intaliqoo ila thillinthee thalathi shuAAab
     translation: Go to a shadow of smoke!’ It rises in three columns;
   - ayah: 31
     text_uthmani: لَّا ظَلِيلٍ وَلَا يُغْنِى مِنَ ٱللَّهَبِ
+    transliteration: La thaleelin walayughnee mina allahab
     translation: no shade does it give, nor relief from the flame;
   - ayah: 32
     text_uthmani: إِنَّهَا تَرْمِى بِشَرَرٍ كَٱلْقَصْرِ
+    transliteration: Innaha tarmee bishararin kalqasr
     translation: it shoots out sparks as large as treetrunks
   - ayah: 33
     text_uthmani: كَأَنَّهُۥ جِمَـٰلَتٌ صُفْرٌ
+    transliteration: Kaannahu jimalatun sufr
     translation: and as bright as copper.
   - ayah: 34
     text_uthmani: وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ
+    transliteration: Waylun yawma-ithin lilmukaththibeen
     translation: Woe, on that Day, to those who denied the truth!
   - ayah: 35
     text_uthmani: هَـٰذَا يَوْمُ لَا يَنطِقُونَ
+    transliteration: Hatha yawmu la yantiqoon
     translation: On that Day they will be speechless,
   - ayah: 36
     text_uthmani: وَلَا يُؤْذَنُ لَهُمْ فَيَعْتَذِرُونَ
+    transliteration: Wala yu/thanu lahum fayaAAtathiroon
     translation: and they will be given no chance to offer any excuses.
   - ayah: 37
     text_uthmani: وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ
+    transliteration: Waylun yawma-ithin lilmukaththibeen
     translation: Woe, on that Day, to those who denied the truth!
   - ayah: 38
     text_uthmani: هَـٰذَا يَوْمُ ٱلْفَصْلِ ۖ جَمَعْنَـٰكُمْ وَٱلْأَوَّلِينَ
+    transliteration: Hatha yawmu alfasli jamaAAnakumwal-awwaleen
     translation: '[They will be told], ‘This is the Day of Decision: We have gathered you and earlier generations.'
   - ayah: 39
     text_uthmani: فَإِن كَانَ لَكُمْ كَيْدٌ فَكِيدُونِ
+    transliteration: Fa-in kana lakum kaydun fakeedoon
     translation: If you have any plots against Me, try them now.’
   - ayah: 40
     text_uthmani: وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ
+    transliteration: Waylun yawma-ithin lilmukaththibeen
     translation: Woe, on that Day, to those who denied the truth!
   - ayah: 41
     text_uthmani: إِنَّ ٱلْمُتَّقِينَ فِى ظِلَـٰلٍ وَعُيُونٍ
+    transliteration: Inna almuttaqeena fee thilalinwaAAuyoon
     translation: But those who took heed of God will enjoy cool shade, springs,
   - ayah: 42
     text_uthmani: وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ
+    transliteration: Wafawakiha mimma yashtahoon
     translation: and any fruit they desire;
   - ayah: 43
     text_uthmani: كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَا كُنتُمْ تَعْمَلُونَ
+    transliteration: Kuloo washraboo hanee-an bimakuntum taAAmaloon
     translation: '[they will be told], ‘Eat and drink to your hearts’ content as a reward for your deeds:'
   - ayah: 44
     text_uthmani: إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ
+    transliteration: Inna kathalika najzee almuhsineen
     translation: this is how We reward those who do good.’
   - ayah: 45
     text_uthmani: وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ
+    transliteration: Waylun yawma-ithin lilmukaththibeen
     translation: Woe, on that Day, to those who denied the truth!
   - ayah: 46
     text_uthmani: كُلُوا۟ وَتَمَتَّعُوا۟ قَلِيلًا إِنَّكُم مُّجْرِمُونَ
+    transliteration: Kuloo watamattaAAoo qaleelan innakummujrimoon
     translation: '[You may] eat and enjoy yourselves for a short while, evildoers that you are.'
   - ayah: 47
     text_uthmani: وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ
+    transliteration: Waylun yawma-ithin lilmukaththibeen
     translation: Woe, on that Day, to those who denied the truth!
   - ayah: 48
     text_uthmani: وَإِذَا قِيلَ لَهُمُ ٱرْكَعُوا۟ لَا يَرْكَعُونَ
+    transliteration: Wa-itha qeela lahumu irkaAAoo layarkaAAoon
     translation: When they are told, ‘Bow down in prayer,’ they do not do so.
   - ayah: 49
     text_uthmani: وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ
+    transliteration: Waylun yawma-ithin lilmukaththibeen
     translation: Woe, on that Day, to those who denied the truth!
   - ayah: 50
     text_uthmani: فَبِأَىِّ حَدِيثٍۭ بَعْدَهُۥ يُؤْمِنُونَ
+    transliteration: Fabi-ayyi hadeethin baAAdahuyu/minoon
     translation: In what revelation, after this, will they believe?

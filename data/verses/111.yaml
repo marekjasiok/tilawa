@@ -1,20 +1,25 @@
 # Sūrah 111 — Al-Masad (المسد). 5 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 111
 verses:
   - ayah: 1
     text_uthmani: ' تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ'
+    transliteration: Tabbat yada abee lahabin watab
     translation: May the hands of Abu Lahab be ruined! May he be ruined too!
   - ayah: 2
     text_uthmani: مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ
+    transliteration: Ma aghna AAanhu maluhuwama kasab
     translation: 'Neither his wealth nor his gains will help him:'
   - ayah: 3
     text_uthmani: سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ
+    transliteration: Sayasla naran thatalahab
     translation: he will burn in the Flaming Fire––
   - ayah: 4
     text_uthmani: وَٱمْرَأَتُهُۥ حَمَّالَةَ ٱلْحَطَبِ
+    transliteration: Wamraatuhu hammalata alhatab
     translation: and so will his wife, the firewood-carrier,
   - ayah: 5
     text_uthmani: فِى جِيدِهَا حَبْلٌ مِّن مَّسَدٍۭ
+    transliteration: Fee jeediha hablun min masad
     translation: with a palm-fibre rope around her neck.

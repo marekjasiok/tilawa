@@ -1,161 +1,213 @@
 # Sūrah 69 — Al-Haqqah (الحاقة). 52 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 69
 verses:
   - ayah: 1
     text_uthmani: ' ٱلْحَآقَّةُ'
+    transliteration: Alhaqqa
     translation: The Inevitable Hour!
   - ayah: 2
     text_uthmani: مَا ٱلْحَآقَّةُ
+    transliteration: Ma alhaqqa
     translation: What is the Inevitable Hour?
   - ayah: 3
     text_uthmani: وَمَآ أَدْرَىٰكَ مَا ٱلْحَآقَّةُ
+    transliteration: Wama adraka ma alhaqqa
     translation: What will explain to you what the Inevitable Hour is?
   - ayah: 4
     text_uthmani: كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ
+    transliteration: Kaththabat thamoodu waAAadun bilqariAAa
     translation: 'The people of Thamud and ''Ad denied that the crashing blowwould come:'
   - ayah: 5
     text_uthmani: فَأَمَّا ثَمُودُ فَأُهْلِكُوا۟ بِٱلطَّاغِيَةِ
+    transliteration: Faamma thamoodu faohlikoo bittaghiya
     translation: Thamud was destroyed by a deafening blast;
   - ayah: 6
     text_uthmani: وَأَمَّا عَادٌ فَأُهْلِكُوا۟ بِرِيحٍ صَرْصَرٍ عَاتِيَةٍ
+    transliteration: Waamma AAadun faohlikoo bireehinsarsarin AAatiya
     translation: Ad was destroyed by a furious wind
   - ayah: 7
     text_uthmani: سَخَّرَهَا عَلَيْهِمْ سَبْعَ لَيَالٍ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومًا فَتَرَى ٱلْقَوْمَ فِيهَا صَرْعَىٰ كَأَنَّهُمْ أَعْجَازُ نَخْلٍ خَاوِيَةٍ
+    transliteration: Sakhkharaha AAalayhim sabAAa layalinwathamaniyata ayyamin husooman fataraalqawma feeha sarAAa kaannahum aAAjazunakhlin khawiya
     translation: that God let loose against them for seven consecutive nights, eight consecutive days, so that you could have seen its people lying dead like hollow palm-trunks.
   - ayah: 8
     text_uthmani: فَهَلْ تَرَىٰ لَهُم مِّنۢ بَاقِيَةٍ
+    transliteration: Fahal tara lahum min baqiya
     translation: Can you see any trace of them now?
   - ayah: 9
     text_uthmani: وَجَآءَ فِرْعَوْنُ وَمَن قَبْلَهُۥ وَٱلْمُؤْتَفِكَـٰتُ بِٱلْخَاطِئَةِ
+    transliteration: Wajaa firAAawnu waman qablahu walmu/tafikatubilkhati-a
     translation: And there came Pharaoh and those before him and the overturned cities with sin.
   - ayah: 10
     text_uthmani: فَعَصَوْا۟ رَسُولَ رَبِّهِمْ فَأَخَذَهُمْ أَخْذَةً رَّابِيَةً
+    transliteration: FaAAasaw rasoola rabbihim faakhathahumakhthatan rabiya
     translation: these people committed grave sins and disobeyed the messenger of their Lord, so He seized them with an ever-tightening grip.
   - ayah: 11
     text_uthmani: إِنَّا لَمَّا طَغَا ٱلْمَآءُ حَمَلْنَـٰكُمْ فِى ٱلْجَارِيَةِ
+    transliteration: Inna lamma taghaalmao hamalnakum fee aljariya
     translation: But when the Flood rose high, We saved you in the floating ship,
   - ayah: 12
     text_uthmani: لِنَجْعَلَهَا لَكُمْ تَذْكِرَةً وَتَعِيَهَآ أُذُنٌ وَٰعِيَةٌ
+    transliteration: LinajAAalaha lakum tathkiratanwataAAiyaha othunun waAAiya
     translation: 'making that event a reminder for you: attentive ears may take heed.'
   - ayah: 13
     text_uthmani: فَإِذَا نُفِخَ فِى ٱلصُّورِ نَفْخَةٌ وَٰحِدَةٌ
+    transliteration: Fa-itha nufikha fee assoorinafkhatun wahida
     translation: When the Trumpet is sounded a single time,
   - ayah: 14
     text_uthmani: وَحُمِلَتِ ٱلْأَرْضُ وَٱلْجِبَالُ فَدُكَّتَا دَكَّةً وَٰحِدَةً
+    transliteration: Wahumilati al-ardu waljibalufadukkata dakkatan wahida
     translation: when the earth and its mountains are raised high and then crushed with a single blow,
   - ayah: 15
     text_uthmani: فَيَوْمَئِذٍ وَقَعَتِ ٱلْوَاقِعَةُ
+    transliteration: Fayawma-ithin waqaAAati alwaqiAAa
     translation: on that Day the Great Event will come to pass.
   - ayah: 16
     text_uthmani: وَٱنشَقَّتِ ٱلسَّمَآءُ فَهِىَ يَوْمَئِذٍ وَاهِيَةٌ
+    transliteration: Wanshaqqati assamaofahiya yawma-ithin wahiya
     translation: The sky will be torn apart on that Day, it will be so frail.
   - ayah: 17
     text_uthmani: وَٱلْمَلَكُ عَلَىٰٓ أَرْجَآئِهَا ۚ وَيَحْمِلُ عَرْشَ رَبِّكَ فَوْقَهُمْ يَوْمَئِذٍ ثَمَـٰنِيَةٌ
+    transliteration: Walmalaku AAala arja-ihawayahmilu AAarsha rabbika fawqahum yawma-ithin thamaniya
     translation: The angels will be on all sides of it and, on that Day, eight of them will bear the throne of your Lord above them.
   - ayah: 18
     text_uthmani: يَوْمَئِذٍ تُعْرَضُونَ لَا تَخْفَىٰ مِنكُمْ خَافِيَةٌ
+    transliteration: Yawma-ithin tuAAradoona latakhfa minkum khafiya
     translation: On that Day you will be brought to judgement and none of your secrets will remain hidden.
   - ayah: 19
     text_uthmani: فَأَمَّا مَنْ أُوتِىَ كِتَـٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقْرَءُوا۟ كِتَـٰبِيَهْ
+    transliteration: Faamma man ootiya kitabahubiyameenihi fayaqoolu haomu iqraoo kitabiyah
     translation: Anyone who is given his Record in his right hand will say, ‘Here is my Record, read it.
   - ayah: 20
     text_uthmani: إِنِّى ظَنَنتُ أَنِّى مُلَـٰقٍ حِسَابِيَهْ
+    transliteration: Innee thanantu annee mulaqinhisabiyah
     translation: I knew I would meet my Reckoning,’
   - ayah: 21
     text_uthmani: فَهُوَ فِى عِيشَةٍ رَّاضِيَةٍ
+    transliteration: Fahuwa fee AAeeshatin radiya
     translation: and so he will have a pleasant life
   - ayah: 22
     text_uthmani: فِى جَنَّةٍ عَالِيَةٍ
+    transliteration: Fee jannatin AAaliya
     translation: in a lofty Garden,
   - ayah: 23
     text_uthmani: قُطُوفُهَا دَانِيَةٌ
+    transliteration: Qutoofuha daniya
     translation: with clustered fruit within his reach.
   - ayah: 24
     text_uthmani: كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَآ أَسْلَفْتُمْ فِى ٱلْأَيَّامِ ٱلْخَالِيَةِ
+    transliteration: Kuloo washraboo hanee-an bimaaslaftum fee al-ayyami alkhaliya
     translation: It will be said, ‘Eat and drink to your heart’s content as a reward for what you have done in days gone by.’
   - ayah: 25
     text_uthmani: وَأَمَّا مَنْ أُوتِىَ كِتَـٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَـٰلَيْتَنِى لَمْ أُوتَ كِتَـٰبِيَهْ
+    transliteration: Waamma man ootiya kitabahubishimalihi fayaqoolu ya laytanee lam oota kitabiyah
     translation: But anyone who is given his Record in his left hand will say, ‘If only I had never been given any Record
   - ayah: 26
     text_uthmani: وَلَمْ أَدْرِ مَا حِسَابِيَهْ
+    transliteration: Walam adri ma hisabiyah
     translation: and knew nothing of my Reckoning.
   - ayah: 27
     text_uthmani: يَـٰلَيْتَهَا كَانَتِ ٱلْقَاضِيَةَ
+    transliteration: Ya laytaha kanati alqadiya
     translation: How I wish death had been the end of me.
   - ayah: 28
     text_uthmani: مَآ أَغْنَىٰ عَنِّى مَالِيَهْ ۜ
+    transliteration: Ma aghna AAannee maliyah
     translation: My wealth has been no use to me,
   - ayah: 29
     text_uthmani: هَلَكَ عَنِّى سُلْطَـٰنِيَهْ
+    transliteration: Halaka AAannee sultaniyah
     translation: and my power has vanished.’
   - ayah: 30
     text_uthmani: خُذُوهُ فَغُلُّوهُ
+    transliteration: Khuthoohu faghullooh
     translation: ‘Take him, put a collar on him,
   - ayah: 31
     text_uthmani: ثُمَّ ٱلْجَحِيمَ صَلُّوهُ
+    transliteration: Thumma aljaheema sallooh
     translation: lead him to burn in the blazing Fire,
   - ayah: 32
     text_uthmani: ثُمَّ فِى سِلْسِلَةٍ ذَرْعُهَا سَبْعُونَ ذِرَاعًا فَٱسْلُكُوهُ
+    transliteration: Thumma fee silsilatin tharAAuhasabAAoona thiraAAan faslukooh
     translation: 'and [bind him] in a chain seventy metres long:'
   - ayah: 33
     text_uthmani: إِنَّهُۥ كَانَ لَا يُؤْمِنُ بِٱللَّهِ ٱلْعَظِيمِ
+    transliteration: Innahu kana la yu/minu billahialAAatheem
     translation: he would not believe in Almighty God,
   - ayah: 34
     text_uthmani: وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ
+    transliteration: Wala yahuddu AAalataAAami almiskeen
     translation: he never encouraged feeding the hungry,
   - ayah: 35
     text_uthmani: فَلَيْسَ لَهُ ٱلْيَوْمَ هَـٰهُنَا حَمِيمٌ
+    transliteration: Falaysa lahu alyawma hahuna hameem
     translation: so today he has no real friend here,
   - ayah: 36
     text_uthmani: وَلَا طَعَامٌ إِلَّا مِنْ غِسْلِينٍ
+    transliteration: Wala taAAamun illamin ghisleen
     translation: and the only food he has is the filth
   - ayah: 37
     text_uthmani: لَّا يَأْكُلُهُۥٓ إِلَّا ٱلْخَـٰطِـُٔونَ
+    transliteration: La ya/kuluhu illa alkhati-oon
     translation: that only sinners eat.’
   - ayah: 38
     text_uthmani: فَلَآ أُقْسِمُ بِمَا تُبْصِرُونَ
+    transliteration: Fala oqsimu bima tubsiroon
     translation: So I swear by what you can see
   - ayah: 39
     text_uthmani: وَمَا لَا تُبْصِرُونَ
+    transliteration: Wama la tubsiroon
     translation: 'and by what you cannot see:'
   - ayah: 40
     text_uthmani: إِنَّهُۥ لَقَوْلُ رَسُولٍ كَرِيمٍ
+    transliteration: Innahu laqawlu rasoolin kareem
     translation: this [Quran] is the speech of an honoured messenger,
   - ayah: 41
     text_uthmani: وَمَا هُوَ بِقَوْلِ شَاعِرٍ ۚ قَلِيلًا مَّا تُؤْمِنُونَ
+    transliteration: Wama huwa biqawli shaAAirinqaleelan ma tu/minoon
     translation: not the words of a poet- how little you believe!-
   - ayah: 42
     text_uthmani: وَلَا بِقَوْلِ كَاهِنٍ ۚ قَلِيلًا مَّا تَذَكَّرُونَ
+    transliteration: Wala biqawli kahinin qaleelanma tathakkaroon
     translation: nor the words of a soothsayer- how little you reflect!
   - ayah: 43
     text_uthmani: تَنزِيلٌ مِّن رَّبِّ ٱلْعَـٰلَمِينَ
+    transliteration: Tanzeelun min rabbi alAAalameen
     translation: 'This [Quran] is a message sent down from the Lord of the Worlds:'
   - ayah: 44
     text_uthmani: وَلَوْ تَقَوَّلَ عَلَيْنَا بَعْضَ ٱلْأَقَاوِيلِ
+    transliteration: Walaw taqawwala AAalayna baAAdaal-aqaweel
     translation: if [the Prophet] had attributed some fabrication to Us,
   - ayah: 45
     text_uthmani: لَأَخَذْنَا مِنْهُ بِٱلْيَمِينِ
+    transliteration: Laakhathna minhu bilyameen
     translation: We would certainly have seized his right hand
   - ayah: 46
     text_uthmani: ثُمَّ لَقَطَعْنَا مِنْهُ ٱلْوَتِينَ
+    transliteration: Thumma laqataAAna minhualwateen
     translation: and cut off his lifeblood,
   - ayah: 47
     text_uthmani: فَمَا مِنكُم مِّنْ أَحَدٍ عَنْهُ حَـٰجِزِينَ
+    transliteration: Fama minkum min ahadin AAanhu hajizeen
     translation: and none of you could have defended him.
   - ayah: 48
     text_uthmani: وَإِنَّهُۥ لَتَذْكِرَةٌ لِّلْمُتَّقِينَ
+    transliteration: Wa-innahu latathkiratun lilmuttaqeen
     translation: This [Quran] is a reminder for those who are aware of God.
   - ayah: 49
     text_uthmani: وَإِنَّا لَنَعْلَمُ أَنَّ مِنكُم مُّكَذِّبِينَ
+    transliteration: Wa-inna lanaAAlamu anna minkum mukaththibeen
     translation: We know that some of you consider it to be lies-
   - ayah: 50
     text_uthmani: وَإِنَّهُۥ لَحَسْرَةٌ عَلَى ٱلْكَـٰفِرِينَ
+    transliteration: Wa-innahu lahasratun AAala alkafireen
     translation: this will be a source of bitter regret for the disbelievers-
   - ayah: 51
     text_uthmani: وَإِنَّهُۥ لَحَقُّ ٱلْيَقِينِ
+    transliteration: Wa-innahu lahaqqu alyaqeen
     translation: but it is in fact the certain Truth.
   - ayah: 52
     text_uthmani: فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ
+    transliteration: Fasabbih bismi rabbika alAAatheem
     translation: So [Prophet] glorify the name of your Lord, the Almighty.

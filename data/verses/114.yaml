@@ -1,23 +1,29 @@
 # Sūrah 114 — An-Nas (الناس). 6 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 114
 verses:
   - ayah: 1
     text_uthmani: ' قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ'
+    transliteration: Qul aAAoothu birabbi annas
     translation: Say, ‘I seek refuge with the Lord of people,
   - ayah: 2
     text_uthmani: مَلِكِ ٱلنَّاسِ
+    transliteration: Maliki annas
     translation: the Controller of people,
   - ayah: 3
     text_uthmani: إِلَـٰهِ ٱلنَّاسِ
+    transliteration: Ilahi annas
     translation: the God of people,
   - ayah: 4
     text_uthmani: مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ
+    transliteration: Min sharri alwaswasi alkhannas
     translation: against the harm of the slinking whisperer––
   - ayah: 5
     text_uthmani: ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ
+    transliteration: Allathee yuwaswisu fee sudoori annas
     translation: who whispers into the hearts of people––
   - ayah: 6
     text_uthmani: مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ
+    transliteration: Mina aljinnati wannas
     translation: whether they be jinn or people.’

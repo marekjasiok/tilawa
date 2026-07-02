@@ -1,29 +1,37 @@
 # Sūrah 94 — Ash-Sharh (الشرح). 8 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 94
 verses:
   - ayah: 1
     text_uthmani: ' أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ'
+    transliteration: Alam nashrah laka sadrak
     translation: Did We not relieve your heart for you [Prophet],
   - ayah: 2
     text_uthmani: وَوَضَعْنَا عَنكَ وِزْرَكَ
+    transliteration: WawadaAAna AAanka wizrak
     translation: and remove the burden
   - ayah: 3
     text_uthmani: ٱلَّذِىٓ أَنقَضَ ظَهْرَكَ
+    transliteration: Allathee anqada thahrak
     translation: that weighed so heavily on your back,
   - ayah: 4
     text_uthmani: وَرَفَعْنَا لَكَ ذِكْرَكَ
+    transliteration: WarafaAAna laka thikrak
     translation: and raise your reputation high?
   - ayah: 5
     text_uthmani: فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا
+    transliteration: Fa-inna maAAa alAAusri yusra
     translation: So truly where there is hardship there is also ease;
   - ayah: 6
     text_uthmani: إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا
+    transliteration: Inna maAAa alAAusri yusra
     translation: truly where there is hardship there is also ease.
   - ayah: 7
     text_uthmani: فَإِذَا فَرَغْتَ فَٱنصَبْ
+    transliteration: Fa-itha faraghta fansab
     translation: The moment you are freed [of one task] work on,
   - ayah: 8
     text_uthmani: وَإِلَىٰ رَبِّكَ فَٱرْغَب
+    transliteration: Wa-ila rabbika farghab
     translation: and turn to your Lord for everything.

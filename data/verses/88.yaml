@@ -1,83 +1,109 @@
 # Sūrah 88 — Al-Ghashiyah (الغاشية). 26 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 88
 verses:
   - ayah: 1
     text_uthmani: ' هَلْ أَتَىٰكَ حَدِيثُ ٱلْغَـٰشِيَةِ'
+    transliteration: Hal ataka hadeethu alghashiyat
     translation: Have you heard tell [Prophet] about the Overwhelming Event?
   - ayah: 2
     text_uthmani: وُجُوهٌ يَوْمَئِذٍ خَـٰشِعَةٌ
+    transliteration: Wujoohun yawma-ithin khashiAAa
     translation: On that Day, there will be downcast faces,
   - ayah: 3
     text_uthmani: عَامِلَةٌ نَّاصِبَةٌ
+    transliteration: AAamilatun nasiba
     translation: toiling and weary,
   - ayah: 4
     text_uthmani: تَصْلَىٰ نَارًا حَامِيَةً
+    transliteration: Tasla naran hamiya
     translation: as they enter the blazing Fire
   - ayah: 5
     text_uthmani: تُسْقَىٰ مِنْ عَيْنٍ ءَانِيَةٍ
+    transliteration: Tusqa min AAaynin aniya
     translation: and are forced to drink from a boiling spring,
   - ayah: 6
     text_uthmani: لَّيْسَ لَهُمْ طَعَامٌ إِلَّا مِن ضَرِيعٍ
+    transliteration: Laysa lahum taAAamun illamin dareeAA
     translation: with no food for them except bitter dry thorns
   - ayah: 7
     text_uthmani: لَّا يُسْمِنُ وَلَا يُغْنِى مِن جُوعٍ
+    transliteration: La yusminu wala yughnee minjooAA
     translation: that neither nourish nor satisfy hunger.
   - ayah: 8
     text_uthmani: وُجُوهٌ يَوْمَئِذٍ نَّاعِمَةٌ
+    transliteration: Wujoohun yawma-ithin naAAima
     translation: On that Day there will also be faces radiant with bliss,
   - ayah: 9
     text_uthmani: لِّسَعْيِهَا رَاضِيَةٌ
+    transliteration: LisaAAyiha radiya
     translation: well pleased with their labour,
   - ayah: 10
     text_uthmani: فِى جَنَّةٍ عَالِيَةٍ
+    transliteration: Fee jannatin AAaliya
     translation: in a lofty garden,
   - ayah: 11
     text_uthmani: لَّا تَسْمَعُ فِيهَا لَـٰغِيَةً
+    transliteration: La tasmaAAu feeha laghiya
     translation: where they will hear no idle talk,
   - ayah: 12
     text_uthmani: فِيهَا عَيْنٌ جَارِيَةٌ
+    transliteration: Feeha AAaynun jariya
     translation: with a flowing spring,
   - ayah: 13
     text_uthmani: فِيهَا سُرُرٌ مَّرْفُوعَةٌ
+    transliteration: Feeha sururun marfooAAa
     translation: raised couches,
   - ayah: 14
     text_uthmani: وَأَكْوَابٌ مَّوْضُوعَةٌ
+    transliteration: Waakwabun mawdooAAa
     translation: goblets placed before them,
   - ayah: 15
     text_uthmani: وَنَمَارِقُ مَصْفُوفَةٌ
+    transliteration: Wanamariqu masfoofa
     translation: cushions set in rows,
   - ayah: 16
     text_uthmani: وَزَرَابِىُّ مَبْثُوثَةٌ
+    transliteration: Wazarabiyyu mabthootha
     translation: and carpets spread.
   - ayah: 17
     text_uthmani: أَفَلَا يَنظُرُونَ إِلَى ٱلْإِبِلِ كَيْفَ خُلِقَتْ
+    transliteration: Afala yanthuroona ilaal-ibili kayfa khuliqat
     translation: Do the disbelievers not see how rain clouds are formed
   - ayah: 18
     text_uthmani: وَإِلَى ٱلسَّمَآءِ كَيْفَ رُفِعَتْ
+    transliteration: Wa-ila assama-i kayfarufiAAat
     translation: how the heavens are lifted,
   - ayah: 19
     text_uthmani: وَإِلَى ٱلْجِبَالِ كَيْفَ نُصِبَتْ
+    transliteration: Wa-ila aljibali kayfa nusibat
     translation: how the mountains are raised high,
   - ayah: 20
     text_uthmani: وَإِلَى ٱلْأَرْضِ كَيْفَ سُطِحَتْ
+    transliteration: Wa-ila al-ardi kayfa sutihat
     translation: how the earth is spread out?
   - ayah: 21
     text_uthmani: فَذَكِّرْ إِنَّمَآ أَنتَ مُذَكِّرٌ
+    transliteration: Fathakkir innama anta muthakkir
     translation: 'So [Prophet] warn them: your only task is to give warning,'
   - ayah: 22
     text_uthmani: لَّسْتَ عَلَيْهِم بِمُصَيْطِرٍ
+    transliteration: Lasta AAalayhim bimusaytir
     translation: you are not there to control them.
   - ayah: 23
     text_uthmani: إِلَّا مَن تَوَلَّىٰ وَكَفَرَ
+    transliteration: Illa man tawalla wakafar
     translation: As for those who turn away and disbelieve,
   - ayah: 24
     text_uthmani: فَيُعَذِّبُهُ ٱللَّهُ ٱلْعَذَابَ ٱلْأَكْبَرَ
+    transliteration: FayuAAaththibuhu Allahu alAAathabaal-akbar
     translation: God will inflict the greatest torment upon them.
   - ayah: 25
     text_uthmani: إِنَّ إِلَيْنَآ إِيَابَهُمْ
+    transliteration: Inna ilayna iyabahum
     translation: It is to Us they will return,
   - ayah: 26
     text_uthmani: ثُمَّ إِنَّ عَلَيْنَا حِسَابَهُم
+    transliteration: Thumma inna AAalayna hisabahum
     translation: and then it is for Us to call them to account.

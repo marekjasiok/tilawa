@@ -1,14 +1,17 @@
 # Sūrah 110 — An-Nasr (النصر). 3 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 110
 verses:
   - ayah: 1
     text_uthmani: ' إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ'
+    transliteration: Itha jaa nasru Allahiwalfath
     translation: When God’s help comes and He opens up your way [Prophet],
   - ayah: 2
     text_uthmani: وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا
+    transliteration: Waraayta annasa yadkhuloonafee deeni Allahi afwaja
     translation: when you see people embracing God’s faith in crowds,
   - ayah: 3
     text_uthmani: فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا
+    transliteration: Fasabbih bihamdi rabbika wastaghfirhuinnahu kana tawwaba
     translation: 'celebrate the praise of your Lord and ask His forgiveness: He is always ready to accept repentance.'

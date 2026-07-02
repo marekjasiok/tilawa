@@ -1,29 +1,37 @@
 # Sūrah 95 — At-Tin (التين). 8 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 95
 verses:
   - ayah: 1
     text_uthmani: وَٱلتِّينِ وَٱلزَّيْتُونِ
+    transliteration: Watteeni wazzaytoon
     translation: By the fig, by the olive,
   - ayah: 2
     text_uthmani: وَطُورِ سِينِينَ
+    transliteration: Watoori seeneen
     translation: by Mount Sinai,
   - ayah: 3
     text_uthmani: وَهَـٰذَا ٱلْبَلَدِ ٱلْأَمِينِ
+    transliteration: Wahatha albaladi al-ameen
     translation: by this safe town,
   - ayah: 4
     text_uthmani: لَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍ
+    transliteration: Laqad khalaqna al-insana fee ahsanitaqweem
     translation: We create man in the finest state
   - ayah: 5
     text_uthmani: ثُمَّ رَدَدْنَـٰهُ أَسْفَلَ سَـٰفِلِينَ
+    transliteration: Thumma radadnahu asfala safileen
     translation: then reduce him to the lowest of the low,
   - ayah: 6
     text_uthmani: إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ
+    transliteration: Illa allatheena amanoowaAAamiloo assalihati falahum ajrun ghayrumamnoon
     translation: except those who believe and do good deeds–– they will have an unfailing reward.
   - ayah: 7
     text_uthmani: فَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ
+    transliteration: Fama yukaththibuka baAAdu biddeen
     translation: After this, what makes you [man] deny the Judgement?
   - ayah: 8
     text_uthmani: أَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَـٰكِمِينَ
+    transliteration: Alaysa Allahu bi-ahkami alhakimeen
     translation: Is God not the most decisive of judges?

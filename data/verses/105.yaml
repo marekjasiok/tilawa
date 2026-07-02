@@ -1,20 +1,25 @@
 # Sūrah 105 — Al-Fil (الفيل). 5 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 105
 verses:
   - ayah: 1
     text_uthmani: ' أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَـٰبِ ٱلْفِيلِ'
+    transliteration: Alam tara kayfa faAAala rabbuka bi-as-habialfeel
     translation: Do you [Prophet] not see how your Lord dealt with the army of the elephant?
   - ayah: 2
     text_uthmani: أَلَمْ يَجْعَلْ كَيْدَهُمْ فِى تَضْلِيلٍ
+    transliteration: Alam yajAAal kaydahum fee tadleel
     translation: Did He not utterly confound their plans?
   - ayah: 3
     text_uthmani: وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ
+    transliteration: Waarsala AAalayhim tayran ababeel
     translation: He sent ranks of birds against them,
   - ayah: 4
     text_uthmani: تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ
+    transliteration: Tarmeehim bihijaratin minsijjeel
     translation: 'pelting them with pellets of hard-baked clay:'
   - ayah: 5
     text_uthmani: فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍۭ
+    transliteration: FajaAAalahum kaAAasfin ma/kool
     translation: He made them [like] cropped stubble.

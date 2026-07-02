@@ -1,23 +1,29 @@
 # Sūrah 109 — Al-Kafirun (الكافرون). 6 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 109
 verses:
   - ayah: 1
     text_uthmani: ' قُلْ يَـٰٓأَيُّهَا ٱلْكَـٰفِرُونَ'
+    transliteration: Qul ya ayyuha alkafiroon
     translation: 'Say [Prophet], ‘Disbelievers:'
   - ayah: 2
     text_uthmani: لَآ أَعْبُدُ مَا تَعْبُدُونَ
+    transliteration: La aAAbudu ma taAAbudoon
     translation: I do not worship what you worship,
   - ayah: 3
     text_uthmani: وَلَآ أَنتُمْ عَـٰبِدُونَ مَآ أَعْبُدُ
+    transliteration: Wala antum AAabidoona maaAAbud
     translation: you do not worship what I worship,
   - ayah: 4
     text_uthmani: وَلَآ أَنَا۠ عَابِدٌ مَّا عَبَدتُّمْ
+    transliteration: Wala ana AAabidun maAAabadtum
     translation: I will never worship what you worship,
   - ayah: 5
     text_uthmani: وَلَآ أَنتُمْ عَـٰبِدُونَ مَآ أَعْبُدُ
+    transliteration: Wala antum AAabidoona maaAAbud
     translation: 'you will never worship what I worship:'
   - ayah: 6
     text_uthmani: لَكُمْ دِينُكُمْ وَلِىَ دِينِ
+    transliteration: Lakum deenukum waliya deen
     translation: you have your religion and I have mine.’

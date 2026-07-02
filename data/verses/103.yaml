@@ -1,14 +1,17 @@
 # Sūrah 103 — Al-'Asr (العصر). 3 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 103
 verses:
   - ayah: 1
     text_uthmani: ' وَٱلْعَصْرِ'
+    transliteration: WalAAasr
     translation: By the declining day,
   - ayah: 2
     text_uthmani: إِنَّ ٱلْإِنسَـٰنَ لَفِى خُسْرٍ
+    transliteration: Inna al-insana lafee khusr
     translation: man is [deep] in loss,
   - ayah: 3
     text_uthmani: إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ
+    transliteration: Illa allatheena amanoowaAAamiloo assalihati watawasaw bilhaqqiwatawasaw bissabr
     translation: except for those who believe, do good deeds, urge one another to the truth, and urge one another to steadfastness.

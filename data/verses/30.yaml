@@ -1,33 +1,41 @@
 # Sūrah 30 — Ar-Rum (الروم). 60 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 30
 verses:
   - ayah: 1
     text_uthmani: ' الٓمٓ'
+    transliteration: Alif-lam-meem
     translation: Alif Lam Mim
   - ayah: 2
     text_uthmani: غُلِبَتِ ٱلرُّومُ
+    transliteration: Ghulibati arroom
     translation: The Byzantines have been defeated
   - ayah: 3
     text_uthmani: فِىٓ أَدْنَى ٱلْأَرْضِ وَهُم مِّنۢ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ
+    transliteration: Fee adna al-ardi wahum minbaAAdi ghalabihim sayaghliboon
     translation: in a nearby land. They will reverse their defeat with a victory
   - ayah: 4
     text_uthmani: فِى بِضْعِ سِنِينَ ۗ لِلَّهِ ٱلْأَمْرُ مِن قَبْلُ وَمِنۢ بَعْدُ ۚ وَيَوْمَئِذٍ يَفْرَحُ ٱلْمُؤْمِنُونَ
+    transliteration: Fee bidAAi sineena lillahial-amru min qablu wamin baAAdu wayawma-ithin yafrahualmu/minoon
     translation: in a few years’ time––God is in command, first and last. On that day, the believers will rejoice
   - ayah: 5
     text_uthmani: بِنَصْرِ ٱللَّهِ ۚ يَنصُرُ مَن يَشَآءُ ۖ وَهُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ
+    transliteration: Binasri Allahi yansuruman yashao wahuwa alAAazeezu arraheem
     translation: 'at God’s help. He helps whoever He pleases: He is the Mighty, the Merciful.'
   - ayah: 6
     text_uthmani: وَعْدَ ٱللَّهِ ۖ لَا يُخْلِفُ ٱللَّهُ وَعْدَهُۥ وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ
+    transliteration: WaAAda Allahi la yukhlifu AllahuwaAAdahu walakinna akthara annasi layaAAlamoon
     translation: 'This is God’s promise: God never breaks His promise, but most people do not know;'
   - ayah: 7
     text_uthmani: يَعْلَمُونَ ظَـٰهِرًا مِّنَ ٱلْحَيَوٰةِ ٱلدُّنْيَا وَهُمْ عَنِ ٱلْـَٔاخِرَةِ هُمْ غَـٰفِلُونَ
+    transliteration: YaAAlamoona thahiranmina alhayati addunya wahum AAanial-akhirati hum ghafiloon
     translation: they only know the outer surface of this present life and are heedless of the life to come.
   - ayah: 8
     text_uthmani: >-
       أَوَلَمْ يَتَفَكَّرُوا۟ فِىٓ أَنفُسِهِم ۗ مَّا خَلَقَ ٱللَّهُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ وَمَا بَيْنَهُمَآ إِلَّا بِٱلْحَقِّ وَأَجَلٍ مُّسَمًّى ۗ وَإِنَّ كَثِيرًا مِّنَ ٱلنَّاسِ بِلِقَآئِ
       رَبِّهِمْ لَكَـٰفِرُونَ
+    transliteration: Awa lam yatafakkaroo fee anfusihim makhalaqa Allahu assamawati wal-ardawama baynahuma illa bilhaqqiwaajalin musamman wa-inna katheeran mina annasibiliqa-i rabbihim lakafiroon
     translation: >-
       Have they not thought about their own selves? God did not create the heavens and earth and everything between them without a serious purpose and an appointed time, yet many people deny that they
       will meet their Lord.
@@ -35,183 +43,241 @@ verses:
     text_uthmani: >-
       أَوَلَمْ يَسِيرُوا۟ فِى ٱلْأَرْضِ فَيَنظُرُوا۟ كَيْفَ كَانَ عَـٰقِبَةُ ٱلَّذِينَ مِن قَبْلِهِمْ ۚ كَانُوٓا۟ أَشَدَّ مِنْهُمْ قُوَّةً وَأَثَارُوا۟ ٱلْأَرْضَ وَعَمَرُوهَآ أَكْثَرَ مِمَّا
       عَمَرُوهَا وَجَآءَتْهُمْ رُسُلُهُم بِٱلْبَيِّنَـٰتِ ۖ فَمَا كَانَ ٱللَّهُ لِيَظْلِمَهُمْ وَلَـٰكِن كَانُوٓا۟ أَنفُسَهُمْ يَظْلِمُونَ
+    transliteration: >-
+      Awa lam yaseeroo fee al-ardi fayanthurookayfa kana AAaqibatu allatheena min qablihimkanoo ashadda minhum quwwatan waatharoo al-ardawaAAamarooha akthara mimma AAamarooha wajaat-humrusuluhum
+      bilbayyinati fama kana Allahuliyathlimahum walakin kanoo anfusahumyathlimoon
     translation: >-
       Have they not travelled through the land and seen how their predecessors met their end? They were mightier than them: they cultivated the earth more and built more upon it. Their own mes-sengers
       also came to them with clear signs: God did not wrong them; they wronged themselves.
   - ayah: 10
     text_uthmani: ثُمَّ كَانَ عَـٰقِبَةَ ٱلَّذِينَ أَسَـٰٓـُٔوا۟ ٱلسُّوٓأَىٰٓ أَن كَذَّبُوا۟ بِـَٔايَـٰتِ ٱللَّهِ وَكَانُوا۟ بِهَا يَسْتَهْزِءُونَ
+    transliteration: Thumma kana AAaqibata allatheenaasaoo assoo-a an kaththaboo bi-ayatiAllahi wakanoo biha yastahzi-oon
     translation: Later the evildoers met a terrible end for rejecting and [repeatedly] mocking God’s revelations.
   - ayah: 11
     text_uthmani: ٱللَّهُ يَبْدَؤُا۟ ٱلْخَلْقَ ثُمَّ يُعِيدُهُۥ ثُمَّ إِلَيْهِ تُرْجَعُونَ
+    transliteration: Allahu yabdao alkhalqa thummayuAAeeduhu thumma ilayhi turjaAAoon
     translation: God brings creation into being; in the end He will reproduce it and it is to Him you will be recalled.
   - ayah: 12
     text_uthmani: وَيَوْمَ تَقُومُ ٱلسَّاعَةُ يُبْلِسُ ٱلْمُجْرِمُونَ
+    transliteration: Wayawma taqoomu assaAAatuyublisu almujrimoon
     translation: On the Day the Hour arrives, the guilty will despair
   - ayah: 13
     text_uthmani: وَلَمْ يَكُن لَّهُم مِّن شُرَكَآئِهِمْ شُفَعَـٰٓؤُا۟ وَكَانُوا۟ بِشُرَكَآئِهِمْ كَـٰفِرِينَ
+    transliteration: Walam yakun lahum min shuraka-ihimshufaAAao wakanoo bishuraka-ihim kafireen
     translation: and they will have no intercessors among those partners they ascribed to God- they will deny these partners.
   - ayah: 14
     text_uthmani: وَيَوْمَ تَقُومُ ٱلسَّاعَةُ يَوْمَئِذٍ يَتَفَرَّقُونَ
+    transliteration: Wayawma taqoomu assaAAatuyawma-ithin yatafarraqoon
     translation: 'When the Hour arrives, on that Day people will be separated:'
   - ayah: 15
     text_uthmani: فَأَمَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ فَهُمْ فِى رَوْضَةٍ يُحْبَرُونَ
+    transliteration: Faamma allatheena amanoowaAAamiloo assalihati fahum fee rawdatinyuhbaroon
     translation: those who believed and did good deeds will delight in a Garden,
   - ayah: 16
     text_uthmani: وَأَمَّا ٱلَّذِينَ كَفَرُوا۟ وَكَذَّبُوا۟ بِـَٔايَـٰتِنَا وَلِقَآئِ ٱلْـَٔاخِرَةِ فَأُو۟لَـٰٓئِكَ فِى ٱلْعَذَابِ مُحْضَرُونَ
+    transliteration: Waamma allatheena kafaroo wakaththaboobi-ayatina waliqa-i al-akhiratifaola-ika fee alAAathabi muhdaroon
     translation: while those who disbelieved and denied Our messages and the meeting of the Hereafter will be brought for punishment.
   - ayah: 17
     text_uthmani: فَسُبْحَـٰنَ ٱللَّهِ حِينَ تُمْسُونَ وَحِينَ تُصْبِحُونَ
+    transliteration: Fasubhana Allahi heenatumsoona waheena tusbihoon
     translation: So celebrate God’s glory in the evening, in the morning-
   - ayah: 18
     text_uthmani: وَلَهُ ٱلْحَمْدُ فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَعَشِيًّا وَحِينَ تُظْهِرُونَ
+    transliteration: Walahu alhamdu fee assamawatiwal-ardi waAAashiyyan waheena tuthhiroon
     translation: praise is due to Him in the heavens and the earth- in the late afternoon, and at midday.
   - ayah: 19
     text_uthmani: يُخْرِجُ ٱلْحَىَّ مِنَ ٱلْمَيِّتِ وَيُخْرِجُ ٱلْمَيِّتَ مِنَ ٱلْحَىِّ وَيُحْىِ ٱلْأَرْضَ بَعْدَ مَوْتِهَا ۚ وَكَذَٰلِكَ تُخْرَجُونَ
+    transliteration: Yukhriju alhayya mina almayyitiwayukhriju almayyita mina alhayyi wayuhyee al-ardabaAAda mawtiha wakathalika tukhrajoon
     translation: He brings the living out of the dead and the dead out of the living. He gives life to the earth after death, and you will be brought out in the same way.
   - ayah: 20
     text_uthmani: وَمِنْ ءَايَـٰتِهِۦٓ أَنْ خَلَقَكُم مِّن تُرَابٍ ثُمَّ إِذَآ أَنتُم بَشَرٌ تَنتَشِرُونَ
+    transliteration: Wamin ayatihi an khalaqakummin turabin thumma itha antum basharun tantashiroon
     translation: One of His signs is that He created you from dust and- lo and behold!- you became human and scattered far and wide.
   - ayah: 21
     text_uthmani: وَمِنْ ءَايَـٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّقَوْمٍ يَتَفَكَّرُونَ
+    transliteration: Wamin ayatihi an khalaqa lakummin anfusikum azwajan litaskunoo ilayha wajaAAalabaynakum mawaddatan warahmatan inna fee thalika laayatinliqawmin yatafakkaroon
     translation: >-
       Another of His signs is that He created spouses from among yourselves for you to live with in tranquillity: He ordained love and kindness between you. There truly are signs in this for those who
       reflect.
   - ayah: 22
     text_uthmani: وَمِنْ ءَايَـٰتِهِۦ خَلْقُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَـٰفُ أَلْسِنَتِكُمْ وَأَلْوَٰنِكُمْ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّلْعَـٰلِمِينَ
+    transliteration: Wamin ayatihi khalqu assamawatiwal-ardi wakhtilafu alsinatikumwaalwanikum inna fee thalika laayatinlilAAalimeen
     translation: Another of His signs is the creation of the heavens and earth, and the diversity of your languages and colours. There truly are signs in this for those who know.
   - ayah: 23
     text_uthmani: وَمِنْ ءَايَـٰتِهِۦ مَنَامُكُم بِٱلَّيْلِ وَٱلنَّهَارِ وَٱبْتِغَآؤُكُم مِّن فَضْلِهِۦٓ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّقَوْمٍ يَسْمَعُونَ
+    transliteration: Wamin ayatihi manamukumbillayli wannahari wabtighaokummin fadlihi inna fee thalika laayatinliqawmin yasmaAAoon
     translation: Among His signs are your sleep, by night and by day, and your seeking His bounty. There truly are signs in this for those who can hear.
   - ayah: 24
     text_uthmani: وَمِنْ ءَايَـٰتِهِۦ يُرِيكُمُ ٱلْبَرْقَ خَوْفًا وَطَمَعًا وَيُنَزِّلُ مِنَ ٱلسَّمَآءِ مَآءً فَيُحْىِۦ بِهِ ٱلْأَرْضَ بَعْدَ مَوْتِهَآ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّقَوْمٍ يَعْقِلُونَ
+    transliteration: Wamin ayatihi yureekumualbarqa khawfan watamaAAan wayunazzilu mina assama-imaan fayuhyee bihi al-arda baAAda mawtihainna fee thalika laayatin liqawminyaAAqiloon
     translation: >-
       Among His signs, too, are that He shows you the lightning that terrifies and inspires hope; that He sends water down from the sky to restore the earth to life after death. There truly are signs
       in this for those who use their reason.
   - ayah: 25
     text_uthmani: وَمِنْ ءَايَـٰتِهِۦٓ أَن تَقُومَ ٱلسَّمَآءُ وَٱلْأَرْضُ بِأَمْرِهِۦ ۚ ثُمَّ إِذَا دَعَاكُمْ دَعْوَةً مِّنَ ٱلْأَرْضِ إِذَآ أَنتُمْ تَخْرُجُونَ
+    transliteration: Wamin ayatihi an taqooma assamaowal-ardu bi-amrihi thumma itha daAAakumdaAAwatan mina al-ardi itha antum takhrujoon
     translation: Among His signs, too, is the fact that the heavens and the earth stand firm by His command. In the end, you will all emerge when He calls you from the earth.
   - ayah: 26
     text_uthmani: وَلَهُۥ مَن فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۖ كُلٌّ لَّهُۥ قَـٰنِتُونَ
+    transliteration: Walahu man fee assamawatiwal-ardi kullun lahu qanitoon
     translation: Everyone in the heavens and earth belongs to Him, and all are obedient to Him.
   - ayah: 27
     text_uthmani: وَهُوَ ٱلَّذِى يَبْدَؤُا۟ ٱلْخَلْقَ ثُمَّ يُعِيدُهُۥ وَهُوَ أَهْوَنُ عَلَيْهِ ۚ وَلَهُ ٱلْمَثَلُ ٱلْأَعْلَىٰ فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ
+    transliteration: Wahuwa allathee yabdao alkhalqathumma yuAAeeduhu wahuwa ahwanu AAalayhi walahu almathalu al-aAAlafee assamawati wal-ardiwahuwa alAAazeezu alhakeem
     translation: He is the One who originates creation and will do it again- this is even easier for Him. He is above all comparison in the heavens and earth; He is the Almighty, the All Wise.
   - ayah: 28
     text_uthmani: >-
       ضَرَبَ لَكُم مَّثَلًا مِّنْ أَنفُسِكُمْ ۖ هَل لَّكُم مِّن مَّا مَلَكَتْ أَيْمَـٰنُكُم مِّن شُرَكَآءَ فِى مَا رَزَقْنَـٰكُمْ فَأَنتُمْ فِيهِ سَوَآءٌ تَخَافُونَهُمْ كَخِيفَتِكُمْ أَنفُسَكُمْ ۚ
       كَذَٰلِكَ نُفَصِّلُ ٱلْـَٔايَـٰتِ لِقَوْمٍ يَعْقِلُونَ
+    transliteration: >-
+      Daraba lakum mathalan min anfusikumhal lakum mimma malakat aymanukum min shurakaafee ma razaqnakum faantum feehi sawaon takhafoonahumkakheefatikum anfusakum kathalika nufassilu al-ayatiliqawmin
+      yaAAqiloon
     translation: >-
       He gives you this example, drawn from your own lives: do you make your slaves full partners with an equal share in what We have given you? Do you fear them as you fear each other? This is how We
       make Our messages clear to those who use their reason.
   - ayah: 29
     text_uthmani: بَلِ ٱتَّبَعَ ٱلَّذِينَ ظَلَمُوٓا۟ أَهْوَآءَهُم بِغَيْرِ عِلْمٍ ۖ فَمَن يَهْدِى مَنْ أَضَلَّ ٱللَّهُ ۖ وَمَا لَهُم مِّن نَّـٰصِرِينَ
+    transliteration: Bali ittabaAAa allatheena thalamooahwaahum bighayri AAilmin faman yahdee man adallaAllahu wama lahum min nasireen
     translation: And still the idolaters follow their own desires without any knowledge. Who can guide those God leaves to stray, who have no one to help them?
   - ayah: 30
     text_uthmani: >-
       فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًا ۚ فِطْرَتَ ٱللَّهِ ٱلَّتِى فَطَرَ ٱلنَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ ٱللَّهِ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا
       يَعْلَمُونَ
+    transliteration: Faaqim wajhaka liddeeni haneefanfitrata Allahi allatee fatara annasaAAalayha la tabdeela likhalqi Allahi thalikaaddeenu alqayyimu walakinna akthara annasila yaAAlamoon
     translation: >-
       So [Prophet] as a man of pure faith, stand firm and true in your devotion to the religion. This is the natural disposition God instilled in mankind- there is no altering God’s creation- and this
       is the right religion, though most people do not realize it.
   - ayah: 31
     text_uthmani: ۞ مُنِيبِينَ إِلَيْهِ وَٱتَّقُوهُ وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَلَا تَكُونُوا۟ مِنَ ٱلْمُشْرِكِينَ
+    transliteration: Muneebeena ilayhi wattaqoohuwaaqeemoo assalata wala takoonoomina almushrikeen
     translation: Turn to Him alone, all of you. Be mindful of Him; keep up the prayer; do not join those who ascribe partners to God,
   - ayah: 32
     text_uthmani: مِنَ ٱلَّذِينَ فَرَّقُوا۟ دِينَهُمْ وَكَانُوا۟ شِيَعًا ۖ كُلُّ حِزْبٍۭ بِمَا لَدَيْهِمْ فَرِحُونَ
+    transliteration: Mina allatheena farraqoo deenahum wakanooshiyaAAan kullu hizbin bima ladayhim farihoon
     translation: those who divide their religion into sects, with each party rejoicing in their own.
   - ayah: 33
     text_uthmani: وَإِذَا مَسَّ ٱلنَّاسَ ضُرٌّ دَعَوْا۟ رَبَّهُم مُّنِيبِينَ إِلَيْهِ ثُمَّ إِذَآ أَذَاقَهُم مِّنْهُ رَحْمَةً إِذَا فَرِيقٌ مِّنْهُم بِرَبِّهِمْ يُشْرِكُونَ
+    transliteration: Wa-itha massa annasa durrundaAAaw rabbahum muneebeena ilayhi thumma itha athaqahumminhu rahmatan itha fareequn minhum birabbihimyushrikoon
     translation: >-
       When something bad happens to people, they cry to their Lord and turn to Him for help, but no sooner does He let them taste His blessing than- lo and behold!- some of them ascribe partners to
       their Lord,
   - ayah: 34
     text_uthmani: لِيَكْفُرُوا۟ بِمَآ ءَاتَيْنَـٰهُمْ ۚ فَتَمَتَّعُوا۟ فَسَوْفَ تَعْلَمُونَ
+    transliteration: Liyakfuroo bima ataynahumfatamattaAAoo fasawfa taAAlamoon
     translation: showing no gratitude for what We have given them. ‘Take your pleasure! You will come to know.’
   - ayah: 35
     text_uthmani: أَمْ أَنزَلْنَا عَلَيْهِمْ سُلْطَـٰنًا فَهُوَ يَتَكَلَّمُ بِمَا كَانُوا۟ بِهِۦ يُشْرِكُونَ
+    transliteration: Am anzalna AAalayhim sultananfahuwa yatakallamu bima kanoo bihi yushrikoon
     translation: Did We send them down any authority that sanctions the partners they ascribe to God?
   - ayah: 36
     text_uthmani: وَإِذَآ أَذَقْنَا ٱلنَّاسَ رَحْمَةً فَرِحُوا۟ بِهَا ۖ وَإِن تُصِبْهُمْ سَيِّئَةٌۢ بِمَا قَدَّمَتْ أَيْدِيهِمْ إِذَا هُمْ يَقْنَطُونَ
+    transliteration: Watha athaqna annasarahmatan farihoo biha wa-in tusibhumsayyi-atun bima qaddamat aydeehim itha hum yaqnatoon
     translation: When We give people a taste of Our blessing, they rejoice, but when something bad happens to them- because of their own actions- they fall into utter despair.
   - ayah: 37
     text_uthmani: أَوَلَمْ يَرَوْا۟ أَنَّ ٱللَّهَ يَبْسُطُ ٱلرِّزْقَ لِمَن يَشَآءُ وَيَقْدِرُ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّقَوْمٍ يُؤْمِنُونَ
+    transliteration: Awa lam yaraw anna Allaha yabsutuarrizqa liman yashao wayaqdiru inna fee thalikalaayatin liqawmin yu/minoon
     translation: Do they not see that God gives abundantly to whoever He will and sparingly [to whoever He will]? There truly are signs in this for those who believe.
   - ayah: 38
     text_uthmani: فَـَٔاتِ ذَا ٱلْقُرْبَىٰ حَقَّهُۥ وَٱلْمِسْكِينَ وَٱبْنَ ٱلسَّبِيلِ ۚ ذَٰلِكَ خَيْرٌ لِّلَّذِينَ يُرِيدُونَ وَجْهَ ٱللَّهِ ۖ وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ
+    transliteration: Faati tha alqurba haqqahuwalmiskeena wabna assabeeli thalikakhayrun lillatheena yureedoona wajha Allahi waola-ikahumu almuflihoon
     translation: 'So give their due to the near relative, the needy, and the wayfarer- that is best for those whose goal is God’s approval: these are the ones who will prosper.'
   - ayah: 39
     text_uthmani: وَمَآ ءَاتَيْتُم مِّن رِّبًا لِّيَرْبُوَا۟ فِىٓ أَمْوَٰلِ ٱلنَّاسِ فَلَا يَرْبُوا۟ عِندَ ٱللَّهِ ۖ وَمَآ ءَاتَيْتُم مِّن زَكَوٰةٍ تُرِيدُونَ وَجْهَ ٱللَّهِ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُضْعِفُونَ
+    transliteration: Wama ataytum min ribanliyarbuwa fee amwali annasi falayarboo AAinda Allahi wama ataytum min zakatintureedoona wajha Allahi faola-ika humu almudAAifoon
     translation: >-
       Whatever you lend out in usury to gain value through other people’s wealth will not increase in God’s eyes, but whatever you give in charity, in your desire for God’s approval, will earn
       multiple rewards.
   - ayah: 40
     text_uthmani: ٱللَّهُ ٱلَّذِى خَلَقَكُمْ ثُمَّ رَزَقَكُمْ ثُمَّ يُمِيتُكُمْ ثُمَّ يُحْيِيكُمْ ۖ هَلْ مِن شُرَكَآئِكُم مَّن يَفْعَلُ مِن ذَٰلِكُم مِّن شَىْءٍ ۚ سُبْحَـٰنَهُۥ وَتَعَـٰلَىٰ عَمَّا يُشْرِكُونَ
+    transliteration: Allahu allathee khalaqakumthumma razaqakum thumma yumeetukum thumma yuhyeekum halmin shuraka-ikum man yafAAalu min thalikum minshay-in subhanahu wataAAala AAammayushrikoon
     translation: >-
       It is God who created you and provided for you, who will cause you to die and then give you life again. Which of your ‘partners’ can do any one of these things? Glory be to God, and exalted be
       He above the partners they attribute to Him.
   - ayah: 41
     text_uthmani: ظَهَرَ ٱلْفَسَادُ فِى ٱلْبَرِّ وَٱلْبَحْرِ بِمَا كَسَبَتْ أَيْدِى ٱلنَّاسِ لِيُذِيقَهُم بَعْضَ ٱلَّذِى عَمِلُوا۟ لَعَلَّهُمْ يَرْجِعُونَ
+    transliteration: Thahara alfasadu feealbarri walbahri bima kasabat aydee annasiliyutheeqahum baAAda allathee AAamiloolaAAallahum yarjiAAoon
     translation: Corruption has flourished on land and sea as a result of people’s actions and He will make them taste the consequences of some of their own actions so that they may turn back.
   - ayah: 42
     text_uthmani: قُلْ سِيرُوا۟ فِى ٱلْأَرْضِ فَٱنظُرُوا۟ كَيْفَ كَانَ عَـٰقِبَةُ ٱلَّذِينَ مِن قَبْلُ ۚ كَانَ أَكْثَرُهُم مُّشْرِكِينَ
+    transliteration: Qul seeroo fee al-ardi fanthurookayfa kana AAaqibatu allatheena min qablu kanaaktharuhum mushrikeen
     translation: Say, ‘Travel through the land, and see how those before you met their end- most of them were idolaters.’
   - ayah: 43
     text_uthmani: فَأَقِمْ وَجْهَكَ لِلدِّينِ ٱلْقَيِّمِ مِن قَبْلِ أَن يَأْتِىَ يَوْمٌ لَّا مَرَدَّ لَهُۥ مِنَ ٱللَّهِ ۖ يَوْمَئِذٍ يَصَّدَّعُونَ
+    transliteration: Faaqim wajhaka liddeeni alqayyimimin qabli an ya/tiya yawmun la maradda lahu mina Allahiyawma-ithin yassaddaAAoon
     translation: '[Prophet], stand firm in your devotion to the upright religion, before an irresistible Day comes from God. On that Day, mankind will be divided:'
   - ayah: 44
     text_uthmani: مَن كَفَرَ فَعَلَيْهِ كُفْرُهُۥ ۖ وَمَنْ عَمِلَ صَـٰلِحًا فَلِأَنفُسِهِمْ يَمْهَدُونَ
+    transliteration: Man kafara faAAalayhi kufruhu waman AAamila salihanfali-anfusihim yamhadoon
     translation: those who rejected the truth will bear the burden of that rejection, and those who did good deeds will have made good provision for themselves.
   - ayah: 45
     text_uthmani: لِيَجْزِىَ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ مِن فَضْلِهِۦٓ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْكَـٰفِرِينَ
+    transliteration: Liyajziya allatheena amanoowaAAamiloo assalihati min fadlihiinnahu la yuhibbu alkafireen
     translation: From His bounty God will reward those who believe and do good deeds; He does not like those who reject the truth.
   - ayah: 46
     text_uthmani: وَمِنْ ءَايَـٰتِهِۦٓ أَن يُرْسِلَ ٱلرِّيَاحَ مُبَشِّرَٰتٍ وَلِيُذِيقَكُم مِّن رَّحْمَتِهِۦ وَلِتَجْرِىَ ٱلْفُلْكُ بِأَمْرِهِۦ وَلِتَبْتَغُوا۟ مِن فَضْلِهِۦ وَلَعَلَّكُمْ تَشْكُرُونَ
+    transliteration: Wamin ayatihi an yursila arriyahamubashshiratin waliyutheeqakum min rahmatihiwalitajriya alfulku bi-amrihi walitabtaghoo min fadlihiwalaAAallakum tashkuroon
     translation: >-
       Another of His signs is that He sends out the winds bearing good news, giving you a taste of His grace, making the ships sail at His command, enabling you to [journey in] search of His bounty so
       that you may be grateful.
   - ayah: 47
     text_uthmani: وَلَقَدْ أَرْسَلْنَا مِن قَبْلِكَ رُسُلًا إِلَىٰ قَوْمِهِمْ فَجَآءُوهُم بِٱلْبَيِّنَـٰتِ فَٱنتَقَمْنَا مِنَ ٱلَّذِينَ أَجْرَمُوا۟ ۖ وَكَانَ حَقًّا عَلَيْنَا نَصْرُ ٱلْمُؤْمِنِينَ
+    transliteration: Walaqad arsalna min qablika rusulanila qawmihim fajaoohum bilbayyinatifantaqamna mina allatheena ajramoo wakanahaqqan AAalayna nasru almu/mineen
     translation: 'Before you [Muhammad], We sent mes-sengers, each to their own people: they brought them clear proofs and then We punished the evildoers. We make it Our duty to help the believers.'
   - ayah: 48
     text_uthmani: >-
       ٱللَّهُ ٱلَّذِى يُرْسِلُ ٱلرِّيَـٰحَ فَتُثِيرُ سَحَابًا فَيَبْسُطُهُۥ فِى ٱلسَّمَآءِ كَيْفَ يَشَآءُ وَيَجْعَلُهُۥ كِسَفًا فَتَرَى ٱلْوَدْقَ يَخْرُجُ مِنْ خِلَـٰلِهِۦ ۖ فَإِذَآ أَصَابَ بِهِۦ
       مَن يَشَآءُ مِنْ عِبَادِهِۦٓ إِذَا هُمْ يَسْتَبْشِرُونَ
+    transliteration: >-
+      Allahu allathee yursilu arriyahafatutheeru sahaban fayabsutuhu fee assama-ikayfa yashao wayajAAaluhu kisafan fatara alwadqayakhruju min khilalihi fa-itha asaba bihiman yashao min AAibadihi itha
+      humyastabshiroon
     translation: >-
       It is God who sends out the winds; they stir up the clouds; He spreads them over the skies as He pleases; He makes them break up and you see the rain falling from them. See how they rejoice when
       He makes it fall upon whichever of His servants He wishes,
   - ayah: 49
     text_uthmani: وَإِن كَانُوا۟ مِن قَبْلِ أَن يُنَزَّلَ عَلَيْهِم مِّن قَبْلِهِۦ لَمُبْلِسِينَ
+    transliteration: Wa-in kanoo min qabli an yunazzalaAAalayhim min qablihi lamubliseen
     translation: though before it is sent they may have lost all hope.
   - ayah: 50
     text_uthmani: فَٱنظُرْ إِلَىٰٓ ءَاثَـٰرِ رَحْمَتِ ٱللَّهِ كَيْفَ يُحْىِ ٱلْأَرْضَ بَعْدَ مَوْتِهَآ ۚ إِنَّ ذَٰلِكَ لَمُحْىِ ٱلْمَوْتَىٰ ۖ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ
+    transliteration: Fanthur ila atharirahmati Allahi kayfa yuhyee al-ardabaAAda mawtiha inna thalika lamuhyee almawtawahuwa AAala kulli shay-in qadeer
     translation: 'Look, then, at the imprints of God’s mercy, how He restores the earth to life after death: this same God is the one who will return people to life after death- He has power over all things.'
   - ayah: 51
     text_uthmani: وَلَئِنْ أَرْسَلْنَا رِيحًا فَرَأَوْهُ مُصْفَرًّا لَّظَلُّوا۟ مِنۢ بَعْدِهِۦ يَكْفُرُونَ
+    transliteration: Wala-in arsalna reehanfaraawhu musfarran lathalloo min baAAdihiyakfuroon
     translation: Yet they will continue in their disbelief, even if We send a [scorching] wind and they see their crops turn yellow.
   - ayah: 52
     text_uthmani: فَإِنَّكَ لَا تُسْمِعُ ٱلْمَوْتَىٰ وَلَا تُسْمِعُ ٱلصُّمَّ ٱلدُّعَآءَ إِذَا وَلَّوْا۟ مُدْبِرِينَ
+    transliteration: Fa-innaka la tusmiAAu almawtawala tusmiAAu assumma adduAAaaitha wallaw mudbireen
     translation: You [Prophet] cannot make the dead hear and you cannot make the deaf hear your call when they turn their backs and leave;
   - ayah: 53
     text_uthmani: وَمَآ أَنتَ بِهَـٰدِ ٱلْعُمْىِ عَن ضَلَـٰلَتِهِمْ ۖ إِن تُسْمِعُ إِلَّا مَن يُؤْمِنُ بِـَٔايَـٰتِنَا فَهُم مُّسْلِمُونَ
+    transliteration: Wama anta bihadi alAAumyi AAandalalatihim in tusmiAAu illa man yu/minu bi-ayatinafahum muslimoon
     translation: 'you cannot lead the blind out of their error: the only ones you can make hear you are those who believe in Our revelations and devote themselves [to Us].'
   - ayah: 54
     text_uthmani: ۞ ٱللَّهُ ٱلَّذِى خَلَقَكُم مِّن ضَعْفٍ ثُمَّ جَعَلَ مِنۢ بَعْدِ ضَعْفٍ قُوَّةً ثُمَّ جَعَلَ مِنۢ بَعْدِ قُوَّةٍ ضَعْفًا وَشَيْبَةً ۚ يَخْلُقُ مَا يَشَآءُ ۖ وَهُوَ ٱلْعَلِيمُ ٱلْقَدِيرُ
+    transliteration: Allahu allathee khalaqakum mindaAAfin thumma jaAAala min baAAdi daAAfin quwwatanthumma jaAAala min baAAdi quwwatin daAAfan washaybatanyakhluqu ma yashao wahuwa alAAaleemu alqadeer
     translation: 'It is God who creates you weak, then gives you strength, then weakness after strength, together with your grey hair: He creates what He will; He is the All Knowing, the All Powerful.'
   - ayah: 55
     text_uthmani: وَيَوْمَ تَقُومُ ٱلسَّاعَةُ يُقْسِمُ ٱلْمُجْرِمُونَ مَا لَبِثُوا۟ غَيْرَ سَاعَةٍ ۚ كَذَٰلِكَ كَانُوا۟ يُؤْفَكُونَ
+    transliteration: Wayawma taqoomu assaAAatuyuqsimu almujrimoona ma labithoo ghayra saAAatin kathalikakanoo yu/fakoon
     translation: On the Day the Hour comes, the guilty will swear they lingered no more than an hour- they have always been deluded-
   - ayah: 56
     text_uthmani: وَقَالَ ٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ وَٱلْإِيمَـٰنَ لَقَدْ لَبِثْتُمْ فِى كِتَـٰبِ ٱللَّهِ إِلَىٰ يَوْمِ ٱلْبَعْثِ ۖ فَهَـٰذَا يَوْمُ ٱلْبَعْثِ وَلَـٰكِنَّكُمْ كُنتُمْ لَا تَعْلَمُونَ
+    transliteration: Waqala allatheena ootooalAAilma wal-eemana laqad labithtum fee kitabiAllahi ila yawmi albaAAthi fahatha yawmualbaAAthi walakinnakum kuntum la taAAlamoon
     translation: 'but those endowed with knowledge and faith will say, ‘In accordance with God’s decree, you actually lingered till the Day of Resurrection: this is the Day of Resurrection, yet you did not know.’'
   - ayah: 57
     text_uthmani: فَيَوْمَئِذٍ لَّا يَنفَعُ ٱلَّذِينَ ظَلَمُوا۟ مَعْذِرَتُهُمْ وَلَا هُمْ يُسْتَعْتَبُونَ
+    transliteration: Fayawma-ithin la yanfaAAu allatheenathalamoo maAAthiratuhum wala humyustaAAtaboon
     translation: 'On that Day the evildoers’ excuses will be of no use to them: they will not be allowed to make amends.'
   - ayah: 58
     text_uthmani: وَلَقَدْ ضَرَبْنَا لِلنَّاسِ فِى هَـٰذَا ٱلْقُرْءَانِ مِن كُلِّ مَثَلٍ ۚ وَلَئِن جِئْتَهُم بِـَٔايَةٍ لَّيَقُولَنَّ ٱلَّذِينَ كَفَرُوٓا۟ إِنْ أَنتُمْ إِلَّا مُبْطِلُونَ
+    transliteration: Walaqad darabna linnasifee hatha alqur-ani min kulli mathalin wala-inji/tahum bi-ayatin layaqoolanna allatheena kafarooin antum illa mubtiloon
     translation: In this Quran We have set every kind of illustration before people, yet if you [Prophet] brought them a miracle, the disbelievers would still say, ‘You [prophets] deal only in falsehood.’
   - ayah: 59
     text_uthmani: كَذَٰلِكَ يَطْبَعُ ٱللَّهُ عَلَىٰ قُلُوبِ ٱلَّذِينَ لَا يَعْلَمُونَ
+    transliteration: Kathalika yatbaAAu AllahuAAala quloobi allatheena la yaAAlamoon
     translation: In this way God seals the hearts of those who do not know,
   - ayah: 60
     text_uthmani: فَٱصْبِرْ إِنَّ وَعْدَ ٱللَّهِ حَقٌّ ۖ وَلَا يَسْتَخِفَّنَّكَ ٱلَّذِينَ لَا يُوقِنُونَ
+    transliteration: Fasbir inna waAAda Allahihaqqun wala yastakhiffannaka allatheena layooqinoon
     translation: 'so be patient, for God’s promise is true: do not let those with no firm beliefs discourage you.'

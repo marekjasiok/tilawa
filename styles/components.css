@@ -342,10 +342,18 @@
 }
 .verse__num::before { content: "\FD3F"; color: var(--tlw-sys-color-gold-bright); } /* ﴿ */
 .verse__num::after  { content: "\FD3E"; color: var(--tlw-sys-color-gold-bright); } /* ﴾ */
+.verse__translit {
+  font-family: var(--tlw-sys-font-ui);
+  font-size: var(--tlw-sys-text-caption);
+  font-style: italic;
+  color: var(--tlw-sys-color-ink-muted);
+  margin-top: var(--tlw-sys-gap);
+  line-height: var(--tlw-ref-leading-normal);
+}
 .verse__en {
   font-family: var(--tlw-sys-font-prose);
   font-weight: 600;
-  margin-top: var(--tlw-sys-gap);
+  margin-top: var(--tlw-sys-gap-tight);
   color: var(--tlw-sys-color-ink-soft);
   line-height: var(--tlw-ref-leading-relaxed);
 }

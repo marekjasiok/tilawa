@@ -1,17 +1,21 @@
 # Sūrah 106 — Quraysh (قريش). 4 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 106
 verses:
   - ayah: 1
     text_uthmani: ' لِإِيلَـٰفِ قُرَيْشٍ'
+    transliteration: Li-eelafi quraysh
     translation: '[He did this] to make the Quraysh feel secure,'
   - ayah: 2
     text_uthmani: إِۦلَـٰفِهِمْ رِحْلَةَ ٱلشِّتَآءِ وَٱلصَّيْفِ
+    transliteration: Eelafihim rihlata ashshita-iwassayf
     translation: secure in their winter and summer journeys.
   - ayah: 3
     text_uthmani: فَلْيَعْبُدُوا۟ رَبَّ هَـٰذَا ٱلْبَيْتِ
+    transliteration: FalyaAAbudoo rabba hatha albayt
     translation: 'So let them worship the Lord of this House:'
   - ayah: 4
     text_uthmani: ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍ وَءَامَنَهُم مِّنْ خَوْفٍۭ
+    transliteration: Allathee atAAamahum min jooAAinwaamanahum min khawf
     translation: who provides them with food to ward off hunger, safety to ward off fear.

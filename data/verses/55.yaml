@@ -1,239 +1,317 @@
 # Sūrah 55 — Ar-Rahman (الرحمن). 78 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 55
 verses:
   - ayah: 1
     text_uthmani: ' ٱلرَّحْمَـٰنُ'
+    transliteration: Arrahman
     translation: It is the Lord of Mercy
   - ayah: 2
     text_uthmani: عَلَّمَ ٱلْقُرْءَانَ
+    transliteration: AAallama alqur-an
     translation: who taught the Quran.
   - ayah: 3
     text_uthmani: خَلَقَ ٱلْإِنسَـٰنَ
+    transliteration: Khalaqa al-insan
     translation: He created man
   - ayah: 4
     text_uthmani: عَلَّمَهُ ٱلْبَيَانَ
+    transliteration: AAallamahu albayan
     translation: and taught him to communicate.
   - ayah: 5
     text_uthmani: ٱلشَّمْسُ وَٱلْقَمَرُ بِحُسْبَانٍ
+    transliteration: Ashshamsu walqamaru bihusban
     translation: The sun and the moon follow their calculated courses;
   - ayah: 6
     text_uthmani: وَٱلنَّجْمُ وَٱلشَّجَرُ يَسْجُدَانِ
+    transliteration: Wannajmu washshajaru yasjudan
     translation: the plants and the trees submit to His designs;
   - ayah: 7
     text_uthmani: وَٱلسَّمَآءَ رَفَعَهَا وَوَضَعَ ٱلْمِيزَانَ
+    transliteration: Wassamaa rafaAAahawawadaAAa almeezan
     translation: He has raised up the sky. He has set the balance
   - ayah: 8
     text_uthmani: أَلَّا تَطْغَوْا۟ فِى ٱلْمِيزَانِ
+    transliteration: Alla tatghaw fee almeezan
     translation: 'so that you may not exceed in the balance:'
   - ayah: 9
     text_uthmani: وَأَقِيمُوا۟ ٱلْوَزْنَ بِٱلْقِسْطِ وَلَا تُخْسِرُوا۟ ٱلْمِيزَانَ
+    transliteration: Waaqeemoo alwazna bilqisti walatukhsiroo almeezan
     translation: weigh with justice and do not fall short in the balance.
   - ayah: 10
     text_uthmani: وَٱلْأَرْضَ وَضَعَهَا لِلْأَنَامِ
+    transliteration: Wal-arda wadaAAahalil-anam
     translation: He set down the Earth for His creatures,
   - ayah: 11
     text_uthmani: فِيهَا فَـٰكِهَةٌ وَٱلنَّخْلُ ذَاتُ ٱلْأَكْمَامِ
+    transliteration: Feeha fakihatun wannakhluthatu al-akmam
     translation: with its fruits, its palm trees with sheathed clusters,
   - ayah: 12
     text_uthmani: وَٱلْحَبُّ ذُو ٱلْعَصْفِ وَٱلرَّيْحَانُ
+    transliteration: Walhabbu thoo alAAasfiwarrayhan
     translation: its husked grain, its fragrant plants.
   - ayah: 13
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 14
     text_uthmani: خَلَقَ ٱلْإِنسَـٰنَ مِن صَلْصَـٰلٍ كَٱلْفَخَّارِ
+    transliteration: Khalaqa al-insana min salsalinkalfakhkhar
     translation: He created mankind out of dried clay, like pottery,
   - ayah: 15
     text_uthmani: وَخَلَقَ ٱلْجَآنَّ مِن مَّارِجٍ مِّن نَّارٍ
+    transliteration: Wakhalaqa aljanna min marijinmin nar
     translation: the jinn out of smokeless fire.
   - ayah: 16
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 17
     text_uthmani: رَبُّ ٱلْمَشْرِقَيْنِ وَرَبُّ ٱلْمَغْرِبَيْنِ
+    transliteration: Rabbu almashriqayni warabbu almaghribayn
     translation: He is Lord of the two risings and Lord of the two settings.
   - ayah: 18
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 19
     text_uthmani: مَرَجَ ٱلْبَحْرَيْنِ يَلْتَقِيَانِ
+    transliteration: Maraja albahrayni yaltaqiyan
     translation: He released the two bodies of [fresh and salt] water. They meet,
   - ayah: 20
     text_uthmani: بَيْنَهُمَا بَرْزَخٌ لَّا يَبْغِيَانِ
+    transliteration: Baynahuma barzakhun la yabghiyan
     translation: yet there is a barrier between them they do not cross.
   - ayah: 21
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 22
     text_uthmani: يَخْرُجُ مِنْهُمَا ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ
+    transliteration: Yakhruju minhuma allu/luo walmarjan
     translation: 'Pearls come forth from them: large ones, and small, brilliant ones.'
   - ayah: 23
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththibani
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 24
     text_uthmani: وَلَهُ ٱلْجَوَارِ ٱلْمُنشَـَٔاتُ فِى ٱلْبَحْرِ كَٱلْأَعْلَـٰمِ
+    transliteration: Walahu aljawari almunshaatufee albahri kal-aAAlam
     translation: His are the moving ships that float, high as mountains, on the sea.
   - ayah: 25
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 26
     text_uthmani: كُلُّ مَنْ عَلَيْهَا فَانٍ
+    transliteration: Kullu man AAalayha fan
     translation: Everyone on earth perishes;
   - ayah: 27
     text_uthmani: وَيَبْقَىٰ وَجْهُ رَبِّكَ ذُو ٱلْجَلَـٰلِ وَٱلْإِكْرَامِ
+    transliteration: Wayabqa wajhu rabbika thooaljalali wal-ikram
     translation: all that remains is the Face of your Lord, full of majesty, bestowing honour.
   - ayah: 28
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 29
     text_uthmani: يَسْـَٔلُهُۥ مَن فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ كُلَّ يَوْمٍ هُوَ فِى شَأْنٍ
+    transliteration: Yas-aluhu man fee assamawatiwal-ardi kulla yawmin huwa fee sha/n
     translation: Everyone in heaven and earth entreats Him; every day He is at work.
   - ayah: 30
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 31
     text_uthmani: سَنَفْرُغُ لَكُمْ أَيُّهَ ٱلثَّقَلَانِ
+    transliteration: Sanafrughu lakum ayyuha aththaqalan
     translation: We shall attend to you two huge armies [of jinn and mankind].
   - ayah: 32
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 33
     text_uthmani: يَـٰمَعْشَرَ ٱلْجِنِّ وَٱلْإِنسِ إِنِ ٱسْتَطَعْتُمْ أَن تَنفُذُوا۟ مِنْ أَقْطَارِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ فَٱنفُذُوا۟ ۚ لَا تَنفُذُونَ إِلَّا بِسُلْطَـٰنٍ
+    transliteration: Ya maAAshara aljinni wal-insiini istataAAtum an tanfuthoo min aqtari assamawatiwal-ardi fanfuthoo la tanfuthoonailla bisultan
     translation: 'Jinn and mankind, if you can pass beyond the regions of heaven and earth, then do so: you will not pass without Our authority.'
   - ayah: 34
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 35
     text_uthmani: يُرْسَلُ عَلَيْكُمَا شُوَاظٌ مِّن نَّارٍ وَنُحَاسٌ فَلَا تَنتَصِرَانِ
+    transliteration: Yursalu AAalaykuma shuwathunmin narin wanuhasun fala tantasiran
     translation: A flash of fire and smoke will be released upon you and no one will come to your aid.
   - ayah: 36
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 37
     text_uthmani: فَإِذَا ٱنشَقَّتِ ٱلسَّمَآءُ فَكَانَتْ وَرْدَةً كَٱلدِّهَانِ
+    transliteration: Fa-itha inshaqqati assamaofakanat wardatan kaddihan
     translation: When the sky is torn apart and turns crimson, like red hide.
   - ayah: 38
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 39
     text_uthmani: فَيَوْمَئِذٍ لَّا يُسْـَٔلُ عَن ذَنۢبِهِۦٓ إِنسٌ وَلَا جَآنٌّ
+    transliteration: Fayawma-ithin la yus-alu AAan thanbihiinsun wala jan
     translation: On that Day neither mankind nor jinn will be asked about their sins.
   - ayah: 40
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 41
     text_uthmani: يُعْرَفُ ٱلْمُجْرِمُونَ بِسِيمَـٰهُمْ فَيُؤْخَذُ بِٱلنَّوَٰصِى وَٱلْأَقْدَامِ
+    transliteration: YuAArafu almujrimoona biseemahumfayu/khathu binnawasee wal-aqdam
     translation: The guilty will be known by their mark and will be seized by their foreheads and their feet.
   - ayah: 42
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 43
     text_uthmani: هَـٰذِهِۦ جَهَنَّمُ ٱلَّتِى يُكَذِّبُ بِهَا ٱلْمُجْرِمُونَ
+    transliteration: Hathihi jahannamu allatee yukaththibubiha almujrimoon
     translation: This is the Hell the guilty deny,
   - ayah: 44
     text_uthmani: يَطُوفُونَ بَيْنَهَا وَبَيْنَ حَمِيمٍ ءَانٍ
+    transliteration: Yatoofoona baynaha wabayna hameeminan
     translation: but they will go round between its flames and scalding water.
   - ayah: 45
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 46
     text_uthmani: وَلِمَنْ خَافَ مَقَامَ رَبِّهِۦ جَنَّتَانِ
+    transliteration: Waliman khafa maqama rabbihijannatan
     translation: For those who fear [the time when they will] stand before their Lord there are two gardens.
   - ayah: 47
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 48
     text_uthmani: ذَوَاتَآ أَفْنَانٍ
+    transliteration: Thawata afnan
     translation: With shading branches.
   - ayah: 49
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 50
     text_uthmani: فِيهِمَا عَيْنَانِ تَجْرِيَانِ
+    transliteration: Feehima AAaynani tajriyan
     translation: With a pair of flowing springs.
   - ayah: 51
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 52
     text_uthmani: فِيهِمَا مِن كُلِّ فَـٰكِهَةٍ زَوْجَانِ
+    transliteration: Feehima min kulli fakihatinzawjan
     translation: With every kind of fruit in pairs.
   - ayah: 53
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 54
     text_uthmani: مُتَّكِـِٔينَ عَلَىٰ فُرُشٍۭ بَطَآئِنُهَا مِنْ إِسْتَبْرَقٍ ۚ وَجَنَى ٱلْجَنَّتَيْنِ دَانٍ
+    transliteration: Muttaki-eena AAala furushin bata-inuhamin istabraqin wajana aljannatayni dan
     translation: They will sit on couches upholstered with brocade, the fruit of both gardens within easy reach.
   - ayah: 55
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 56
     text_uthmani: فِيهِنَّ قَـٰصِرَٰتُ ٱلطَّرْفِ لَمْ يَطْمِثْهُنَّ إِنسٌ قَبْلَهُمْ وَلَا جَآنٌّ
+    transliteration: Feehinna qasiratu attarfilam yatmithhunna insun qablahum wala jan
     translation: There will be maidens restraining their glances, untouched beforehand by man or jinn.
   - ayah: 57
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 58
     text_uthmani: كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ
+    transliteration: Kaannahunna alyaqootu walmarjan
     translation: Like rubies and brilliant pearls.
   - ayah: 59
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 60
     text_uthmani: هَلْ جَزَآءُ ٱلْإِحْسَـٰنِ إِلَّا ٱلْإِحْسَـٰنُ
+    transliteration: Hal jazao al-ihsani illaal-ihsan
     translation: Shall the reward of good be anything but good?
   - ayah: 61
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 62
     text_uthmani: وَمِن دُونِهِمَا جَنَّتَانِ
+    transliteration: Wamin doonihima jannatan
     translation: There are two other gardens below these two.
   - ayah: 63
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 64
     text_uthmani: مُدْهَآمَّتَانِ
+    transliteration: Mudhammatan
     translation: Both of deepest green.
   - ayah: 65
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 66
     text_uthmani: فِيهِمَا عَيْنَانِ نَضَّاخَتَانِ
+    transliteration: Feehima AAaynani naddakhatan
     translation: With a pair of gushing springs.
   - ayah: 67
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 68
     text_uthmani: فِيهِمَا فَـٰكِهَةٌ وَنَخْلٌ وَرُمَّانٌ
+    transliteration: Feehima fakihatun wanakhlunwarumman
     translation: With fruits- date palms and pomegranate trees.
   - ayah: 69
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 70
     text_uthmani: فِيهِنَّ خَيْرَٰتٌ حِسَانٌ
+    transliteration: Feehinna khayratun hisan
     translation: There are good-natured, beautiful maidens.
   - ayah: 71
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 72
     text_uthmani: حُورٌ مَّقْصُورَٰتٌ فِى ٱلْخِيَامِ
+    transliteration: Hoorun maqsooratun feealkhiyam
     translation: Dark-eyed, sheltered in pavilions.
   - ayah: 73
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 74
     text_uthmani: لَمْ يَطْمِثْهُنَّ إِنسٌ قَبْلَهُمْ وَلَا جَآنٌّ
+    transliteration: Lam yatmithhunna insun qablahum walajan
     translation: Untouched beforehand by man or jinn.
   - ayah: 75
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 76
     text_uthmani: مُتَّكِـِٔينَ عَلَىٰ رَفْرَفٍ خُضْرٍ وَعَبْقَرِىٍّ حِسَانٍ
+    transliteration: Muttaki-eena AAala rafrafin khudrinwaAAabqariyyin hisan
     translation: They will all sit on green cushions and fine carpets.
   - ayah: 77
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    transliteration: Fabi-ayyi ala-i rabbikumatukaththiban
     translation: Which, then, of your Lord’s blessings do you both deny?
   - ayah: 78
     text_uthmani: تَبَـٰرَكَ ٱسْمُ رَبِّكَ ذِى ٱلْجَلَـٰلِ وَٱلْإِكْرَامِ
+    transliteration: Tabaraka ismu rabbika theealjalali wal-ikram
     translation: Blessed is the name of your Lord, full of majesty, bestowing honour.

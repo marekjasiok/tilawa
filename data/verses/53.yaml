@@ -1,199 +1,263 @@
 # Sūrah 53 — An-Najm (النجم). 62 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 53
 verses:
   - ayah: 1
     text_uthmani: ' وَٱلنَّجْمِ إِذَا هَوَىٰ'
+    transliteration: Wannajmi itha hawa
     translation: By the star when it sets!
   - ayah: 2
     text_uthmani: مَا ضَلَّ صَاحِبُكُمْ وَمَا غَوَىٰ
+    transliteration: Ma dalla sahibukum wamaghawa
     translation: Your companion has not strayed; he is not deluded;
   - ayah: 3
     text_uthmani: وَمَا يَنطِقُ عَنِ ٱلْهَوَىٰٓ
+    transliteration: Wama yantiqu AAani alhawa
     translation: he does not speak from his own desire.
   - ayah: 4
     text_uthmani: إِنْ هُوَ إِلَّا وَحْىٌ يُوحَىٰ
+    transliteration: In huwa illa wahyun yooha
     translation: The Quran is nothing less than a revelation that is sent to him.
   - ayah: 5
     text_uthmani: عَلَّمَهُۥ شَدِيدُ ٱلْقُوَىٰ
+    transliteration: AAallamahu shadeedu alquwa
     translation: It was taught to him by [an angel] with mighty powers
   - ayah: 6
     text_uthmani: ذُو مِرَّةٍ فَٱسْتَوَىٰ
+    transliteration: Thoo mirratin fastawa
     translation: and great strength, who stood
   - ayah: 7
     text_uthmani: وَهُوَ بِٱلْأُفُقِ ٱلْأَعْلَىٰ
+    transliteration: Wahuwa bil-ofuqi al-aAAla
     translation: on the highest horizon
   - ayah: 8
     text_uthmani: ثُمَّ دَنَا فَتَدَلَّىٰ
+    transliteration: Thumma dana fatadalla
     translation: and then approached––coming down
   - ayah: 9
     text_uthmani: فَكَانَ قَابَ قَوْسَيْنِ أَوْ أَدْنَىٰ
+    transliteration: Fakana qaba qawsayni aw adna
     translation: until he was two bow-lengths away or even closer––
   - ayah: 10
     text_uthmani: فَأَوْحَىٰٓ إِلَىٰ عَبْدِهِۦ مَآ أَوْحَىٰ
+    transliteration: Faawha ila AAabdihi maawha
     translation: and revealed to God’s servant what He revealed.
   - ayah: 11
     text_uthmani: مَا كَذَبَ ٱلْفُؤَادُ مَا رَأَىٰٓ
+    transliteration: Ma kathaba alfu-adu maraa
     translation: '[The Prophet’s] own heart did not distort what he saw.'
   - ayah: 12
     text_uthmani: أَفَتُمَـٰرُونَهُۥ عَلَىٰ مَا يَرَىٰ
+    transliteration: Afatumaroonahu AAala mayara
     translation: Are you going to dispute with him what he saw with his own eyes?
   - ayah: 13
     text_uthmani: وَلَقَدْ رَءَاهُ نَزْلَةً أُخْرَىٰ
+    transliteration: Walaqad raahu nazlatan okhra
     translation: 'A second time he saw him:'
   - ayah: 14
     text_uthmani: عِندَ سِدْرَةِ ٱلْمُنتَهَىٰ
+    transliteration: AAinda sidrati almuntaha
     translation: by the lote tree beyond which none may pass
   - ayah: 15
     text_uthmani: عِندَهَا جَنَّةُ ٱلْمَأْوَىٰٓ
+    transliteration: AAindaha jannatu alma/wa
     translation: near the Garden of Restfulness,
   - ayah: 16
     text_uthmani: إِذْ يَغْشَى ٱلسِّدْرَةَ مَا يَغْشَىٰ
+    transliteration: Ith yaghsha assidratama yaghsha
     translation: when the tree was covered in nameless [splendour].
   - ayah: 17
     text_uthmani: مَا زَاغَ ٱلْبَصَرُ وَمَا طَغَىٰ
+    transliteration: Ma zagha albasaru wamatagha
     translation: His sight never wavered, nor was it too bold,
   - ayah: 18
     text_uthmani: لَقَدْ رَأَىٰ مِنْ ءَايَـٰتِ رَبِّهِ ٱلْكُبْرَىٰٓ
+    transliteration: Laqad raa min ayatirabbihi alkubra
     translation: and he saw some of the greatest signs of his Lord.
   - ayah: 19
     text_uthmani: أَفَرَءَيْتُمُ ٱللَّـٰتَ وَٱلْعُزَّىٰ
+    transliteration: Afaraaytumu allata walAAuzza
     translation: '[Disbelievers], consider al-Lat and al-Uzza,'
   - ayah: 20
     text_uthmani: وَمَنَوٰةَ ٱلثَّالِثَةَ ٱلْأُخْرَىٰٓ
+    transliteration: Wamanata aththalithataal-okhra
     translation: and the third one, Manat––
   - ayah: 21
     text_uthmani: أَلَكُمُ ٱلذَّكَرُ وَلَهُ ٱلْأُنثَىٰ
+    transliteration: Alakumu aththakaru walahual-ontha
     translation: are you to have the male and He the female?
   - ayah: 22
     text_uthmani: تِلْكَ إِذًا قِسْمَةٌ ضِيزَىٰٓ
+    transliteration: Tilka ithan qismatun deeza
     translation: That would be a most unjust distribution!––
   - ayah: 23
     text_uthmani: >-
       إِنْ هِىَ إِلَّآ أَسْمَآءٌ سَمَّيْتُمُوهَآ أَنتُمْ وَءَابَآؤُكُم مَّآ أَنزَلَ ٱللَّهُ بِهَا مِن سُلْطَـٰنٍ ۚ إِن يَتَّبِعُونَ إِلَّا ٱلظَّنَّ وَمَا تَهْوَى ٱلْأَنفُسُ ۖ وَلَقَدْ جَآءَهُم
       مِّن رَّبِّهِمُ ٱلْهُدَىٰٓ
+    transliteration: In hiya illa asmaonsammaytumooha antum waabaokum maanzala Allahu biha min sultanin inyattabiAAoona illa aththanna wamatahwa al-anfusu walaqad jaahum min rabbihimu alhuda
     translation: >-
       these are nothing but names you have invented yourselves, you and your forefathers. God has sent no authority for them. These people merely follow guesswork and the whims of their souls, even
       though guidance has come to them from their Lord.
   - ayah: 24
     text_uthmani: أَمْ لِلْإِنسَـٰنِ مَا تَمَنَّىٰ
+    transliteration: Am lil-insani ma tamanna
     translation: Is man to have everything he wishes for,
   - ayah: 25
     text_uthmani: فَلِلَّهِ ٱلْـَٔاخِرَةُ وَٱلْأُولَىٰ
+    transliteration: Falillahi al-akhiratu wal-oola
     translation: when the present life and the life to come belong only to God?
   - ayah: 26
     text_uthmani: ۞ وَكَم مِّن مَّلَكٍ فِى ٱلسَّمَـٰوَٰتِ لَا تُغْنِى شَفَـٰعَتُهُمْ شَيْـًٔا إِلَّا مِنۢ بَعْدِ أَن يَأْذَنَ ٱللَّهُ لِمَن يَشَآءُ وَيَرْضَىٰٓ
+    transliteration: Wakam min malakin fee assamawatila tughnee shafaAAatuhum shay-an illa minbaAAdi an ya/thana Allahu liman yashao wayarda
     translation: There are many angels in heaven whose intercession will be of no use until God gives permission to those He will, whose words He will accept.
   - ayah: 27
     text_uthmani: إِنَّ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱلْـَٔاخِرَةِ لَيُسَمُّونَ ٱلْمَلَـٰٓئِكَةَ تَسْمِيَةَ ٱلْأُنثَىٰ
+    transliteration: Inna allatheena la yu/minoonabil-akhirati layusammoona almala-ikatatasmiyata al-ontha
     translation: Those who deny the life to come give the angels female names.
   - ayah: 28
     text_uthmani: وَمَا لَهُم بِهِۦ مِنْ عِلْمٍ ۖ إِن يَتَّبِعُونَ إِلَّا ٱلظَّنَّ ۖ وَإِنَّ ٱلظَّنَّ لَا يُغْنِى مِنَ ٱلْحَقِّ شَيْـًٔا
+    transliteration: Wama lahum bihi min AAilmin inyattabiAAoona illa aththanna wa-innaaththanna la yughnee mina alhaqqishay-a
     translation: 'They have no knowledge to base this on: they merely follow guesswork. Guesswork is of no value against the Truth.'
   - ayah: 29
     text_uthmani: فَأَعْرِضْ عَن مَّن تَوَلَّىٰ عَن ذِكْرِنَا وَلَمْ يُرِدْ إِلَّا ٱلْحَيَوٰةَ ٱلدُّنْيَا
+    transliteration: FaaAArid AAan man tawalla AAanthikrina walam yurid illa alhayataaddunya
     translation: So [Prophet] ignore those who turn away from Our revelation, who want only the life of this world.
   - ayah: 30
     text_uthmani: ذَٰلِكَ مَبْلَغُهُم مِّنَ ٱلْعِلْمِ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ وَهُوَ أَعْلَمُ بِمَنِ ٱهْتَدَىٰ
+    transliteration: Thalika mablaghuhum mina alAAilmiinna rabbaka huwa aAAlamu biman dalla AAan sabeelihiwahuwa aAAlamu bimani ihtada
     translation: Their knowledge does not go beyond that. Your Lord knows best who strays from His path and who follows guidance.
   - ayah: 31
     text_uthmani: وَلِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ لِيَجْزِىَ ٱلَّذِينَ أَسَـٰٓـُٔوا۟ بِمَا عَمِلُوا۟ وَيَجْزِىَ ٱلَّذِينَ أَحْسَنُوا۟ بِٱلْحُسْنَى
+    transliteration: Walillahi ma fee assamawatiwama fee al-ardi liyajziya allatheena asaoobima AAamiloo wayajziya allatheena ahsanoobilhusna
     translation: Everything in the heavens and earth belongs to God. He will repay those who do evil according to their deeds, and reward, with what is best, those who do good.
   - ayah: 32
     text_uthmani: >-
       ٱلَّذِينَ يَجْتَنِبُونَ كَبَـٰٓئِرَ ٱلْإِثْمِ وَٱلْفَوَٰحِشَ إِلَّا ٱللَّمَمَ ۚ إِنَّ رَبَّكَ وَٰسِعُ ٱلْمَغْفِرَةِ ۚ هُوَ أَعْلَمُ بِكُمْ إِذْ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَإِذْ أَنتُمْ
       أَجِنَّةٌ فِى بُطُونِ أُمَّهَـٰتِكُمْ ۖ فَلَا تُزَكُّوٓا۟ أَنفُسَكُمْ ۖ هُوَ أَعْلَمُ بِمَنِ ٱتَّقَىٰٓ
+    transliteration: >-
+      Allatheena yajtaniboona kaba-iraal-ithmi walfawahisha illa allamama innarabbaka wasiAAu almaghfirati huwa aAAlamu bikum ithanshaakum mina al-ardi wa-ith antum ajinnatun feebutooni ommahatikum
+      fala tuzakkoo anfusakumhuwa aAAlamu bimani ittaqa
     translation: >-
       As for those who avoid grave sins and foul acts, though they may commit small sins, your Lord is ample in forgiveness. He has been aware of you from the time He produced you from the earth and
       from your hiding places in your mothers’ wombs, so do not assert your own goodness:He knows best who is mindful of Him.
   - ayah: 33
     text_uthmani: أَفَرَءَيْتَ ٱلَّذِى تَوَلَّىٰ
+    transliteration: Afaraayta allathee tawalla
     translation: '[Prophet], consider that man who turned away:'
   - ayah: 34
     text_uthmani: وَأَعْطَىٰ قَلِيلًا وَأَكْدَىٰٓ
+    transliteration: WaaAAta qaleelan waakda
     translation: he only gave a little and then he stopped.
   - ayah: 35
     text_uthmani: أَعِندَهُۥ عِلْمُ ٱلْغَيْبِ فَهُوَ يَرَىٰٓ
+    transliteration: aAAindahu AAilmu alghaybi fahuwa yara
     translation: Does he have knowledge of the Unseen? Can he see [the Hereafter]?
   - ayah: 36
     text_uthmani: أَمْ لَمْ يُنَبَّأْ بِمَا فِى صُحُفِ مُوسَىٰ
+    transliteration: Am lam yunabba/ bima fee suhufimoosa
     translation: Has he not been told what was written in the Scriptures of Moses
   - ayah: 37
     text_uthmani: وَإِبْرَٰهِيمَ ٱلَّذِى وَفَّىٰٓ
+    transliteration: Wa-ibraheema allathee waffa
     translation: 'and of Abraham, who fulfilled his duty:'
   - ayah: 38
     text_uthmani: أَلَّا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ
+    transliteration: Alla taziru waziratun wizraokhra
     translation: that no soul shall bear the burden of another;
   - ayah: 39
     text_uthmani: وَأَن لَّيْسَ لِلْإِنسَـٰنِ إِلَّا مَا سَعَىٰ
+    transliteration: Waan laysa lil-insani illa masaAAa
     translation: that man will only have what he has worked towards;
   - ayah: 40
     text_uthmani: وَأَنَّ سَعْيَهُۥ سَوْفَ يُرَىٰ
+    transliteration: Waanna saAAyahu sawfa yura
     translation: that his labour will be seen
   - ayah: 41
     text_uthmani: ثُمَّ يُجْزَىٰهُ ٱلْجَزَآءَ ٱلْأَوْفَىٰ
+    transliteration: Thumma yujzahu aljazaa al-awfa
     translation: and that in the end he will be repaid in full for it;
   - ayah: 42
     text_uthmani: وَأَنَّ إِلَىٰ رَبِّكَ ٱلْمُنتَهَىٰ
+    transliteration: Waanna ila rabbika almuntaha
     translation: that the final goal is your Lord;
   - ayah: 43
     text_uthmani: وَأَنَّهُۥ هُوَ أَضْحَكَ وَأَبْكَىٰ
+    transliteration: Waannahu huwa adhaka waabka
     translation: that it is He who makes people laugh and weep;
   - ayah: 44
     text_uthmani: وَأَنَّهُۥ هُوَ أَمَاتَ وَأَحْيَا
+    transliteration: Waannahu huwa amata waahya
     translation: that it is He who gives death and life;
   - ayah: 45
     text_uthmani: وَأَنَّهُۥ خَلَقَ ٱلزَّوْجَيْنِ ٱلذَّكَرَ وَٱلْأُنثَىٰ
+    transliteration: Waannahu khalaqa azzawjayni aththakarawal-ontha
     translation: that He Himself created the two sexes, male and female,
   - ayah: 46
     text_uthmani: مِن نُّطْفَةٍ إِذَا تُمْنَىٰ
+    transliteration: Min nutfatin itha tumna
     translation: from an ejected drop of sperm;
   - ayah: 47
     text_uthmani: وَأَنَّ عَلَيْهِ ٱلنَّشْأَةَ ٱلْأُخْرَىٰ
+    transliteration: Waanna AAalayhi annash-ata al-okhra
     translation: that He will undertake the second Creation;
   - ayah: 48
     text_uthmani: وَأَنَّهُۥ هُوَ أَغْنَىٰ وَأَقْنَىٰ
+    transliteration: Waannahu huwa aghna waaqna
     translation: that it is He who gives wealth and possessions;
   - ayah: 49
     text_uthmani: وَأَنَّهُۥ هُوَ رَبُّ ٱلشِّعْرَىٰ
+    transliteration: Waannahu huwa rabbu ashshiAAra
     translation: that He is the Lord of Sirius;
   - ayah: 50
     text_uthmani: وَأَنَّهُۥٓ أَهْلَكَ عَادًا ٱلْأُولَىٰ
+    transliteration: Waannahu ahlaka AAadan al-oola
     translation: that it was He who destroyed, in their entirety, ancient 'Ad
   - ayah: 51
     text_uthmani: وَثَمُودَا۟ فَمَآ أَبْقَىٰ
+    transliteration: Wathamooda fama abqa
     translation: and Thamud,
   - ayah: 52
     text_uthmani: وَقَوْمَ نُوحٍ مِّن قَبْلُ ۖ إِنَّهُمْ كَانُوا۟ هُمْ أَظْلَمَ وَأَطْغَىٰ
+    transliteration: Waqawma noohin min qablu innahum kanoohum athlama waatgha
     translation: and before them the people of Noah who were even more unjust and insolent;
   - ayah: 53
     text_uthmani: وَٱلْمُؤْتَفِكَةَ أَهْوَىٰ
+    transliteration: Walmu/tafikata ahwa
     translation: that it was He who brought down the ruined cities
   - ayah: 54
     text_uthmani: فَغَشَّىٰهَا مَا غَشَّىٰ
+    transliteration: Faghashshaha ma ghashsha
     translation: and enveloped them in the punishment He ordained for them?
   - ayah: 55
     text_uthmani: فَبِأَىِّ ءَالَآءِ رَبِّكَ تَتَمَارَىٰ
+    transliteration: Fabi-ayyi ala-i rabbika tatamara
     translation: Which then of your Lord’s blessings do you deny?
   - ayah: 56
     text_uthmani: هَـٰذَا نَذِيرٌ مِّنَ ٱلنُّذُرِ ٱلْأُولَىٰٓ
+    transliteration: Hatha natheerun mina annuthurial-oola
     translation: This is a warning just like the warnings sent in former times.
   - ayah: 57
     text_uthmani: أَزِفَتِ ٱلْـَٔازِفَةُ
+    transliteration: Azifati al-azifat
     translation: The imminent Hour draws near
   - ayah: 58
     text_uthmani: لَيْسَ لَهَا مِن دُونِ ٱللَّهِ كَاشِفَةٌ
+    transliteration: Laysa laha min dooni Allahi kashifat
     translation: and only God can disclose it.
   - ayah: 59
     text_uthmani: أَفَمِنْ هَـٰذَا ٱلْحَدِيثِ تَعْجَبُونَ
+    transliteration: Afamin hatha alhadeethitaAAjaboon
     translation: Do you [people] marvel at this?
   - ayah: 60
     text_uthmani: وَتَضْحَكُونَ وَلَا تَبْكُونَ
+    transliteration: Watadhakoona wala tabkoon
     translation: Why do you laugh instead of weeping?
   - ayah: 61
     text_uthmani: وَأَنتُمْ سَـٰمِدُونَ
+    transliteration: Waantum samidoon
     translation: Why do you pay no heed?
   - ayah: 62
     text_uthmani: فَٱسْجُدُوا۟ لِلَّهِ وَٱعْبُدُوا۟ ۩
+    transliteration: Fasjudoo lillahi waAAbudoo
     translation: Bow down before God and worship.

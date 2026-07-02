@@ -1,131 +1,173 @@
 # Sūrah 80 — 'Abasa (عبس). 42 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 80
 verses:
   - ayah: 1
     text_uthmani: ' عَبَسَ وَتَوَلَّىٰٓ'
+    transliteration: AAabasa watawalla
     translation: He frowned and turned away
   - ayah: 2
     text_uthmani: أَن جَآءَهُ ٱلْأَعْمَىٰ
+    transliteration: An jaahu al-aAAma
     translation: when the blind man came to him––
   - ayah: 3
     text_uthmani: وَمَا يُدْرِيكَ لَعَلَّهُۥ يَزَّكَّىٰٓ
+    transliteration: Wama yudreeka laAAallahu yazzakka
     translation: for all you know, he might have grown in spirit,
   - ayah: 4
     text_uthmani: أَوْ يَذَّكَّرُ فَتَنفَعَهُ ٱلذِّكْرَىٰٓ
+    transliteration: Aw yaththakkaru fatanfaAAahu aththikra
     translation: or taken note of something useful to him.
   - ayah: 5
     text_uthmani: أَمَّا مَنِ ٱسْتَغْنَىٰ
+    transliteration: Amma mani istaghna
     translation: For the self-satisfied one
   - ayah: 6
     text_uthmani: فَأَنتَ لَهُۥ تَصَدَّىٰ
+    transliteration: Faanta lahu tasadda
     translation: you go out of your way––
   - ayah: 7
     text_uthmani: وَمَا عَلَيْكَ أَلَّا يَزَّكَّىٰ
+    transliteration: Wama AAalayka alla yazzakka
     translation: though you are not to be blamed for his lack of spiritual growth––
   - ayah: 8
     text_uthmani: وَأَمَّا مَن جَآءَكَ يَسْعَىٰ
+    transliteration: Waamma man jaaka yasAAa
     translation: but from the one who has come to you full of eagerness
   - ayah: 9
     text_uthmani: وَهُوَ يَخْشَىٰ
+    transliteration: Wahuwa yakhsha
     translation: and awe
   - ayah: 10
     text_uthmani: فَأَنتَ عَنْهُ تَلَهَّىٰ
+    transliteration: Faanta AAanhu talahha
     translation: you allow yourself to be distracted.
   - ayah: 11
     text_uthmani: كَلَّآ إِنَّهَا تَذْكِرَةٌ
+    transliteration: Kalla innaha tathkira
     translation: No indeed! This [Quran] is a lesson
   - ayah: 12
     text_uthmani: فَمَن شَآءَ ذَكَرَهُۥ
+    transliteration: Faman shaa thakarah
     translation: from which those who wish to be taught should learn,
   - ayah: 13
     text_uthmani: فِى صُحُفٍ مُّكَرَّمَةٍ
+    transliteration: Fee suhufin mukarrama
     translation: '[written] on honoured,'
   - ayah: 14
     text_uthmani: مَّرْفُوعَةٍ مُّطَهَّرَةٍۭ
+    transliteration: MarfooAAatin mutahhara
     translation: exalted, pure pages,
   - ayah: 15
     text_uthmani: بِأَيْدِى سَفَرَةٍ
+    transliteration: Bi-aydee safara
     translation: by the hands of
   - ayah: 16
     text_uthmani: كِرَامٍۭ بَرَرَةٍ
+    transliteration: Kiramin barara
     translation: noble and virtuous scribes.
   - ayah: 17
     text_uthmani: قُتِلَ ٱلْإِنسَـٰنُ مَآ أَكْفَرَهُۥ
+    transliteration: Qutila al-insanu ma akfarah
     translation: Woe to man! How ungrateful he is!
   - ayah: 18
     text_uthmani: مِنْ أَىِّ شَىْءٍ خَلَقَهُۥ
+    transliteration: Min ayyi shay-in khalaqah
     translation: From what thing does God create him?
   - ayah: 19
     text_uthmani: مِن نُّطْفَةٍ خَلَقَهُۥ فَقَدَّرَهُۥ
+    transliteration: Min nutfatin khalaqahu faqaddarah
     translation: He creates him from a droplet, He proportions him,
   - ayah: 20
     text_uthmani: ثُمَّ ٱلسَّبِيلَ يَسَّرَهُۥ
+    transliteration: Thumma assabeela yassarah
     translation: He makes the way easy for him,
   - ayah: 21
     text_uthmani: ثُمَّ أَمَاتَهُۥ فَأَقْبَرَهُۥ
+    transliteration: Thumma amatahu faaqbarah
     translation: then He causes him to die and be buried.
   - ayah: 22
     text_uthmani: ثُمَّ إِذَا شَآءَ أَنشَرَهُۥ
+    transliteration: Thumma itha shaa ansharah
     translation: When He wills, He will raise him up again.
   - ayah: 23
     text_uthmani: كَلَّا لَمَّا يَقْضِ مَآ أَمَرَهُۥ
+    transliteration: Kalla lamma yaqdi maamarah
     translation: Yet man does not fulfil God’s commands.
   - ayah: 24
     text_uthmani: فَلْيَنظُرِ ٱلْإِنسَـٰنُ إِلَىٰ طَعَامِهِۦٓ
+    transliteration: Falyanthuri al-insanuila taAAamih
     translation: Let man consider the food he eats!
   - ayah: 25
     text_uthmani: أَنَّا صَبَبْنَا ٱلْمَآءَ صَبًّا
+    transliteration: Anna sababna almaasabba
     translation: We pour down abundant water
   - ayah: 26
     text_uthmani: ثُمَّ شَقَقْنَا ٱلْأَرْضَ شَقًّا
+    transliteration: Thumma shaqaqna al-arda shaqqa
     translation: and cause the soil to split open.
   - ayah: 27
     text_uthmani: فَأَنۢبَتْنَا فِيهَا حَبًّا
+    transliteration: Faanbatna feeha habba
     translation: We make grain grow,
   - ayah: 28
     text_uthmani: وَعِنَبًا وَقَضْبًا
+    transliteration: WaAAinaban waqadba
     translation: and vines, fresh vegetation,
   - ayah: 29
     text_uthmani: وَزَيْتُونًا وَنَخْلًا
+    transliteration: Wazaytoonan wanakhla
     translation: olive trees, date palms,
   - ayah: 30
     text_uthmani: وَحَدَآئِقَ غُلْبًا
+    transliteration: Wahada-iqa ghulba
     translation: luscious gardens,
   - ayah: 31
     text_uthmani: وَفَـٰكِهَةً وَأَبًّا
+    transliteration: Wafakihatan waabba
     translation: 'fruits, and fodder:'
   - ayah: 32
     text_uthmani: مَّتَـٰعًا لَّكُمْ وَلِأَنْعَـٰمِكُمْ
+    transliteration: MataAAan lakum wali-anAAamikum
     translation: all for you and your livestock to enjoy.
   - ayah: 33
     text_uthmani: فَإِذَا جَآءَتِ ٱلصَّآخَّةُ
+    transliteration: Fa-itha jaati assakhkha
     translation: When the Deafening Blast comes––
   - ayah: 34
     text_uthmani: يَوْمَ يَفِرُّ ٱلْمَرْءُ مِنْ أَخِيهِ
+    transliteration: Yawma yafirru almaro min akheeh
     translation: the Day man will flee from his own brother,
   - ayah: 35
     text_uthmani: وَأُمِّهِۦ وَأَبِيهِ
+    transliteration: Waommihi waabeeh
     translation: his mother, his father,
   - ayah: 36
     text_uthmani: وَصَـٰحِبَتِهِۦ وَبَنِيهِ
+    transliteration: Wasahibatihi wabaneeh
     translation: 'his wife, his children:'
   - ayah: 37
     text_uthmani: لِكُلِّ ٱمْرِئٍ مِّنْهُمْ يَوْمَئِذٍ شَأْنٌ يُغْنِيهِ
+    transliteration: Likulli imri-in minhum yawma-ithinsha/nun yughneeh
     translation: each of them will be absorbed in concerns of their own on that Day-
   - ayah: 38
     text_uthmani: وُجُوهٌ يَوْمَئِذٍ مُّسْفِرَةٌ
+    transliteration: Wujoohun yawma-ithin musfira
     translation: on that Day some faces will be beaming,
   - ayah: 39
     text_uthmani: ضَاحِكَةٌ مُّسْتَبْشِرَةٌ
+    transliteration: Dahikatun mustabshira
     translation: laughing, and rejoicing,
   - ayah: 40
     text_uthmani: وَوُجُوهٌ يَوْمَئِذٍ عَلَيْهَا غَبَرَةٌ
+    transliteration: Wawujoohun yawma-ithin AAalayhaghabara
     translation: but some faces will be dust-stained
   - ayah: 41
     text_uthmani: تَرْهَقُهَا قَتَرَةٌ
+    transliteration: Tarhaquha qatara
     translation: 'and covered in darkness:'
   - ayah: 42
     text_uthmani: أُو۟لَـٰٓئِكَ هُمُ ٱلْكَفَرَةُ ٱلْفَجَرَةُ
+    transliteration: Ola-ika humu alkafaratu alfajara
     translation: those are the disbelievers, the licentious.

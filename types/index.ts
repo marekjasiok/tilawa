@@ -27,5 +27,6 @@ export interface Division {
 export interface Verse {
   ayah: number;
   text_uthmani: string;
+  transliteration: string;
   translation: string;
 }

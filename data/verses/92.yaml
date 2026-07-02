@@ -1,68 +1,89 @@
 # Sūrah 92 — Al-Layl (الليل). 21 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 92
 verses:
   - ayah: 1
     text_uthmani: ' وَٱلَّيْلِ إِذَا يَغْشَىٰ'
+    transliteration: Wallayli itha yaghsha
     translation: By the enshrouding night,
   - ayah: 2
     text_uthmani: وَٱلنَّهَارِ إِذَا تَجَلَّىٰ
+    transliteration: Wannahari itha tajalla
     translation: by the radiant day,
   - ayah: 3
     text_uthmani: وَمَا خَلَقَ ٱلذَّكَرَ وَٱلْأُنثَىٰٓ
+    transliteration: Wama khalaqa aththakarawal-ontha
     translation: by His creation of male and female!
   - ayah: 4
     text_uthmani: إِنَّ سَعْيَكُمْ لَشَتَّىٰ
+    transliteration: Inna saAAyakum lashatta
     translation: The ways you take differ greatly.
   - ayah: 5
     text_uthmani: فَأَمَّا مَنْ أَعْطَىٰ وَٱتَّقَىٰ
+    transliteration: Faamma man aAAta wattaqa
     translation: There is the one who gives, who is mindful of God,
   - ayah: 6
     text_uthmani: وَصَدَّقَ بِٱلْحُسْنَىٰ
+    transliteration: Wasaddaqa bilhusna
     translation: who testifies to goodness––
   - ayah: 7
     text_uthmani: فَسَنُيَسِّرُهُۥ لِلْيُسْرَىٰ
+    transliteration: Fasanuyassiruhu lilyusra
     translation: We shall smooth his way towards ease.
   - ayah: 8
     text_uthmani: وَأَمَّا مَنۢ بَخِلَ وَٱسْتَغْنَىٰ
+    transliteration: Waamma man bakhila wastaghna
     translation: There is the one who is miserly, who is self-satisfied,
   - ayah: 9
     text_uthmani: وَكَذَّبَ بِٱلْحُسْنَىٰ
+    transliteration: Wakaththaba bilhusna
     translation: who denies goodness––
   - ayah: 10
     text_uthmani: فَسَنُيَسِّرُهُۥ لِلْعُسْرَىٰ
+    transliteration: Fasanuyassiruhu lilAAusra
     translation: We shall smooth his way towards hardship
   - ayah: 11
     text_uthmani: وَمَا يُغْنِى عَنْهُ مَالُهُۥٓ إِذَا تَرَدَّىٰٓ
+    transliteration: Wama yughnee AAanhu maluhu ithataradda
     translation: and his wealth will not help him as he falls.
   - ayah: 12
     text_uthmani: إِنَّ عَلَيْنَا لَلْهُدَىٰ
+    transliteration: Inna AAalayna lalhuda
     translation: Our part is to provide guidance––
   - ayah: 13
     text_uthmani: وَإِنَّ لَنَا لَلْـَٔاخِرَةَ وَٱلْأُولَىٰ
+    transliteration: Wa-inna lana lal-akhirata wal-oola
     translation: this world and the next belong to Us––
   - ayah: 14
     text_uthmani: فَأَنذَرْتُكُمْ نَارًا تَلَظَّىٰ
+    transliteration: Faanthartukum naran talaththa
     translation: so I warn you about the raging Fire,
   - ayah: 15
     text_uthmani: لَا يَصْلَىٰهَآ إِلَّا ٱلْأَشْقَى
+    transliteration: La yaslaha illaal-ashqa
     translation: in which none but the most wicked one will burn,
   - ayah: 16
     text_uthmani: ٱلَّذِى كَذَّبَ وَتَوَلَّىٰ
+    transliteration: Allathee kaththaba watawalla
     translation: who denied [the truth], and turned away.
   - ayah: 17
     text_uthmani: وَسَيُجَنَّبُهَا ٱلْأَتْقَى
+    transliteration: Wasayujannabuha al-atqa
     translation: The most pious one will be spared this––
   - ayah: 18
     text_uthmani: ٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ
+    transliteration: Allathee yu/tee malahuyatazakka
     translation: who gives his wealth away as self-purification,
   - ayah: 19
     text_uthmani: وَمَا لِأَحَدٍ عِندَهُۥ مِن نِّعْمَةٍ تُجْزَىٰٓ
+    transliteration: Wama li-ahadin AAindahu minniAAmatin tujza
     translation: not to return a favour to anyone
   - ayah: 20
     text_uthmani: إِلَّا ٱبْتِغَآءَ وَجْهِ رَبِّهِ ٱلْأَعْلَىٰ
+    transliteration: Illa ibtighaa wajhi rabbihial-aAAla
     translation: but for the sake of his Lord the Most High––
   - ayah: 21
     text_uthmani: وَلَسَوْفَ يَرْضَىٰ
+    transliteration: Walasawfa yarda
     translation: and he will be well pleased.

@@ -1,95 +1,125 @@
 # Sūrah 89 — Al-Fajr (الفجر). 30 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 89
 verses:
   - ayah: 1
     text_uthmani: ' وَٱلْفَجْرِ'
+    transliteration: Walfajr
     translation: By the Daybreak,
   - ayah: 2
     text_uthmani: وَلَيَالٍ عَشْرٍ
+    transliteration: Walayalin AAashr
     translation: by the Ten Nights,
   - ayah: 3
     text_uthmani: وَٱلشَّفْعِ وَٱلْوَتْرِ
+    transliteration: WashshafAAi walwatr
     translation: by the even and the odd,
   - ayah: 4
     text_uthmani: وَٱلَّيْلِ إِذَا يَسْرِ
+    transliteration: Wallayli itha yasr
     translation: by the passing night––
   - ayah: 5
     text_uthmani: هَلْ فِى ذَٰلِكَ قَسَمٌ لِّذِى حِجْرٍ
+    transliteration: Hal fee thalika qasamun lithee hijr
     translation: is this oath strong enough for a rational person?
   - ayah: 6
     text_uthmani: أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ
+    transliteration: Alam tara kayfa faAAala rabbuka biAAad
     translation: Have you [Prophet] considered how your Lord dealt with [the people] of 'Ad,
   - ayah: 7
     text_uthmani: إِرَمَ ذَاتِ ٱلْعِمَادِ
+    transliteration: Irama thati alAAimad
     translation: of Iram, [the city] of lofty pillars,
   - ayah: 8
     text_uthmani: ٱلَّتِى لَمْ يُخْلَقْ مِثْلُهَا فِى ٱلْبِلَـٰدِ
+    transliteration: Allatee lam yukhlaq mithluha fee albilad
     translation: whose like has never been made in any land,
   - ayah: 9
     text_uthmani: وَثَمُودَ ٱلَّذِينَ جَابُوا۟ ٱلصَّخْرَ بِٱلْوَادِ
+    transliteration: Wathamooda allatheena jaboo assakhrabilwad
     translation: and the Thamud, who hewed into the rocks in the valley,
   - ayah: 10
     text_uthmani: وَفِرْعَوْنَ ذِى ٱلْأَوْتَادِ
+    transliteration: WafirAAawna thee al-awtad
     translation: and the mighty and powerful Pharaoh?
   - ayah: 11
     text_uthmani: ٱلَّذِينَ طَغَوْا۟ فِى ٱلْبِلَـٰدِ
+    transliteration: Allatheena taghaw fee albilad
     translation: All of them committed excesses in their lands,
   - ayah: 12
     text_uthmani: فَأَكْثَرُوا۟ فِيهَا ٱلْفَسَادَ
+    transliteration: Faaktharoo feeha alfasad
     translation: 'and spread corruption there:'
   - ayah: 13
     text_uthmani: فَصَبَّ عَلَيْهِمْ رَبُّكَ سَوْطَ عَذَابٍ
+    transliteration: Fasabba AAalayhim rabbuka sawtaAAathab
     translation: your Lord let a scourge of punishment loose on them.
   - ayah: 14
     text_uthmani: إِنَّ رَبَّكَ لَبِٱلْمِرْصَادِ
+    transliteration: Inna rabbaka labilmirsad
     translation: Your Lord is always watchful.
   - ayah: 15
     text_uthmani: فَأَمَّا ٱلْإِنسَـٰنُ إِذَا مَا ٱبْتَلَىٰهُ رَبُّهُۥ فَأَكْرَمَهُۥ وَنَعَّمَهُۥ فَيَقُولُ رَبِّىٓ أَكْرَمَنِ
+    transliteration: Faamma al-insanu itha maibtalahu rabbuhu faakramahu wanaAAAAamahu fayaqoolu rabbeeakraman
     translation: '[The nature of] man is that, when his Lord tries him through honour and blessings, he says, ‘My Lord has honoured me,’'
   - ayah: 16
     text_uthmani: وَأَمَّآ إِذَا مَا ٱبْتَلَىٰهُ فَقَدَرَ عَلَيْهِ رِزْقَهُۥ فَيَقُولُ رَبِّىٓ أَهَـٰنَنِ
+    transliteration: Waamma itha ma ibtalahufaqadara AAalayhi rizqahu fayaqoolu rabbee ahanan
     translation: but when He tries him through the restriction of his provision, he says, ‘My Lord has humiliated me.’
   - ayah: 17
     text_uthmani: كَلَّا ۖ بَل لَّا تُكْرِمُونَ ٱلْيَتِيمَ
+    transliteration: Kalla bal la tukrimoonaalyateem
     translation: No indeed! You [people] do not honour orphans,
   - ayah: 18
     text_uthmani: وَلَا تَحَـٰٓضُّونَ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ
+    transliteration: Wala tahaddoona AAala taAAamialmiskeen
     translation: you do not urge one another to feed the poor,
   - ayah: 19
     text_uthmani: وَتَأْكُلُونَ ٱلتُّرَاثَ أَكْلًا لَّمًّا
+    transliteration: Wata/kuloona atturatha aklanlamma
     translation: you consume inheritance greedily,
   - ayah: 20
     text_uthmani: وَتُحِبُّونَ ٱلْمَالَ حُبًّا جَمًّا
+    transliteration: Watuhibboona almala hubbanjamma
     translation: and you love wealth with a passion.
   - ayah: 21
     text_uthmani: كَلَّآ إِذَا دُكَّتِ ٱلْأَرْضُ دَكًّا دَكًّا
+    transliteration: Kalla itha dukkati al-ardudakkan dakka
     translation: No indeed! When the earth is pounded to dust, pounded and pounded,
   - ayah: 22
     text_uthmani: وَجَآءَ رَبُّكَ وَٱلْمَلَكُ صَفًّا صَفًّا
+    transliteration: Wajaa rabbuka walmalaku saffansaffa
     translation: when your Lord comes with the angels, rank upon rank,
   - ayah: 23
     text_uthmani: وَجِا۟ىٓءَ يَوْمَئِذٍۭ بِجَهَنَّمَ ۚ يَوْمَئِذٍ يَتَذَكَّرُ ٱلْإِنسَـٰنُ وَأَنَّىٰ لَهُ ٱلذِّكْرَىٰ
+    transliteration: Wajee-a yawma-ithin bijahannamayawma-ithin yatathakkaru al-insanu waannalahu aththikra
     translation: when Hell is that Day brought near- on that Day man will take heed, but what good will that be to him then?
   - ayah: 24
     text_uthmani: يَقُولُ يَـٰلَيْتَنِى قَدَّمْتُ لِحَيَاتِى
+    transliteration: Yaqoolu ya laytanee qaddamtu lihayatee
     translation: He will say, ‘Would that I had provided for this life to come!’
   - ayah: 25
     text_uthmani: فَيَوْمَئِذٍ لَّا يُعَذِّبُ عَذَابَهُۥٓ أَحَدٌ
+    transliteration: Fayawma-ithin la yuAAaththibuAAathabahu ahad
     translation: On that Day, no one will punish as He punishes,
   - ayah: 26
     text_uthmani: وَلَا يُوثِقُ وَثَاقَهُۥٓ أَحَدٌ
+    transliteration: Wala yoothiqu wathaqahu ahad
     translation: and no one will bind as He binds.
   - ayah: 27
     text_uthmani: يَـٰٓأَيَّتُهَا ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ
+    transliteration: Ya ayyatuha annafsualmutma-inna
     translation: '‘[But] you, soul at peace:'
   - ayah: 28
     text_uthmani: ٱرْجِعِىٓ إِلَىٰ رَبِّكِ رَاضِيَةً مَّرْضِيَّةً
+    transliteration: IrjiAAee ila rabbiki radiyatanmardiyya
     translation: return to your Lord well pleased and well pleasing;
   - ayah: 29
     text_uthmani: فَٱدْخُلِى فِى عِبَـٰدِى
+    transliteration: Fadkhulee fee AAibadee
     translation: go in among My servants;
   - ayah: 30
     text_uthmani: وَٱدْخُلِى جَنَّتِى
+    transliteration: Wadkhulee jannatee
     translation: and into My Garden.’

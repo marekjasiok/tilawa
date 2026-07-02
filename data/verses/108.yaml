@@ -1,14 +1,17 @@
 # Sūrah 108 — Al-Kawthar (الكوثر). 3 āyāt.
-# Uthmānī text + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
+# Uthmānī text + transliteration + English (M.A.S. Abdel Haleem). Quran.com API v4. Generated — do not hand-edit.
 
 surah: 108
 verses:
   - ayah: 1
     text_uthmani: ' إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ'
+    transliteration: Inna aAAtaynakaalkawthar
     translation: We have truly given abundance to you [Prophet]––
   - ayah: 2
     text_uthmani: فَصَلِّ لِرَبِّكَ وَٱنْحَرْ
+    transliteration: Fasalli lirabbika wanhar
     translation: so pray to your Lord and make your sacrifice to Him alone––
   - ayah: 3
     text_uthmani: إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ
+    transliteration: Inna shani-aka huwa al-abtar
     translation: it is the one who hates you who has been cut off.
