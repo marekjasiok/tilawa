@@ -44,18 +44,17 @@ export default async function SurahDetailPage({
         <div className="surah-detail__stats">
           {surah.ayah_count} āyāt (آيات) · begins on page {surah.page_start}
         </div>
+        <nav className="surah-detail__nav">
+          {prev ? (
+            <Link href={`/surah/${prev}`}>← Sūrah {prev}</Link>
+          ) : (
+            <span />
+          )}
+          {next && <Link href={`/surah/${next}`}>Sūrah {next} →</Link>}
+        </nav>
       </header>
 
       <VerseList verses={verses} showBismillah={showBismillah} />
-
-      <nav className="surah-detail__nav">
-        {prev ? (
-          <Link href={`/surah/${prev}`}>← Sūrah {prev}</Link>
-        ) : (
-          <span />
-        )}
-        {next && <Link href={`/surah/${next}`}>Sūrah {next} →</Link>}
-      </nav>
     </article>
   );
 }

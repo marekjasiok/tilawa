@@ -278,9 +278,16 @@
 .surah-detail__nav {
   display: flex;
   justify-content: space-between;
-  margin-top: var(--tlw-sys-gap-loose);
-  padding-top: var(--tlw-sys-gap);
-  border-top: 1px solid var(--tlw-sys-color-border);
+  gap: var(--tlw-sys-gap);
+  margin-top: var(--tlw-sys-gap);
+  font-size: var(--tlw-sys-text-caption);
+  color: var(--tlw-sys-color-ink-faint);
+}
+.surah-detail__nav a {
+  color: var(--tlw-sys-color-ink-muted);
+  transition: color 0.15s ease;
+}
+.surah-detail__nav a:hover {
   color: var(--tlw-sys-color-rubric);
 }
 
