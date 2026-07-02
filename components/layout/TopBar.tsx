@@ -1,12 +1,19 @@
+import Link from "next/link";
 import { BookOpen, Search } from "lucide-react";
 import { HijriDate } from "@/components/ui/HijriDate";
 
 export function TopBar() {
   return (
     <header className="topbar">
-      <span className="topbar__brand" lang="ar" dir="rtl" aria-label="Tilawa">
+      <Link
+        href="/"
+        className="topbar__brand"
+        lang="ar"
+        dir="rtl"
+        aria-label="Tilawa — home"
+      >
         تِلَاوَة
-      </span>
+      </Link>
       <div className="topbar__actions">
         <HijriDate />
         <button aria-label="Search">
