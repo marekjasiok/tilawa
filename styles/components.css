@@ -124,9 +124,156 @@
   margin-top: var(--tlw-sys-gap-tight);
   color: var(--tlw-sys-color-ink-soft);
 }
+.custom-card--link {
+  display: block;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.custom-card--link:hover {
+  border-color: var(--tlw-sys-color-gold);
+  background: var(--tlw-sys-color-surface);
+}
 
 /* --- Placeholder note (unbuilt views) --------------------------------------- */
 .placeholder {
   color: var(--tlw-sys-color-ink-muted);
   font-style: italic;
+}
+
+/* --- Filter bar ------------------------------------------------------------- */
+.filterbar {
+  display: flex;
+  align-items: center;
+  gap: var(--tlw-sys-gap-tight);
+  margin-bottom: var(--tlw-sys-gap-loose);
+}
+.filterbar__chip {
+  font-size: var(--tlw-sys-text-caption);
+  padding: var(--tlw-ref-space-2xs) var(--tlw-sys-gap);
+  border: 1px solid var(--tlw-sys-color-border);
+  border-radius: var(--tlw-ref-radius-round);
+  color: var(--tlw-sys-color-ink-soft);
+  transition: all 0.15s ease;
+}
+.filterbar__chip[data-active="true"] {
+  background: var(--tlw-sys-color-rubric);
+  border-color: var(--tlw-sys-color-rubric);
+  color: var(--tlw-ref-paper-50);
+}
+.filterbar__count {
+  margin-inline-start: auto;
+  font-size: var(--tlw-sys-text-caption);
+  color: var(--tlw-sys-color-ink-faint);
+}
+
+/* --- Surah grid + card ------------------------------------------------------ */
+.surah-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: var(--tlw-sys-gap);
+}
+.surah-card {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--tlw-sys-gap);
+  padding: var(--tlw-sys-gap);
+  border: 1px solid var(--tlw-sys-color-border);
+  border-radius: var(--tlw-ref-radius-md);
+  background: var(--tlw-sys-color-surface-raised);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.surah-card:hover {
+  border-color: var(--tlw-sys-color-gold);
+  background: var(--tlw-sys-color-surface);
+}
+.surah-card__num {
+  font-family: var(--tlw-sys-font-display);
+  font-size: var(--tlw-sys-text-title);
+  color: var(--tlw-sys-color-gold);
+  min-width: 1.5em;
+  text-align: center;
+}
+.surah-card__names {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+.surah-card__ar {
+  font-family: var(--tlw-sys-font-quran);
+  font-size: var(--tlw-ref-text-lg);
+  color: var(--tlw-sys-color-ink);
+}
+.surah-card__translit {
+  color: var(--tlw-sys-color-ink);
+}
+.surah-card__en {
+  font-size: var(--tlw-sys-text-caption);
+  color: var(--tlw-sys-color-ink-muted);
+}
+.surah-card__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.2rem;
+}
+.surah-card__badge {
+  font-size: var(--tlw-ref-text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.1rem 0.4rem;
+  border-radius: var(--tlw-ref-radius-sm);
+}
+.surah-card__badge[data-revelation="makki"] {
+  background: var(--tlw-sys-color-gold-wash);
+  color: var(--tlw-ref-gold-600);
+}
+.surah-card__badge[data-revelation="madani"] {
+  background: var(--tlw-sys-color-lapis-wash);
+  color: var(--tlw-sys-color-lapis);
+}
+.surah-card__count {
+  font-size: var(--tlw-ref-text-xs);
+  color: var(--tlw-sys-color-ink-faint);
+  white-space: nowrap;
+}
+
+/* --- Surah detail ----------------------------------------------------------- */
+.surah-detail__header {
+  text-align: center;
+  padding-block: var(--tlw-sys-gap-loose);
+  border-bottom: 1px solid var(--tlw-sys-color-border);
+  margin-bottom: var(--tlw-sys-gap-loose);
+}
+.surah-detail__eyebrow {
+  font-size: var(--tlw-sys-text-caption);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--tlw-sys-color-gold);
+  margin-bottom: var(--tlw-sys-gap-tight);
+}
+.surah-detail__name-ar {
+  font-family: var(--tlw-sys-font-quran);
+  font-size: var(--tlw-ref-text-3xl);
+  line-height: 1.5;
+  color: var(--tlw-sys-color-rubric-strong);
+}
+.surah-detail__name-latin {
+  font-family: var(--tlw-sys-font-display);
+  font-size: var(--tlw-sys-text-title);
+  color: var(--tlw-sys-color-ink);
+  margin-top: var(--tlw-sys-gap-tight);
+}
+.surah-detail__stats {
+  margin-top: var(--tlw-sys-gap-tight);
+  font-size: var(--tlw-sys-text-caption);
+  color: var(--tlw-sys-color-ink-muted);
+}
+.surah-detail__nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--tlw-sys-gap-loose);
+  padding-top: var(--tlw-sys-gap);
+  border-top: 1px solid var(--tlw-sys-color-border);
+  color: var(--tlw-sys-color-rubric);
 }

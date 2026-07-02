@@ -1,3 +1,5 @@
+import Link from "next/link";
+import type { Route } from "next";
 import { resolveToday } from "@/lib/calendar/customs";
 
 export default function TodayPage() {
@@ -19,20 +21,31 @@ export default function TodayPage() {
         </p>
       </header>
 
-      {today.customs.map((c) => (
-        <article className="custom-card" key={c.trigger}>
-          <div className="custom-card__label">{c.label}</div>
-          <div className="custom-card__title">
-            {c.title}
-            {c.titleAr && (
-              <span className="custom-card__title-ar ar" lang="ar">
-                {c.titleAr}
-              </span>
-            )}
-          </div>
-          <p className="custom-card__desc">{c.description}</p>
-        </article>
-      ))}
+      {today.customs.map((c) => {
+        const inner = (
+          <>
+            <div className="custom-card__label">{c.label}</div>
+            <div className="custom-card__title">
+              {c.title}
+              {c.titleAr && (
+                <span className="custom-card__title-ar ar" lang="ar">
+                  {c.titleAr}
+                </span>
+              )}
+            </div>
+            <p className="custom-card__desc">{c.description}</p>
+          </>
+        );
+        return c.href ? (
+          <Link className="custom-card custom-card--link" key={c.trigger} href={c.href as Route}>
+            {inner}
+          </Link>
+        ) : (
+          <article className="custom-card" key={c.trigger}>
+            {inner}
+          </article>
+        );
+      })}
 
       <p className="placeholder">
         Hijri dates are tabular (Umm al-Qurā); actual month starts are

@@ -1,0 +1,25 @@
+export type Revelation = "makki" | "madani";
+
+export interface Surah {
+  num: number;
+  name_ar: string;
+  name_translit: string;
+  name_en: string | null;
+  revelation: Revelation;
+  revelation_order: number;
+  ayah_count: number;
+  page_start: number | null;
+  bismillah_pre: boolean;
+}
+
+export type DivisionKind = "juz" | "hizb" | "rub" | "manzil" | "ruku";
+
+export interface Division {
+  kind: DivisionKind;
+  num: number;
+  start_surah: number;
+  start_ayah: number;
+  end_surah: number;
+  end_ayah: number;
+  surahs: number[];
+}

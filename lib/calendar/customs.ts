@@ -13,6 +13,7 @@ export interface RecitationCustom {
   title: string; // transliteration
   titleAr?: string; // Arabic script
   description: string;
+  href?: string; // where the card leads (surah / juzʾ)
 }
 
 export interface TodayContext {
@@ -44,6 +45,7 @@ export function resolveToday(date: Date = new Date()): TodayContext {
       title: `Juzʾ ${hijri.day}`,
       titleAr: "جزء",
       description: `Many complete a khatm across the month, one juzʾ (جزء) per night. Tonight aligns with juzʾ ${hijri.day} of 30.`,
+      href: `/mushaf/juz/${hijri.day}`,
     });
   }
 
@@ -55,6 +57,7 @@ export function resolveToday(date: Date = new Date()): TodayContext {
       titleAr: "سورة الكهف",
       description:
         "Across the Muslim world many recite Sūrat al-Kahf (سورة الكهف, 18) on Fridays — a light between the two Fridays.",
+      href: "/surah/18",
     });
   }
 

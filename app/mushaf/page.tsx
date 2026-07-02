@@ -1,17 +1,18 @@
+import { getSurahs } from "@/lib/content";
+import { SurahGrid } from "@/components/mushaf/SurahGrid";
+
 export default function MushafPage() {
+  const surahs = getSurahs();
   return (
     <section>
       <header className="view__header">
         <h1 className="view__title">Muṣḥaf</h1>
         <p className="view__subtitle">
-          Navigate the text by its own structure — sūrah (سورة), juzʾ (جزء),
-          ḥizb (حزب) — and track a khatm (ختم).
+          All 114 sūrahs (سور) in the order of the muṣḥaf (مصحف). Filter by
+          revelation, or open any sūrah to read it.
         </p>
       </header>
-      <p className="placeholder">
-        The muṣḥaf (مصحف) navigator arrives in phase 1 once the text spine is
-        seeded.
-      </p>
+      <SurahGrid surahs={surahs} />
     </section>
   );
 }
