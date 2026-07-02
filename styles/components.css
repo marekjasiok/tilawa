@@ -16,11 +16,17 @@
 
 .app-scroll {
   overflow-y: auto;
-  padding: var(--tlw-sys-pad-view);
+  min-height: 0; /* allow the 1fr grid track to actually scroll (not grow) */
+  padding-inline: var(--tlw-sys-pad-view);
   scrollbar-width: none; /* Firefox */
 }
 .app-scroll::-webkit-scrollbar {
   display: none; /* WebKit */
+}
+/* Views get their own vertical breathing room; the scroller has none, so a
+   sticky header inside a view locks flush to the top with no peek-through gap. */
+.app-scroll > * {
+  padding-block: var(--tlw-sys-pad-view);
 }
 
 /* --- Top bar ---------------------------------------------------------------- */
