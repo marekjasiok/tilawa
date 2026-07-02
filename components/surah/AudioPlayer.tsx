@@ -52,7 +52,11 @@ export function AudioPlayer({
         onClick={toggle}
         aria-label={playing ? "Pause recitation" : "Play recitation"}
       >
-        {playing ? <Pause size={18} /> : <Play size={18} />}
+        {playing ? (
+          <Pause size={20} fill="currentColor" stroke="none" />
+        ) : (
+          <Play size={20} fill="currentColor" stroke="none" />
+        )}
       </button>
 
       <div

@@ -312,16 +312,11 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 2.5rem;
-  height: 2.5rem;
-  border-radius: var(--tlw-ref-radius-round);
-  border: 1px solid var(--tlw-sys-color-border);
   color: var(--tlw-sys-color-rubric);
-  transition: background 0.15s ease, border-color 0.15s ease;
+  transition: color 0.15s ease;
 }
 .player__toggle:hover {
-  background: var(--tlw-sys-color-rubric-wash);
-  border-color: var(--tlw-sys-color-rubric);
+  color: var(--tlw-sys-color-rubric-strong);
 }
 .player__bar {
   flex: 1;
