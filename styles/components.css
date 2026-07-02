@@ -266,6 +266,7 @@
 .surah-detail__name-latin {
   font-family: var(--tlw-sys-font-display);
   font-size: var(--tlw-sys-text-title);
+  font-weight: 600;
   color: var(--tlw-sys-color-ink);
   margin-top: var(--tlw-sys-gap-tight);
 }
