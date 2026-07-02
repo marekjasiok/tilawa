@@ -254,9 +254,9 @@
 }
 .surah-detail__name-ar {
   font-family: var(--tlw-sys-font-quran);
-  font-size: var(--tlw-ref-text-3xl);
+  font-size: var(--tlw-ref-text-2xl);
   line-height: 1.5;
-  color: var(--tlw-sys-color-rubric-strong);
+  color: var(--tlw-sys-color-ink);
 }
 .surah-detail__name-latin {
   font-family: var(--tlw-sys-font-display);
