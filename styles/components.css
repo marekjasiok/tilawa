@@ -312,11 +312,11 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--tlw-sys-color-rubric);
+  color: var(--tlw-sys-color-gold);
   transition: color 0.15s ease;
 }
 .player__toggle:hover {
-  color: var(--tlw-sys-color-rubric-strong);
+  color: var(--tlw-sys-color-gold-bright);
 }
 .player__bar {
   flex: 1;
