@@ -266,7 +266,6 @@
 .surah-detail__name-latin {
   font-family: var(--tlw-sys-font-display);
   font-size: var(--tlw-sys-text-title);
-  font-weight: 600;
   color: var(--tlw-sys-color-ink);
   margin-top: var(--tlw-sys-gap-tight);
 }
@@ -329,6 +328,7 @@
 .verse__num::after  { content: "\FD3E"; color: var(--tlw-sys-color-gold-bright); } /* ﴾ */
 .verse__en {
   font-family: var(--tlw-sys-font-prose);
+  font-weight: 600;
   margin-top: var(--tlw-sys-gap);
   color: var(--tlw-sys-color-ink-soft);
   line-height: var(--tlw-ref-leading-relaxed);
