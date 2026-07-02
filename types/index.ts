@@ -33,11 +33,11 @@ export interface Verse {
 
 export interface Reciter {
   id: number;
-  slug: string;
   name: string;
-  style: string | null; // murattal | mujawwad | null
+  style: string | null; // murattal | mujawwad | muallim | null
   school: string;
   era: string;
   order: number;
   audio_base: string;
+  pad: number; // surah-number zero-pad width in the filename (1 or 3)
 }

@@ -56,7 +56,8 @@ export function getReciters(): Reciter[] {
   return _reciters;
 }
 
-/** Chapter MP3 URL for a reciter + surah: {audio_base}/{surah}.mp3 */
+/** Chapter MP3 URL for a reciter + surah: {audio_base}/{surah}.mp3 (zero-padded to reciter.pad). */
 export function chapterAudioUrl(reciter: Reciter, surahNum: number): string {
-  return `${reciter.audio_base}/${surahNum}.mp3`;
+  const n = String(surahNum).padStart(reciter.pad, "0");
+  return `${reciter.audio_base}/${n}.mp3`;
 }

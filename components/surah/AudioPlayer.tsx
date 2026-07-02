@@ -6,6 +6,14 @@ import type { Reciter } from "@/types";
 
 const LS_KEY = "tlw-reciter";
 
+// murattal = measured, teaching-paced; mujawwad = melodic, artful;
+// muʿallim = call-and-response teaching style.
+const STYLE_LABEL: Record<string, string> = {
+  murattal: "Murattal",
+  mujawwad: "Mujawwad",
+  muallim: "Muʿallim",
+};
+
 export function AudioPlayer({
   reciters,
   surahNum,
@@ -25,7 +33,7 @@ export function AudioPlayer({
   }, [reciters]);
 
   const reciter = reciters.find((r) => r.id === reciterId) ?? reciters[0];
-  const src = `${reciter.audio_base}/${surahNum}.mp3`;
+  const src = `${reciter.audio_base}/${String(surahNum).padStart(reciter.pad, "0")}.mp3`;
 
   // Reset when the source changes.
   useEffect(() => {
@@ -76,7 +84,7 @@ export function AudioPlayer({
         {reciters.map((r) => (
           <option key={r.id} value={r.id}>
             {r.name}
-            {r.style ? ` · ${r.style}` : ""}
+            {r.style ? ` · ${STYLE_LABEL[r.style] ?? r.style}` : ""}
           </option>
         ))}
       </select>
