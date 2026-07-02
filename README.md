@@ -1,10 +1,8 @@
 # Tilawa · تِلَاوَة
 
-A companion for surveying and studying the art of Qur'anic recitation (tilāwah) —
-its structures, canonical readings, master reciters, and the science of tajwīd.
-Not a devotional app: it treats recitation as an object of study and
-appreciation, the way a serious companion to Bach's cantatas treats sacred
-music — with rigour, curiosity, and respect for the craft, but no creed.
+A companion for surveying and studying the art of Qur'anic recitation
+(tilāwah) — its structures, canonical readings, master reciters, and the
+science of tajwīd.
 
 See [`CREATIVE-BRIEF.md`](./CREATIVE-BRIEF.md) for the vision and
 [`PROJECT.md`](./PROJECT.md) for the architecture contract.
