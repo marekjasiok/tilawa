@@ -283,6 +283,12 @@
   font-size: var(--tlw-sys-text-title);
   color: var(--tlw-sys-color-ink);
 }
+.surah-detail__translit {
+  font-family: var(--tlw-sys-font-ui);
+  font-size: var(--tlw-sys-text-caption);
+  color: var(--tlw-sys-color-ink-faint);
+  margin-top: var(--tlw-ref-space-2xs);
+}
 .surah-detail__stats {
   margin-top: var(--tlw-sys-gap-tight);
   font-size: var(--tlw-sys-text-caption);

@@ -45,6 +45,7 @@ export default async function SurahDetailPage({
             {surah.name_en ?? surah.name_translit}
           </span>
         </div>
+        <div className="surah-detail__translit">{surah.name_translit}</div>
         <div className="surah-detail__stats">
           {surah.ayah_count} āyāt (آيات) · begins on page {surah.page_start}
         </div>
