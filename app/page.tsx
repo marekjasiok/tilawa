@@ -60,6 +60,9 @@ export default function TodayPage() {
             >
               <span className="schedule__date">
                 <span className="schedule__weekday">{d.weekday}</span>
+                <span className="schedule__hijri">
+                  {d.hijriDay} {d.hijriMonth}
+                </span>
                 <span className="schedule__greg">{d.gregLabel}</span>
               </span>
               <span className="schedule__juz">Juzʾ {d.juz}</span>

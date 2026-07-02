@@ -162,7 +162,7 @@
 }
 .schedule__day {
   display: grid;
-  grid-template-columns: 4.5rem 1fr auto;
+  grid-template-columns: 8rem 1fr auto;
   align-items: center;
   gap: var(--tlw-sys-gap);
   padding: var(--tlw-sys-gap-tight) var(--tlw-sys-gap);
@@ -186,8 +186,14 @@
   line-height: 1.2;
 }
 .schedule__weekday {
+  font-size: var(--tlw-ref-text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--tlw-sys-color-ink-faint);
+}
+.schedule__hijri {
   font-size: var(--tlw-sys-text-caption);
-  color: var(--tlw-sys-color-ink-muted);
+  color: var(--tlw-sys-color-ink);
 }
 .schedule__greg {
   font-size: var(--tlw-ref-text-xs);
