@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { BookOpen, Search } from "lucide-react";
+import { Search } from "lucide-react";
 import { HijriDate } from "@/components/ui/HijriDate";
+import { AboutButton } from "@/components/layout/AboutButton";
 
 export function TopBar() {
   return (
@@ -19,9 +20,7 @@ export function TopBar() {
         <button aria-label="Search">
           <Search size={20} />
         </button>
-        <button aria-label="Reference">
-          <BookOpen size={20} />
-        </button>
+        <AboutButton />
       </div>
     </header>
   );

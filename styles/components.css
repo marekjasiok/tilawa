@@ -222,6 +222,62 @@
   color: var(--tlw-sys-color-lapis);
 }
 
+/* --- About overlay ---------------------------------------------------------- */
+.scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--tlw-sys-pad-view);
+  background: rgb(26 20 16 / 0.5); /* warm ink, translucent */
+}
+.dialog {
+  position: relative;
+  max-width: 34rem;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: var(--tlw-ref-space-2xl);
+  background: var(--tlw-sys-color-surface-raised);
+  border: 1px solid var(--tlw-sys-color-border);
+  border-radius: var(--tlw-ref-radius-md);
+  scrollbar-width: none;
+}
+.dialog::-webkit-scrollbar {
+  display: none;
+}
+.dialog__close {
+  position: absolute;
+  top: var(--tlw-sys-gap);
+  right: var(--tlw-sys-gap);
+  color: var(--tlw-sys-color-ink-faint);
+  transition: color 0.15s ease;
+}
+.dialog__close:hover {
+  color: var(--tlw-sys-color-ink);
+}
+.about__title {
+  font-family: var(--tlw-sys-font-display);
+  font-size: var(--tlw-sys-text-title);
+  color: var(--tlw-sys-color-rubric-strong);
+  margin-bottom: var(--tlw-sys-gap-loose);
+}
+.about__title .ar {
+  font-family: var(--tlw-sys-font-quran);
+  margin-inline-start: var(--tlw-sys-gap-tight);
+}
+.about__lede {
+  font-family: var(--tlw-sys-font-prose);
+  font-size: var(--tlw-ref-text-lg);
+  line-height: var(--tlw-ref-leading-relaxed);
+  color: var(--tlw-sys-color-ink-soft);
+}
+.about__lede--gap {
+  margin-top: var(--tlw-sys-gap);
+}
+
 /* --- Placeholder note (unbuilt views) --------------------------------------- */
 .placeholder {
   color: var(--tlw-sys-color-ink-muted);
