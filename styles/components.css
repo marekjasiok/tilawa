@@ -257,17 +257,31 @@
   color: var(--tlw-sys-color-gold);
   margin-bottom: var(--tlw-sys-gap-tight);
 }
+.surah-detail__name {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: var(--tlw-sys-gap);
+  margin-top: var(--tlw-sys-gap-tight);
+}
 .surah-detail__name-ar {
+  flex: 1;
+  text-align: right;
   font-family: var(--tlw-sys-font-quran);
   font-size: var(--tlw-ref-text-2xl);
   line-height: 1.5;
   color: var(--tlw-sys-color-ink);
 }
-.surah-detail__name-latin {
+.surah-detail__name-dash {
+  flex: 0 0 auto;
+  color: var(--tlw-sys-color-ink-faint);
+}
+.surah-detail__name-en {
+  flex: 1;
+  text-align: left;
   font-family: var(--tlw-sys-font-display);
   font-size: var(--tlw-sys-text-title);
   color: var(--tlw-sys-color-ink);
-  margin-top: var(--tlw-sys-gap-tight);
 }
 .surah-detail__stats {
   margin-top: var(--tlw-sys-gap-tight);

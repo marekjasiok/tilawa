@@ -34,12 +34,16 @@ export default async function SurahDetailPage({
           {" · "}
           {surah.revelation === "makki" ? "Makkī (مكّي)" : "Madanī (مدني)"}
         </div>
-        <h1 className="surah-detail__name-ar ar" lang="ar">
-          {surah.name_ar}
-        </h1>
-        <div className="surah-detail__name-latin">
-          {surah.name_translit}
-          {surah.name_en && <span> — {surah.name_en}</span>}
+        <div className="surah-detail__name">
+          <span className="surah-detail__name-ar ar" lang="ar">
+            {surah.name_ar}
+          </span>
+          <span className="surah-detail__name-dash" aria-hidden>
+            —
+          </span>
+          <span className="surah-detail__name-en">
+            {surah.name_en ?? surah.name_translit}
+          </span>
         </div>
         <div className="surah-detail__stats">
           {surah.ayah_count} āyāt (آيات) · begins on page {surah.page_start}
