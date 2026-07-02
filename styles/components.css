@@ -375,16 +375,28 @@
   background: var(--tlw-sys-color-gold);
   transition: width 0.2s linear;
 }
-.player__reciter {
+.player__picker {
+  position: relative;
   flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+}
+.player__picker-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--tlw-ref-space-2xs);
   font-family: var(--tlw-sys-font-ui);
   font-size: var(--tlw-sys-text-caption);
   color: var(--tlw-sys-color-ink-muted);
-  background: transparent;
-  border: none;
+  pointer-events: none; /* clicks fall through to the select beneath */
+}
+.player__reciter {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0; /* invisible control; overlay label shows the style instead */
   cursor: pointer;
-  max-width: 9rem;
-  text-overflow: ellipsis;
 }
 .player__now {
   text-align: center;

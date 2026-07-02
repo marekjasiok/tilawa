@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Play, Pause } from "lucide-react";
+import { Play, Pause, ChevronDown } from "lucide-react";
 import type { Reciter } from "@/types";
 
 const LS_KEY = "tlw-reciter";
@@ -46,6 +46,7 @@ export function AudioPlayer({
   }, [reciters]);
 
   const reciter = reciters.find((r) => r.id === reciterId) ?? reciters[0];
+  const activeStyle = reciter.style ?? "murattal";
   const src = `${reciter.audio_base}/${String(surahNum).padStart(reciter.pad, "0")}.mp3`;
 
   // Reset when the source changes.
@@ -89,22 +90,28 @@ export function AudioPlayer({
           <div className="player__fill" style={{ width: `${progress * 100}%` }} />
         </div>
 
-        <select
-          className="player__reciter"
-          value={reciterId}
-          onChange={(e) => pickReciter(Number(e.target.value))}
-          aria-label="Choose reciter"
-        >
-          {byStyle.map(([style, group]) => (
-            <optgroup key={style} label={STYLE_LABEL[style] ?? style}>
-              {group.map((r) => (
-                <option key={r.id} value={r.id}>
-                  {r.name}
-                </option>
-              ))}
-            </optgroup>
-          ))}
-        </select>
+        <div className="player__picker">
+          <span className="player__picker-label" aria-hidden>
+            {STYLE_LABEL[activeStyle] ?? activeStyle}
+            <ChevronDown size={16} />
+          </span>
+          <select
+            className="player__reciter"
+            value={reciterId}
+            onChange={(e) => pickReciter(Number(e.target.value))}
+            aria-label="Choose reciter"
+          >
+            {byStyle.map(([style, group]) => (
+              <optgroup key={style} label={STYLE_LABEL[style] ?? style}>
+                {group.map((r) => (
+                  <option key={r.id} value={r.id}>
+                    {r.name}
+                  </option>
+                ))}
+              </optgroup>
+            ))}
+          </select>
+        </div>
       </div>
 
       <div className="player__now">{reciter.name}</div>
