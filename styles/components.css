@@ -271,7 +271,6 @@
 .surah-detail__header[data-condensed="true"] .surah-detail__eyebrow,
 .surah-detail__header[data-condensed="true"] .surah-detail__translit,
 .surah-detail__header[data-condensed="true"] .surah-detail__nav,
-.surah-detail__header[data-condensed="true"] .player__reciters,
 .surah-detail__header[data-condensed="true"] .player__now {
   overflow: hidden;
   height: 0;
@@ -376,7 +375,7 @@
   background: var(--tlw-sys-color-gold);
   transition: width 0.2s linear;
 }
-.player__style {
+.player__reciter {
   flex: 0 0 auto;
   font-family: var(--tlw-sys-font-ui);
   font-size: var(--tlw-sys-text-caption);
@@ -384,45 +383,8 @@
   background: transparent;
   border: none;
   cursor: pointer;
-}
-
-/* Reciters within the chosen style */
-.player__reciters {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: var(--tlw-sys-gap-tight);
-}
-.player__style-heading {
-  font-family: var(--tlw-sys-font-ui);
-  font-size: var(--tlw-ref-text-xs);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--tlw-sys-color-gold);
-}
-.player__chips {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: var(--tlw-sys-gap-tight);
-}
-.player__chip {
-  font-family: var(--tlw-sys-font-ui);
-  font-size: var(--tlw-sys-text-caption);
-  padding: var(--tlw-ref-space-2xs) var(--tlw-sys-gap);
-  border: 1px solid var(--tlw-sys-color-border);
-  border-radius: var(--tlw-ref-radius-round);
-  color: var(--tlw-sys-color-ink-muted);
-  transition: all 0.15s ease;
-}
-.player__chip:hover {
-  border-color: var(--tlw-sys-color-gold);
-  color: var(--tlw-sys-color-ink);
-}
-.player__chip[data-active="true"] {
-  background: var(--tlw-sys-color-gold);
-  border-color: var(--tlw-sys-color-gold);
-  color: var(--tlw-ref-paper-50);
+  max-width: 9rem;
+  text-overflow: ellipsis;
 }
 .player__now {
   text-align: center;

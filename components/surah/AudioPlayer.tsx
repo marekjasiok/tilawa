@@ -46,7 +46,6 @@ export function AudioPlayer({
   }, [reciters]);
 
   const reciter = reciters.find((r) => r.id === reciterId) ?? reciters[0];
-  const activeStyle = reciter.style ?? "murattal";
   const src = `${reciter.audio_base}/${String(surahNum).padStart(reciter.pad, "0")}.mp3`;
 
   // Reset when the source changes.
@@ -62,19 +61,10 @@ export function AudioPlayer({
     else a.play();
   }
 
-  function pickStyle(style: string) {
-    // Switch to the first reciter of the chosen style.
-    const first = reciters.find((r) => (r.style ?? "murattal") === style);
-    if (first) pickReciter(first.id);
-  }
-
   function pickReciter(id: number) {
     setReciterId(id);
     localStorage.setItem(LS_KEY, String(id));
   }
-
-  const currentGroup =
-    byStyle.find(([s]) => s === activeStyle)?.[1] ?? [];
 
   return (
     <div className="player">
@@ -100,34 +90,21 @@ export function AudioPlayer({
         </div>
 
         <select
-          className="player__style"
-          value={activeStyle}
-          onChange={(e) => pickStyle(e.target.value)}
-          aria-label="Recitation style"
+          className="player__reciter"
+          value={reciterId}
+          onChange={(e) => pickReciter(Number(e.target.value))}
+          aria-label="Choose reciter"
         >
-          {byStyle.map(([s]) => (
-            <option key={s} value={s}>
-              {STYLE_LABEL[s] ?? s}
-            </option>
+          {byStyle.map(([style, group]) => (
+            <optgroup key={style} label={STYLE_LABEL[style] ?? style}>
+              {group.map((r) => (
+                <option key={r.id} value={r.id}>
+                  {r.name}
+                </option>
+              ))}
+            </optgroup>
           ))}
         </select>
-      </div>
-
-      {/* Reciters within the chosen style */}
-      <div className="player__reciters">
-        <span className="player__style-heading">{STYLE_LABEL[activeStyle]}</span>
-        <div className="player__chips">
-          {currentGroup.map((r) => (
-            <button
-              key={r.id}
-              className="player__chip"
-              data-active={r.id === reciterId}
-              onClick={() => pickReciter(r.id)}
-            >
-              {r.name}
-            </button>
-          ))}
-        </div>
       </div>
 
       <div className="player__now">{reciter.name}</div>
