@@ -86,7 +86,7 @@
   display: inline-flex;
   gap: var(--tlw-sys-gap-tight);
   align-items: baseline;
-  font-size: var(--tlw-sys-text-caption);
+  font-size: var(--tlw-sys-text-body);
   color: var(--tlw-sys-color-ink-muted);
 }
 .datechip__hijri {

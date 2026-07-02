@@ -5,7 +5,8 @@ export function HijriDate() {
   const h = gregorianToHijri(now);
   const greg = now.toLocaleDateString("en-GB", {
     day: "numeric",
-    month: "short",
+    month: "long",
+    year: "numeric",
   });
   return (
     <span className="datechip">
