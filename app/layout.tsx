@@ -58,6 +58,13 @@ export default function RootLayout({
       className={`${newsreader.variable} ${roboto.variable} ${amiri.variable} ${amiriQuran.variable}`}
     >
       <body>
+        {/* Set data-theme before paint (no flash). Reads the stored choice;
+            resolves "system" (or absent) against the OS. Mirrors useTheme. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var c=localStorage.getItem('tlw-theme');var d=c==='dark'||((c==='system'||!c)&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.setAttribute('data-theme',d?'dark':'light');}catch(e){}})();`,
+          }}
+        />
         <div className="app-frame">
           <TopBar />
           <main className="app-scroll">{children}</main>

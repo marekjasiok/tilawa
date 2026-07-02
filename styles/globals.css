@@ -17,9 +17,12 @@ body {
   font-size: var(--tlw-sys-text-body);
   line-height: var(--tlw-sys-leading-body);
   color: var(--tlw-sys-color-ink);
-  background: var(--tlw-ref-paper-200);
+  background: var(--tlw-sys-color-surface-sunken);
   -webkit-font-smoothing: antialiased;
 }
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
 
 h1, h2, h3, h4, h5, h6 { font-size: inherit; font-weight: inherit; }
 b, strong { font-weight: bolder; }

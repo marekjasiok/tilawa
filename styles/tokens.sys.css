@@ -54,3 +54,32 @@
   --tlw-sys-bottomnav-h: 4rem;
   --tlw-sys-content-max: 48rem;
 }
+
+/* === Dark theme — re-point roles at different ref tokens (no raw values) =====
+   Applied when <html data-theme="dark"> is set. The choice (system/light/dark)
+   lives in localStorage; a head script resolves "system" against the OS and
+   writes a concrete light|dark attribute before paint, so this one block covers
+   both manual-dark and system-dark. Warm grounds + the light paper tones reused
+   as ink; accent mid-tones (rubric/gold/lapis) read well on dark as-is. */
+:root[data-theme="dark"] {
+  --tlw-sys-color-surface: var(--tlw-ref-ground-850);
+  --tlw-sys-color-surface-raised: var(--tlw-ref-ground-800);
+  --tlw-sys-color-surface-sunken: var(--tlw-ref-ground-900);
+  --tlw-sys-color-border: var(--tlw-ref-ground-700);
+
+  --tlw-sys-color-ink: var(--tlw-ref-paper-50);
+  --tlw-sys-color-ink-soft: var(--tlw-ref-paper-200);
+  --tlw-sys-color-ink-muted: var(--tlw-ref-paper-300);
+  --tlw-sys-color-ink-faint: var(--tlw-ref-ink-300);
+
+  --tlw-sys-color-rubric: var(--tlw-ref-rubric-500);
+  --tlw-sys-color-rubric-strong: var(--tlw-ref-rubric-500);
+  --tlw-sys-color-rubric-wash: var(--tlw-ref-ground-800);
+
+  --tlw-sys-color-gold: var(--tlw-ref-gold-500);
+  --tlw-sys-color-gold-bright: var(--tlw-ref-gold-300);
+  --tlw-sys-color-gold-wash: var(--tlw-ref-ground-800);
+
+  --tlw-sys-color-lapis: var(--tlw-ref-lapis-400);
+  --tlw-sys-color-lapis-wash: var(--tlw-ref-ground-800);
+}

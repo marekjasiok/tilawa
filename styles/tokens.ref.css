@@ -61,4 +61,10 @@
   --tlw-ref-radius-sm: 3px;
   --tlw-ref-radius-md: 6px;
   --tlw-ref-radius-round: 999px;
+
+  /* --- Dark grounds (warm near-blacks, for the dark theme) --------------- */
+  --tlw-ref-ground-900: #17120d;  /* deepest — page ground */
+  --tlw-ref-ground-850: #1f1811;  /* surface */
+  --tlw-ref-ground-800: #2a2118;  /* raised surface / wash */
+  --tlw-ref-ground-700: #3a2f22;  /* border / rule lines */
 }

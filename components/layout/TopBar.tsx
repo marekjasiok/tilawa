@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Search } from "lucide-react";
 import { HijriDate } from "@/components/ui/HijriDate";
 import { AboutButton } from "@/components/layout/AboutButton";
+import { ThemeToggle } from "@/components/layout/ThemeToggle";
 
 export function TopBar() {
   return (
@@ -20,6 +21,7 @@ export function TopBar() {
         <button aria-label="Search">
           <Search size={20} />
         </button>
+        <ThemeToggle />
         <AboutButton />
       </div>
     </header>
