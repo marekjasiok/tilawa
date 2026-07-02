@@ -27,10 +27,10 @@ export function VerseList({
               {toArabicNumerals(v.ayah)}
             </span>
           </p>
+          <p className="verse__en">{v.translation}</p>
           {v.transliteration && (
             <p className="verse__translit">{v.transliteration}</p>
           )}
-          <p className="verse__en">{v.translation}</p>
         </div>
       ))}
     </div>
