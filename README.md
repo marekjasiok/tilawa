@@ -74,3 +74,21 @@ types/          Surah, Division, Verse, Reciter
 
 Qur'an text, translations, and recitation audio via the Quran.com API v4.
 Reference data is generated — edit `scripts/seed-data.ts`, not the YAML.
+
+## Disclaimer
+
+This project was built with substantial **AI assistance**. The code, and the
+way scripture and its translation are presented, may contain errors — treat it
+as a study aid, not an authority. In particular:
+
+- The Qur'anic text, transliteration, and translation are sourced from a
+  third-party API and have **not been verified against a certified muṣḥaf**. Do
+  not rely on this app for memorisation, prayer, or any ruling.
+- Tajwīd is learned by ear from qualified teachers; nothing here certifies
+  correct recitation.
+- Calendar dates use one tabular reckoning (Umm al-Qurā) and may differ from
+  your locale's moon-sighting by a day.
+
+Corrections are welcome. For authoritative text and audio, consult
+[quran.com](https://quran.com) and a qualified teacher.
+
