@@ -277,3 +277,45 @@
   border-top: 1px solid var(--tlw-sys-color-border);
   color: var(--tlw-sys-color-rubric);
 }
+
+/* --- Verses ----------------------------------------------------------------- */
+.bismillah {
+  font-family: var(--tlw-sys-font-quran);
+  font-size: var(--tlw-ref-text-xl);
+  text-align: center;
+  color: var(--tlw-sys-color-rubric-strong);
+  padding-block: var(--tlw-sys-gap-loose);
+  line-height: var(--tlw-sys-leading-arabic);
+}
+.verse {
+  padding-block: var(--tlw-sys-gap-loose);
+  border-bottom: 1px solid var(--tlw-sys-color-border);
+}
+.verse:last-child {
+  border-bottom: none;
+}
+.verse__ar {
+  font-family: var(--tlw-sys-font-quran);
+  font-size: var(--tlw-ref-text-2xl);
+  line-height: 2.4;
+  color: var(--tlw-sys-color-ink);
+  text-align: right;
+}
+.verse__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--tlw-sys-font-quran);
+  font-size: var(--tlw-ref-text-base);
+  color: var(--tlw-sys-color-gold);
+  margin-inline: 0.4em;
+  padding: 0 0.3em;
+  vertical-align: middle;
+}
+.verse__num::before { content: "\FD3F"; color: var(--tlw-sys-color-gold-bright); } /* ﴿ */
+.verse__num::after  { content: "\FD3E"; color: var(--tlw-sys-color-gold-bright); } /* ﴾ */
+.verse__en {
+  margin-top: var(--tlw-sys-gap);
+  color: var(--tlw-sys-color-ink-soft);
+  line-height: var(--tlw-ref-leading-relaxed);
+}

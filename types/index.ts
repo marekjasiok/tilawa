@@ -23,3 +23,9 @@ export interface Division {
   end_ayah: number;
   surahs: number[];
 }
+
+export interface Verse {
+  ayah: number;
+  text_uthmani: string;
+  translation: string;
+}

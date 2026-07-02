@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { load } from "js-yaml";
-import type { Surah, Division } from "@/types";
+import type { Surah, Division, Verse } from "@/types";
 
 const DATA = join(process.cwd(), "data");
 
@@ -36,4 +36,15 @@ export function getDivision(kind: Division["kind"], num: number): Division | und
 /** Which juzʾ does a surah begin in? (first juzʾ whose range covers it) */
 export function juzForSurah(surahNum: number): number | undefined {
   return getDivisions("juz").find((d) => d.surahs.includes(surahNum))?.num;
+}
+
+const _verses = new Map<number, Verse[]>();
+
+export function getVerses(surahNum: number): Verse[] {
+  if (!_verses.has(surahNum)) {
+    const raw = readFileSync(join(DATA, "verses", `${surahNum}.yaml`), "utf8");
+    const parsed = load(raw) as { verses: Verse[] };
+    _verses.set(surahNum, parsed.verses);
+  }
+  return _verses.get(surahNum)!;
 }

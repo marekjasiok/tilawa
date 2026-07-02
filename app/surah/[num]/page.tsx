@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getSurah, getSurahs, juzForSurah } from "@/lib/content";
+import { getSurah, getSurahs, getVerses, juzForSurah } from "@/lib/content";
+import { VerseList } from "@/components/surah/VerseList";
 
 export function generateStaticParams() {
   return getSurahs().map((s) => ({ num: String(s.num) }));
@@ -16,8 +17,13 @@ export default async function SurahDetailPage({
   if (!surah) notFound();
 
   const juz = juzForSurah(surah.num);
+  const verses = getVerses(surah.num);
   const prev = surah.num > 1 ? surah.num - 1 : null;
   const next = surah.num < 114 ? surah.num + 1 : null;
+
+  // Bismillah shown as a header for surahs that open with it — except al-Fātiḥah
+  // (1), where it is counted as āyah 1 and thus already in the verse list.
+  const showBismillah = surah.bismillah_pre && surah.num !== 1;
 
   return (
     <article>
@@ -40,10 +46,7 @@ export default async function SurahDetailPage({
         </div>
       </header>
 
-      <p className="placeholder">
-        Āyah (آية) text and recitation audio arrive in the next pass — the text
-        spine is seeded, verse rendering is next.
-      </p>
+      <VerseList verses={verses} showBismillah={showBismillah} />
 
       <nav className="surah-detail__nav">
         {prev ? (
