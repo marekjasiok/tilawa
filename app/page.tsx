@@ -46,11 +46,6 @@ export default function TodayPage() {
           </article>
         );
       })}
-
-      <p className="placeholder">
-        Hijri dates are tabular (Umm al-Qurā); actual month starts are
-        moon-sighting dependent and may differ by ±1 day.
-      </p>
     </section>
   );
 }
