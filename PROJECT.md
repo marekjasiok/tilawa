@@ -17,7 +17,7 @@
 ### App & Package
 | What | Name |
 |------|------|
-| Folder | `perso/tilawa` |
+| Folder | `mj/tilawa` |
 | Package name | `tilawa` |
 | Display title | Tilawa |
 | Internal prefix (localStorage, cookies) | `tlw-` |
